@@ -1,0 +1,360 @@
+#!/usr/bin/env python3
+"""PoliticsCrucible site builder. Plain Python 3, no installs needed.
+
+Reads  content/stories.json and content/config.json
+Writes index.html, congress.html, white-house.html, policy.html, newsletter.html,
+       membership.html, about.html, 404.html, rss.xml, sitemap.xml, robots.txt,
+       and one page per story in s/<slug>/index.html
+
+Run it by hand with:  python3 build.py
+On GitHub it runs automatically every time you save a change (see .github/workflows/deploy.yml).
+"""
+import json, os, re, shutil, html
+from datetime import datetime
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+CFG = json.load(open(os.path.join(ROOT, "content/config.json"), encoding="utf-8"))
+STORIES = json.load(open(os.path.join(ROOT, "content/stories.json"), encoding="utf-8")).get("stories", [])
+
+SECTIONS = [("Congress", "congress", ""), ("White House", "white-house", "wh"), ("Policy", "policy", "pol")]
+SEC_SLUG = {n: s for n, s, _ in SECTIONS}
+SEC_CLASS = {n: c for n, _, c in SECTIONS}
+SITE_URL = (CFG.get("siteUrl") or "").rstrip("/")
+NAME = CFG.get("siteName", "PoliticsCrucible")
+
+def esc(t): return html.escape(str(t if t is not None else ""), quote=True)
+
+def slugify(t):
+    t = re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+    return t[:70].strip("-") or "story"
+
+def parse_date(s):
+    try: return datetime.strptime(s, "%Y-%m-%d")
+    except Exception: return datetime(2000, 1, 1)
+
+def minutes(t):
+    m = re.search(r"(\d{1,2}):(\d{2})\s*(AM|PM)", t or "", re.I)
+    if not m: return 0
+    h = int(m.group(1)) % 12 + (12 if m.group(3).upper() == "PM" else 0)
+    return h * 60 + int(m.group(2))
+
+# prepare stories: slug, sort newest first
+for i, s in enumerate(STORIES):
+    s["_i"] = i
+    s["_d"] = parse_date(s.get("date", ""))
+    base = s.get("slug") or (s["_d"].strftime("%Y-%m-%d") + "-" + slugify(s.get("headline", "")))
+    s["_slug"] = base
+STORIES.sort(key=lambda s: (s["_d"], minutes(s.get("time")), s["_i"]), reverse=True)
+seen = {}
+for s in STORIES:  # make slugs unique
+    k = s["_slug"]; seen[k] = seen.get(k, 0) + 1
+    if seen[k] > 1: s["_slug"] = f"{k}-{seen[k]}"
+
+def when(s, short=True):
+    d = s["_d"]
+    ds = d.strftime("%b ") + str(d.day) if short else d.strftime("%B ") + str(d.day) + d.strftime(", %Y")
+    return f"{ds} · {s['time']}" if s.get("time") else ds
+
+def url(s, base): return f"{base}s/{s['_slug']}/"
+
+def md(text):
+    """Tiny, safe markdown: paragraphs, ## headings, - lists, > quotes, **bold**, *italic*, [links](https://...)."""
+    def inline(t):
+        t = esc(t)
+        t = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+|mailto:[^)\s]+)\)", r'<a href="\2" rel="noopener">\1</a>', t)
+        t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+        t = re.sub(r"(?<!\*)\*(?!\s)(.+?)(?<!\s)\*(?!\*)", r"<em>\1</em>", t)
+        return t
+    out = []
+    for blk in re.split(r"\n\s*\n", (text or "").strip()):
+        lines = [l for l in blk.split("\n") if l.strip()]
+        if not lines: continue
+        if lines[0].startswith("## "): out.append(f"<h2>{inline(lines[0][3:])}</h2>"); lines = lines[1:]
+        if not lines: continue
+        if all(l.lstrip().startswith(("- ", "* ")) for l in lines):
+            out.append("<ul>" + "".join(f"<li>{inline(l.lstrip()[2:])}</li>" for l in lines) + "</ul>")
+        elif lines[0].startswith("> "):
+            out.append("<blockquote>" + inline(" ".join(l.lstrip("> ") for l in lines)) + "</blockquote>")
+        else:
+            out.append("<p>" + inline(" ".join(lines)) + "</p>")
+    return "\n".join(out)
+
+LOGO = ('<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#0b1530"/>'
+        '<circle cx="50" cy="50" r="43" fill="none" stroke="#c8102e" stroke-width="2.5"/>'
+        '<path d="M50 12c3 9 12 14 12 26 0 6-3 10-7 13 1-5-1-8-5-11-1 5-5 7-5 12 0 3 1 5 3 6-6-2-10-7-10-14 0-11 8-18 12-32z" fill="#e8702a"/>'
+        '<text x="50" y="77" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="25" fill="#fff" letter-spacing="1">PC</text></svg>')
+SKYLINE = ('<svg viewBox="0 0 800 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2">'
+           '<path d="M80 200V120h40v80M120 200v-90h50v90M170 200V100h60v100M230 200v-70h40v70M300 200V80h30M330 200V60h30v140M360 200V40h14v160M374 200V60h30v140M404 200V80h30M434 200V100h60v100M494 200V120h50v80M544 200V130h40v70M584 200V110h50v90"/></g></svg>')
+
+def sign_form(fid, base):
+    act = CFG.get("newsletterFormAction") or ""
+    field = esc(CFG.get("newsletterEmailField") or "email")
+    attrs = f'action="{esc(act)}" method="post"' if act else 'data-soon="1"'
+    return (f'<form class="sign" {attrs}><label for="{fid}" class="sr">Email address</label>'
+            f'<input id="{fid}" type="email" name="{field}" required placeholder="Your email address" autocomplete="email">'
+            f'<button class="btn light" type="submit">Subscribe free</button></form><div class="msg" role="status"></div>')
+
+def head(base, title, desc, path, og_type="website", extra="", noindex=False):
+    canon = f"{SITE_URL}/{path}" if SITE_URL else ""
+    og_img = f"{SITE_URL}/assets/og.png" if SITE_URL else f"{base}assets/og.png"
+    robots = '<meta name="robots" content="noindex">' if CFG.get("showSampleNotice") or noindex else ""
+    handle = CFG.get("handle", "")
+    return f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="claude:search" content="PoliticsCrucible is a political news site and newsletter covering Congress, the White House and policy. It has a homepage with a lead story, latest headlines, section pages, story pages, a newsletter signup, a membership page and an about page. Navy, red and ember-orange editorial design, similar in layout to Washington insider news sites.">
+<meta name="description" content="{esc(desc)}">
+{robots}
+{f'<link rel="canonical" href="{esc(canon)}">' if canon else ''}
+<meta property="og:site_name" content="{esc(NAME)}">
+<meta property="og:type" content="{og_type}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}">
+{f'<meta property="og:url" content="{esc(canon)}">' if canon else ''}
+<meta property="og:image" content="{esc(og_img)}">
+<meta name="twitter:card" content="summary_large_image">
+{f'<meta name="twitter:site" content="@{esc(handle)}">' if handle else ''}
+<link rel="icon" href="{base}assets/logo.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{esc(NAME)}" href="{base}rss.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{base}assets/site.css">
+{extra}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+'''
+
+def top(base, active=""):
+    notice = ('<div class="notice"><b>Sample content.</b> The stories on this site are placeholders. '
+              'Replace them in the editor (or <code>content/stories.json</code>), then switch this banner off in Site settings.</div>'
+              if CFG.get("showSampleNotice") else "")
+    def nl(label, href, key):
+        return f'<a class="nl{" on" if active == key else ""}" href="{href}">{label}</a>'
+    nav = "".join(nl(n, f"{base}{s}.html", s) for n, s, _ in SECTIONS)
+    nav += nl("Newsletter", f"{base}newsletter.html", "newsletter") + nl("Membership", f"{base}membership.html", "membership") + nl("About", f"{base}about.html", "about")
+    return f'''{notice}
+<div class="util"><div class="wrap"><span class="date" id="today"></span><span class="links"><a href="{base}membership.html">Become a member</a><a href="{esc(CFG.get('xUrl', '#'))}">Follow on X</a></span></div></div>
+<header class="mast"><div class="wrap">
+  <a class="brand" href="{base}index.html" aria-label="{esc(NAME)} home">{LOGO}<span><span class="word">Politics<i>Crucible</i></span><span class="tag">The melting point of politics</span></span></a>
+  <a class="btn" href="{base}newsletter.html">Get the newsletter</a>
+  <button class="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
+</div></header>
+<nav class="main" aria-label="Primary"><div class="wrap">{nav}<span class="sp"></span></div></nav>
+<main id="main">
+'''
+
+def foot(base):
+    mail = CFG.get("contactEmail", "")
+    return f'''</main>
+<footer><div class="wrap">
+  <div class="fc">
+    <div><div class="fb">Politics<i>Crucible</i></div><p>The melting point of politics. What Washington passed, what it blocked, and what it costs you.</p></div>
+    <div><h4>Coverage</h4>{''.join(f'<a href="{base}{s}.html">{n}</a>' for n, s, _ in SECTIONS)}</div>
+    <div><h4>{esc(NAME)}</h4><a href="{base}newsletter.html">Newsletter</a><a href="{base}membership.html">Membership</a><a href="{base}about.html">About and standards</a><a href="{base}rss.xml">RSS</a></div>
+    <div><h4>Connect</h4><a href="{esc(CFG.get('xUrl', '#'))}">X: @{esc(CFG.get('handle', ''))}</a>{f'<a href="mailto:{esc(mail)}">{esc(mail)}</a>' if mail else ''}</div>
+  </div>
+  <div class="legal">&copy; {datetime.now().year} {esc(NAME)}. All rights reserved. {esc(NAME)} is independent. See <a class="inl" href="{base}about.html#disclosure">our disclosure</a>.</div>
+</div></footer>
+<script src="{base}assets/site.js"></script>
+</body>
+</html>
+'''
+
+def write(path, content):
+    full = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(full) or ROOT, exist_ok=True)
+    open(full, "w", encoding="utf-8").write(content)
+
+def kick(s):
+    c = SEC_CLASS.get(s.get("section"), "")
+    a = ' <span class="badge">Analysis</span>' if s.get("analysis") else ""
+    return f'<span class="kick {c}">{esc(s.get("section"))}</span>{a}'
+
+# ---------------- homepage
+def homepage():
+    base = ""
+    lead = next((s for s in STORIES if s.get("lead")), STORIES[0] if STORIES else None)
+    rest = [s for s in STORIES if s is not lead]
+    brk = next((s for s in STORIES if s.get("breaking")), None)
+    h = head(base, f"{NAME} | The melting point of politics", "Congress, the White House and policy: what Washington passed, what it blocked, and what it costs you.", "")
+    h += top(base)
+    if brk:
+        h += f'<div class="brk"><div class="wrap"><b>Breaking</b><a href="{url(brk, base)}">{esc(brk["headline"])}</a></div></div>\n'
+    h += '<div class="wrap"><section class="hero" aria-label="Top stories">\n'
+    if lead:
+        h += (f'<div class="lead"><div class="art" role="img" aria-label="Illustration">{SKYLINE}</div>{kick(lead)}'
+              f'<h1><a href="{url(lead, base)}">{esc(lead["headline"])}</a></h1><p>{esc(lead.get("dek"))}</p>'
+              f'<div class="meta">{esc(lead.get("byline"))} · {esc(when(lead))}</div></div>')
+    h += '<aside class="latest"><h2>Latest</h2><ul>' + "".join(
+        f'<li>{kick(s)}<a href="{url(s, base)}">{esc(s["headline"])}</a><div class="meta">{esc(when(s))}</div></li>' for s in rest[:6]
+    ) + '</ul></aside></section></div>\n'
+    h += f'''<section class="band" id="subscribe"><div class="wrap">
+  <div><span class="kick">Free daily newsletter</span><h2>Start your day knowing what Washington did overnight.</h2><p>Crucible Morning: the votes, orders and rulings that matter, in five minutes, every weekday.</p></div>
+  <div>{sign_form("em1", base)}<div class="fine">Free. No spam. Unsubscribe any time.</div></div>
+</div></section>
+<div class="wrap"><div class="cols">
+'''
+    for n, slug, _ in SECTIONS:
+        items = [s for s in rest if s.get("section") == n][:3]
+        h += f'<section id="{slug}"><h2 class="blk-h"><a href="{base}{slug}.html">{n}</a></h2><div>' + "".join(
+            f'<article><a href="{url(s, base)}">{esc(s["headline"])}</a><p>{esc(s.get("dek"))}</p><div class="meta">{esc(when(s))}</div></article>' for s in items
+        ) + '</div></section>\n'
+    h += '''</div>
+  <section class="ledger" aria-labelledby="lh"><span class="kick">The Crucible Ledger</span><h2 id="lh">What they passed. What they blocked. What it costs you.</h2>
+    <p>Our signature tracker turns every major bill, order and vote into three plain answers, so you never have to read the fine print to know what happened.</p>
+    <div class="three">
+      <div class="cell p"><h3>Passed</h3><p>What became law or took effect, with the vote count and who voted which way.</p></div>
+      <div class="cell b"><h3>Blocked</h3><p>What stalled, who stopped it, and what could revive it.</p></div>
+      <div class="cell c"><h3>Costs you</h3><p>The dollar impact on a household, a business or a state budget, with the math shown.</p></div>
+    </div>
+  </section>
+  <div class="two">
+'''
+    pop = [s for s in STORIES if s.get("popular")][:3]
+    if pop:
+        h += '<section class="pop"><h2 class="blk-h">Popular</h2><ol>' + "".join(
+            f'<li><div><a href="{url(s, base)}">{esc(s["headline"])}</a><p>{esc(s.get("dek"))}</p></div></li>' for s in pop) + '</ol></section>'
+    h += f'''<section class="promo"><span class="kick">Crucible Pro</span><h2>For people who need to know first.</h2><p>Membership for readers who work in and around Washington.</p>
+      <ul><li>Three daily briefings</li><li>Breaking alerts before they hit social</li><li>The full Crucible Ledger archive</li><li>Member-only briefings and events</li></ul>
+      <a class="btn light" href="{base}membership.html">See membership</a></section>
+  </div>
+</div>
+'''
+    h += foot(base)
+    write("index.html", h)
+
+# ---------------- section pages
+def section_pages():
+    base = ""
+    for n, slug, cls in SECTIONS:
+        items = [s for s in STORIES if s.get("section") == n]
+        h = head(base, f"{n} | {NAME}", f"Latest {n} coverage from {NAME}.", f"{slug}.html")
+        h += top(base, slug)
+        h += f'<section class="page-h"><div class="wrap"><span class="kick">Coverage</span><h1>{n}</h1><p>The latest from {n}, newest first.</p></div></section>\n<div class="wrap"><div class="list">'
+        if not items: h += "<p>No stories yet.</p>"
+        for s in items:
+            h += (f'<article class="row">{kick(s)}<a class="hl" href="{url(s, base)}">{esc(s["headline"])}</a>'
+                  f'<p>{esc(s.get("dek"))}</p><div class="meta">{esc(s.get("byline"))} · {esc(when(s))}</div></article>')
+        h += '</div></div>\n' + foot(base)
+        write(f"{slug}.html", h)
+
+# ---------------- story pages
+def story_pages():
+    shutil.rmtree(os.path.join(ROOT, "s"), ignore_errors=True)
+    base = "../../"
+    for s in STORIES:
+        title = f"{s['headline']} | {NAME}"
+        path = f"s/{s['_slug']}/"
+        iso = s["_d"].strftime("%Y-%m-%d")
+        ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": s["headline"], "description": s.get("dek", ""),
+              "datePublished": iso, "author": {"@type": "Organization", "name": s.get("byline") or NAME},
+              "publisher": {"@type": "Organization", "name": NAME}}
+        extra = f'<script type="application/ld+json">{json.dumps(ld)}</script>'
+        h = head(base, title, s.get("dek") or s["headline"], path, "article", extra)
+        h += top(base, SEC_SLUG.get(s.get("section"), ""))
+        srcs = [x for x in (s.get("sources") or []) if x.get("url")]
+        src_html = ""
+        if srcs:
+            src_html = '<div class="srcs"><h3>Sources</h3><ul>' + "".join(
+                f'<li><a href="{esc(x["url"])}" rel="noopener">{esc(x.get("label") or x["url"])}</a></li>' for x in srcs) + '</ul></div>'
+        note = '<p class="analysis-note">This piece is analysis. It reflects the judgment of the author, not just the facts of the event.</p>' if s.get("analysis") else ""
+        link = f"{SITE_URL}/{path}" if SITE_URL else ""
+        share = ""
+        if link:
+            from urllib.parse import quote
+            share = f'<a class="btn ghost" href="https://x.com/intent/post?text={quote(s["headline"])}&url={quote(link)}" rel="noopener">Share on X</a>'
+        more = [x for x in STORIES if x.get("section") == s.get("section") and x is not s][:3]
+        more_html = ""
+        if more:
+            more_html = '<div class="more"><h2 class="blk-h">More from ' + esc(s.get("section")) + '</h2>' + "".join(
+                f'<article><a href="{url(x, base)}">{esc(x["headline"])}</a><div class="meta">{esc(when(x))}</div></article>' for x in more) + '</div>'
+        h += f'''<div class="wrap"><article class="story">
+  <div class="crumbs"><a href="{base}{SEC_SLUG.get(s.get("section"), "index")}.html">{esc(s.get("section"))}</a></div>
+  <div>{kick(s)}</div>
+  <h1>{esc(s["headline"])}</h1>
+  <p class="dek">{esc(s.get("dek"))}</p>
+  <div class="by"><b>{esc(s.get("byline"))}</b> · <time datetime="{iso}">{esc(when(s, short=False))}</time></div>
+  {note}
+  <div class="art-body">{md(s.get("body"))}</div>
+  {src_html}
+  <div class="share">{share}<a class="btn ghost" href="{base}newsletter.html">Get Crucible Morning</a></div>
+</article>
+<aside class="story-side">
+  <div class="mini-sign"><span class="kick">Free newsletter</span><h3>Crucible Morning</h3><p>The day in Washington, in five minutes.</p>{sign_form("em3", base)}</div>
+  {more_html}
+</aside></div>
+'''
+        h += foot(base)
+        write(path + "index.html", h)
+
+# ---------------- static pages
+def static_pages():
+    base = ""
+    # newsletter
+    h = head(base, f"Newsletter | {NAME}", "Crucible Morning: the daily briefing on Congress, the White House and policy.", "newsletter.html") + top(base, "newsletter")
+    h += f'''<section class="page-h"><div class="wrap"><span class="kick">Newsletter</span><h1>Crucible Morning</h1><p>Your five-minute briefing on Congress, the White House and policy. Free, every weekday.</p></div></section>
+<section class="band" style="margin:0"><div class="wrap"><div><h2>Join the free list</h2><p>Be first to read it when we launch.</p></div><div>{sign_form("em2", base)}<div class="fine">Free. Unsubscribe any time.</div></div></div></section>
+<div class="wrap"><div class="issue">
+  <div class="cardx"><h3>What is in every issue</h3><ol><li><b>The Big Story:</b> the one thing that moved overnight.</li><li><b>Congress:</b> votes, deadlines and the whip count.</li><li><b>White House:</b> orders, schedule and signals.</li><li><b>Policy:</b> the fine print and the cost.</li><li><b>The Ledger:</b> passed, blocked, what it costs you.</li></ol></div>
+  <div class="cardx"><h3>Our promise</h3><p>Fast, short and checked. Facts come first, and anything that is our analysis is labeled as analysis. We name our sources and correct our errors in public.</p></div>
+</div></div>
+''' + foot(base)
+    write("newsletter.html", h)
+    # membership
+    h = head(base, f"Membership | {NAME}", "Free and Crucible Pro membership options.", "membership.html") + top(base, "membership")
+    h += f'''<section class="page-h"><div class="wrap"><span class="kick">Membership</span><h1>Know first. Understand fully.</h1><p>Start free. Upgrade when you need the full picture.</p></div></section>
+<div class="wrap"><div class="tiers">
+  <div class="tier"><h2>Free</h2><div class="price">$0</div><ul><li>Crucible Morning newsletter</li><li>Top stories on the site</li><li>Daily posts on X</li></ul><a class="btn ghost" href="newsletter.html">Subscribe free</a></div>
+  <div class="tier feat"><h2>Crucible Pro</h2><div class="price">Pricing announced at launch</div><ul><li>Everything in Free</li><li>Three daily briefings</li><li>Breaking alerts</li><li>Full Crucible Ledger archive</li><li>Member briefings and events</li></ul><a class="btn" href="newsletter.html">Join the waitlist</a></div>
+  <div class="tier"><h2>Teams</h2><div class="price">Custom pricing</div><ul><li>Everything in Pro</li><li>Seats for your whole office</li><li>Custom briefings</li></ul><a class="btn ghost" href="about.html">Contact us</a></div>
+</div></div>
+''' + foot(base)
+    write("membership.html", h)
+    # about
+    mail = esc(CFG.get("contactEmail", ""))
+    h = head(base, f"About and standards | {NAME}", "Our mission, standards and disclosure.", "about.html") + top(base, "about")
+    h += f'''<section class="page-h"><div class="wrap"><span class="kick">About</span><h1>Politics, put through the fire.</h1><p>{esc(NAME)} reports what Washington passed, what it blocked, and what it costs you.</p></div></section>
+<div class="wrap"><div class="body">
+<h2>Our mission</h2>
+<p>A crucible is where materials are heated until only what is real remains. That is the job: take the noise of Congress, the White House and policy, and keep what matters. We bridge the gap between the people and the politicians who serve them.</p>
+<h2>Our standards</h2>
+<ul><li>Facts first. News is reported as news.</li><li>Analysis and commentary are always labeled as such.</li><li>We link to primary documents: bills, votes, orders, filings.</li><li>We correct errors quickly and say so publicly.</li><li>We do not publish what we cannot confirm.</li></ul>
+<h2 id="disclosure">Disclosure</h2>
+<p>{esc(NAME)} is independent. Its founder is also a political consultant whose firm, CivicBridge Strategies, works with Democratic campaigns. We say so up front, we do not cover the firm's clients without disclosure, and our coverage is not for sale. Sponsored content, if any, is labeled as such.</p>
+<h2>Contact</h2>
+<p>Tips, corrections and partnership enquiries: <a class="inl red" href="mailto:{mail}">{mail}</a>. Follow us on <a class="inl red" href="{esc(CFG.get('xUrl', '#'))}">X</a>.</p>
+</div></div>
+''' + foot(base)
+    write("about.html", h)
+    # 404
+    base = "/"
+    h = head(base, f"Page not found | {NAME}", "Page not found.", "404.html", noindex=True) + top(base)
+    h += '<section class="page-h"><div class="wrap"><span class="kick">404</span><h1>That page has melted away.</h1><p>Try the homepage, or pick a section from the menu.</p></div></section>\n' + foot(base)
+    write("404.html", h)
+    # 404 uses root-relative base only when served at root; fine on a custom domain.
+
+def feeds():
+    items = ""
+    for s in STORIES[:30]:
+        link = f"{SITE_URL}/s/{s['_slug']}/" if SITE_URL else f"s/{s['_slug']}/"
+        pub = s["_d"].strftime("%a, %d %b %Y 12:00:00 +0000")
+        items += (f"<item><title>{esc(s['headline'])}</title><link>{esc(link)}</link><guid>{esc(link)}</guid>"
+                  f"<pubDate>{pub}</pubDate><description>{esc(s.get('dek'))}</description></item>\n")
+    write("rss.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(NAME)}</title>'
+          f'<link>{esc(SITE_URL or "/")}</link><description>{esc(CFG.get("tagline", ""))}</description>\n{items}</channel></rss>\n')
+    urls = [""] + [f"{s}.html" for _, s, _ in SECTIONS] + ["newsletter.html", "membership.html", "about.html"] + [f"s/{s['_slug']}/" for s in STORIES]
+    sm = "".join(f"<url><loc>{esc(SITE_URL)}/{u}</loc></url>\n" for u in urls)
+    write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm}</urlset>\n')
+    if CFG.get("showSampleNotice"):
+        write("robots.txt", "User-agent: *\nDisallow: /\n")
+    else:
+        write("robots.txt", "User-agent: *\nAllow: /\n" + (f"Sitemap: {SITE_URL}/sitemap.xml\n" if SITE_URL else ""))
+
+if __name__ == "__main__":
+    homepage(); section_pages(); story_pages(); static_pages(); feeds()
+    print(f"Built {len(STORIES)} stories.")

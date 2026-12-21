@@ -1,0 +1,55 @@
+# Settings for Pages CMS (pagescms.org): the free editor screen for this site.
+media:
+  input: assets/uploads
+  output: /assets/uploads
+content:
+  - name: stories
+    label: Stories
+    type: file
+    path: content/stories.json
+    format: json
+    fields:
+      - name: stories
+        label: Stories
+        type: object
+        list: true
+        fields:
+          - { name: headline, label: Headline, type: string, required: true }
+          - name: section
+            label: Section
+            type: select
+            required: true
+            options:
+              values: [Congress, White House, Policy]
+          - { name: dek, label: One-line summary, type: text }
+          - { name: byline, label: Byline, type: string }
+          - { name: date, label: Date (YYYY-MM-DD), type: string, required: true, pattern: "^\\d{4}-\\d{2}-\\d{2}$" }
+          - { name: time, label: Time (optional, e.g. 7:40 AM ET), type: string }
+          - { name: body, label: Article text, type: text }
+          - { name: lead, label: Top story on homepage, type: boolean }
+          - { name: breaking, label: Show in red Breaking strip, type: boolean }
+          - { name: popular, label: Show in Popular list, type: boolean }
+          - { name: analysis, label: This is analysis or opinion (adds a label), type: boolean }
+          - { name: slug, label: Web address ending (optional, lowercase-with-dashes), type: string, pattern: "^[a-z0-9-]*$" }
+          - name: sources
+            label: Sources
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Source name, type: string }
+              - { name: url, label: Link, type: string }
+  - name: settings
+    label: Site settings
+    type: file
+    path: content/config.json
+    format: json
+    fields:
+      - { name: siteName, label: Site name, type: string }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: handle, label: X handle (no @), type: string }
+      - { name: xUrl, label: X link, type: string }
+      - { name: siteUrl, label: Website address (https://...), type: string }
+      - { name: contactEmail, label: Contact email, type: string }
+      - { name: newsletterFormAction, label: Newsletter signup form address, type: string }
+      - { name: newsletterEmailField, label: Newsletter email field name, type: string }
+      - { name: showSampleNotice, label: Show the yellow "sample content" banner, type: boolean }
