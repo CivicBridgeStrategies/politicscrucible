@@ -221,3 +221,31 @@ a.inl{display:inline;color:#fff}a.inl.red{color:var(--red);font-weight:700}
 .more article{padding:12px 0;border-bottom:1px solid var(--line)}
 .more article a{font-family:var(--serif);font-weight:700;font-size:17.5px;line-height:1.25;color:var(--navy);display:block;margin-bottom:3px}
 @media(max-width:960px){.wrap:has(>.story){grid-template-columns:minmax(0,1fr);gap:8px}.story h1{font-size:32px}.story-side{padding-top:0}}
+
+/* ---- editorial typography pass (newspaper feel): serif for reading, sans for labels ---- */
+:root{--head:'Source Serif 4',Georgia,'Times New Roman',serif}
+.lead h1{font-family:var(--head);font-weight:700;font-size:40px;line-height:1.1;letter-spacing:-.6px}
+.lead p,.cols article p,.pop li p,.row p,.story .dek{font-family:var(--head);font-weight:400;color:#3a3f4b}
+.lead p{font-size:19px;line-height:1.45}
+.latest li a,.cols article a,.pop li a,.more article a{font-family:var(--head);font-weight:700;font-size:19px;line-height:1.25;letter-spacing:-.1px}
+.cols article p{font-size:15.5px;line-height:1.45}
+.row .hl{font-family:var(--head);font-weight:700;font-size:27px;letter-spacing:-.3px}
+.row p{font-size:17.5px}
+.story h1{font-family:var(--head);font-weight:700;font-size:42px;line-height:1.1;letter-spacing:-.7px}
+.story .dek{font-size:21px;line-height:1.4;color:#3a3f4b}
+.story .by{font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:#555d6e}
+.story .by b{color:#121212}
+.art-body p,.art-body li{font-family:var(--head);font-size:20px;line-height:1.62;color:#121212}
+.art-body h2{font-family:var(--head);font-weight:700;font-size:27px}
+.art-body blockquote{font-family:var(--head);font-style:italic;font-weight:400}
+.ledger h2,.promo h2,.band h2,.mini-sign h3{font-family:var(--head);font-weight:700;letter-spacing:-.3px}
+.pop li::before{font-family:var(--head)}
+/* thin column rules, like a printed front page */
+@media(min-width:901px){
+  .hero{gap:0}.lead{padding-right:32px}
+  .latest{border-left:1px solid var(--line);padding-left:32px}
+  .cols{gap:0}
+  .cols section{padding:0 32px}.cols section:first-child{padding-left:0}.cols section:last-child{padding-right:0}
+  .cols section+section{border-left:1px solid var(--line)}
+}
+@media(max-width:900px){.lead h1{font-size:31px}.story h1{font-size:31px}.art-body p,.art-body li{font-size:19px}}
