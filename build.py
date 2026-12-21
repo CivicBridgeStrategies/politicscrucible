@@ -9,7 +9,7 @@ Writes index.html, congress.html, white-house.html, policy.html, newsletter.html
 Run it by hand with:  python3 build.py
 On GitHub it runs automatically every time you save a change (see .github/workflows/deploy.yml).
 """
-import json, os, re, shutil, html
+import json, os, re, shutil, html, hashlib
 from datetime import datetime
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -19,6 +19,7 @@ STORIES = json.load(open(os.path.join(ROOT, "content/stories.json"), encoding="u
 SECTIONS = [("Congress", "congress", ""), ("White House", "white-house", "wh"), ("Policy", "policy", "pol")]
 SEC_SLUG = {n: s for n, s, _ in SECTIONS}
 SEC_CLASS = {n: c for n, _, c in SECTIONS}
+CSS_V = hashlib.md5(open(os.path.join(ROOT, "assets/site.css"), "rb").read()).hexdigest()[:8]  # cache-buster
 SITE_URL = (CFG.get("siteUrl") or "").rstrip("/")
 NAME = CFG.get("siteName", "PoliticsCrucible")
 
@@ -122,7 +123,7 @@ def head(base, title, desc, path, og_type="website", extra="", noindex=False):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{base}assets/site.css">
+<link rel="stylesheet" href="{base}assets/site.css?v={CSS_V}">
 {extra}
 </head>
 <body>
@@ -160,7 +161,7 @@ def foot(base):
   </div>
   <div class="legal">&copy; {datetime.now().year} {esc(NAME)}. All rights reserved. {esc(NAME)} is independent. See <a class="inl" href="{base}about.html#disclosure">our disclosure</a>.</div>
 </div></footer>
-<script src="{base}assets/site.js"></script>
+<script src="{base}assets/site.js?v={CSS_V}"></script>
 </body>
 </html>
 '''
