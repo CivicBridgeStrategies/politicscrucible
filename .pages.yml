@@ -76,6 +76,7 @@ content:
           - { name: show, label: SHOW on the website, type: boolean }
           - { name: plain, label: Your plain-English version (shown instead of the official title), type: text }
           - { name: title, label: Official title (do not edit), type: string }
+          - { name: detail, label: What the official feed says about it, type: text }
           - { name: source, label: Source, type: string }
           - { name: link, label: Link, type: string }
           - { name: published, label: Published, type: string }

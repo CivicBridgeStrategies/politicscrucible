@@ -60,12 +60,16 @@ def parse_feed(raw):
         for k in ("pubDate", "published", "updated", "date"):
             if k in d and d[k].text: date = iso(d[k].text); break
         title = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", title))
-        if title and link: out.append({"title": title, "link": link, "published": date})
+        desc = ""
+        for k in ("description", "summary", "content"):
+            if k in d and d[k].text:
+                desc = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", d[k].text)).strip()[:300]; break
+        if title and link: out.append({"title": title, "link": link, "published": date, "detail": desc})
     return out
 
 def parse_fr(raw):
     data = json.loads(raw)
-    return [{"title": r.get("title", "").strip(), "link": r.get("html_url", ""), "published": iso(r.get("publication_date", ""))}
+    return [{"title": r.get("title", "").strip(), "link": r.get("html_url", ""), "published": iso(r.get("publication_date", "")), "detail": (r.get("abstract") or "")[:300]}
             for r in data.get("results", []) if r.get("title") and r.get("html_url")]
 
 def main():
@@ -89,10 +93,12 @@ def main():
             status.append({"source": s["name"], "ok": False, "detail": " | ".join(err_all), "checked": NOW}); print("FAIL", s["name"], err_all); continue
         new = 0
         for it in got[: s.get("limit", 15)]:
-            if it["link"] in known[g]: continue
+            if it["link"] in known[g]:
+                if g == "official" and it.get("detail") and not known[g][it["link"]].get("detail"): known[g][it["link"]]["detail"] = it["detail"]
+                continue
             rec = {"id": hashlib.md5(it["link"].encode()).hexdigest()[:10], "source": s["name"], "title": it["title"], "link": it["link"],
                    "published": it["published"] or NOW, "found": NOW}
-            if g == "official": rec.update({"show": False, "plain": ""})
+            if g == "official": rec.update({"show": False, "plain": "", "detail": it.get("detail", "")})
             inbox[g].append(rec); known[g][it["link"]] = rec; new += 1
         status.append({"source": s["name"], "ok": True, "detail": f"{len(got)} items read, {new} new", "checked": NOW}); print("OK  ", s["name"], len(got), "new:", new)
     for g, items in inbox.items():
