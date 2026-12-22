@@ -186,7 +186,12 @@ WIRE = sorted([i for i in load_json("content/wire_official.json", {}).get("items
               key=lambda i: i.get("published", ""), reverse=True)
 
 def wire_when(i):
-    d = parse_date((i.get("published") or "")[:10])
+    try:
+        from zoneinfo import ZoneInfo
+        from datetime import timezone
+        d = datetime.strptime(i["published"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).astimezone(ZoneInfo("America/New_York"))
+    except Exception:
+        d = parse_date((i.get("published") or "")[:10])
     return d.strftime("%b ") + str(d.day)
 
 def wire_li(i):
