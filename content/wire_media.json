@@ -1,6 +1,142 @@
 {
   "items": [
     {
+      "id": "0ca3c67b69",
+      "source": "Fox News: Politics",
+      "title": "New Israeli PM Gadi Eisenkot to present Trump with personal gift at Mar-a-Lago meeting",
+      "link": "https://www.foxnews.com/politics/new-israeli-pm-gadi-eisenkot-present-trump-personal-gift-mar-a-lago-meeting",
+      "published": "2026-12-22T18:54:48Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "cab51c5a23",
+      "source": "Axios",
+      "title": "Exclusive: Trump names Jarrod Agen as White House communications director",
+      "link": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
+      "published": "2026-12-22T18:32:43Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "2363ba25aa",
+      "source": "Fox News: Politics",
+      "title": "Outgoing GOP Sen Joni Ernst wants defeated Republican colleague to replace Hegseth as war secretary",
+      "link": "https://www.foxnews.com/politics/outgoing-gop-senator-joni-ernst-wants-defeated-republican-colleague-replace-hegseth-war-secretary",
+      "published": "2026-12-22T18:25:41Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "519c282b19",
+      "source": "Fox News: Politics",
+      "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
+      "link": "https://www.foxnews.com/politics/trump-library-foundation-agrees-buy-red-cross-building-trump-says-eyeing-white-house-expansion",
+      "published": "2026-12-22T18:07:16Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "541b1198d9",
+      "source": "Axios",
+      "title": "Red Cross blindsided by Trump's plan to buy its headquarters",
+      "link": "https://www.axios.com/2026/12/22/trump-red-cross-sale-presidents-library-foundation",
+      "published": "2026-12-22T18:02:06Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "76a0d2eb8f",
+      "source": "Fox News: Politics",
+      "title": "School's ‘absolutely insane’ gender policy for kids as young as 3 sparks push to strip federal funding",
+      "link": "https://www.foxnews.com/politics/blue-city-school-leaves-parents-dark-kids-transitioning-drawing-federal-funding-threat",
+      "published": "2026-12-22T18:00:46Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "7347085b15",
+      "source": "Axios",
+      "title": "Trump to size up Eisenkot and his staying power at their first meeting",
+      "link": "https://www.axios.com/2026/12/22/trump-eisenkot-meeting-netanyahu",
+      "published": "2026-12-22T17:55:52Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "a91da542dd",
+      "source": "Fox News: Politics",
+      "title": "Pain at the pump is finally easing — here’s how midterms factored into the cost flux",
+      "link": "https://www.foxnews.com/politics/pain-pump-finally-easing-heres-how-midterms-factored-into-cost-flux",
+      "published": "2026-12-22T17:26:23Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "6f05ce23e8",
+      "source": "Axios",
+      "title": "Trump bets old laws can contain new AI threats",
+      "link": "https://www.axios.com/2026/12/22/trump-ai-task-force-safety-regulation-laws",
+      "published": "2026-12-22T17:12:23Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "6bfa12187d",
+      "source": "Fox News: Politics",
+      "title": "Hochul backs AOC for Senate on affordability as economists warn her rent agenda could backfire",
+      "link": "https://www.foxnews.com/politics/hochul-backs-aoc-senate-affordability-economists-warn-her-rent-agenda-could-backfire",
+      "published": "2026-12-22T16:34:47Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "8f7cbbabaf",
+      "source": "Fox News: Politics",
+      "title": "Federal agent passionately defends his work during confrontation with activists: 'I wanna protect our people'",
+      "link": "https://www.foxnews.com/politics/federal-agent-passionately-defends-his-work-during-confrontation-activists-i-wanna-protect-our-people",
+      "published": "2026-12-22T16:26:59Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "31db7c2ee5",
+      "source": "Fox News: Politics",
+      "title": "‘A target on my children’s back’: ICE agents reveal how threats follow them home",
+      "link": "https://www.foxnews.com/politics/target-childrens-back-ice-agents-reveal-threats-follow-them-home",
+      "published": "2026-12-22T16:11:36Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "ef3aa1c0a6",
+      "source": "Fox News: Politics",
+      "title": "Socialism's coming to town: DSA choir rewrites beloved carols to call for taxing the rich",
+      "link": "https://www.foxnews.com/politics/socialisms-coming-town-dsa-choir-rewrites-beloved-carols-call-taxing-rich",
+      "published": "2026-12-22T16:02:36Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "5b9bd804c8",
+      "source": "Fox News: Politics",
+      "title": "El-Sayed keeps pitching Trump-branded Medicare for All with gold card bearing the president's name: 'Imagine'",
+      "link": "https://www.foxnews.com/politics/el-sayed-keeps-pitching-trump-branded-medicare-all-gold-card-bearing-presidents-name-imagine",
+      "published": "2026-12-22T13:02:36Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "168b97dfe6",
+      "source": "Fox News: Politics",
+      "title": "Pledge of Allegiance controversy raises one big assimilation question: Is a citizenship test enough?",
+      "link": "https://www.foxnews.com/politics/pledge-allegiance-controversy-raises-assimilation-question-citizenship-test-enough",
+      "published": "2026-12-22T11:00:28Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "c13097593a",
+      "source": "Axios",
+      "title": "Vance under siege after tough Turning Point",
+      "link": "https://www.axios.com/2026/12/22/vance-2028-turning-point-republican-critics",
+      "published": "2026-12-22T10:44:39Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
+      "id": "b907cb4b4d",
+      "source": "Axios",
+      "title": "The unfinished business on health care costs",
+      "link": "https://www.axios.com/2026/12/22/health-care-costs-unfinished-business-congress",
+      "published": "2026-12-22T10:30:05Z",
+      "found": "2026-12-22T19:26:38Z"
+    },
+    {
       "id": "bc285ed3b6",
       "source": "Axios",
       "title": "When Santa becomes a chatbot",
