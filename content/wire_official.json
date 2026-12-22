@@ -1,1 +1,504 @@
-{"items": []}
+{
+  "items": [
+    {
+      "id": "e9e3ce6a81",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "S.6019",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "082008845a",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "S.5985",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "986dfea868",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "S.5948",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/5948",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "cc757488c0",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.R.11270",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "f8ba99a28f",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "S.5848",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/5848",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "941244ea30",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.J.Res.213",
+      "link": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "916a0f6da7",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.J.Res.210",
+      "link": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "f81381a567",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.R.9489",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/9489",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "cccc6c1535",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.R.9416",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/9416",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "3b2c5b6e9d",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "S.4850",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/4850",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "d72435e7bf",
+      "source": "Congress.gov: On the House floor today",
+      "title": "H.R.6504",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/6504",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "e3de6167ff",
+      "source": "Congress.gov: On the House floor today",
+      "title": "S.6088",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "f22e848f9e",
+      "source": "Congress.gov: On the House floor today",
+      "title": "S.2440",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/2440",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "b66cb4ad81",
+      "source": "Congress.gov: On the House floor today",
+      "title": "S.277",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/277",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "5f9b0bd1ea",
+      "source": "Congress.gov: On the House floor today",
+      "title": "S.1262",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/1262",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "3797d7885d",
+      "source": "Congress.gov: On the House floor today",
+      "title": "S.4035",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "9d3d5a8021",
+      "source": "Congress.gov: On the House floor today",
+      "title": "S.1514",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/1514",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "4e8cf63b87",
+      "source": "Congress.gov: On the House floor today",
+      "title": "S.282",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/282",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "effc3f6958",
+      "source": "Congress.gov: On the House floor today",
+      "title": "S.620",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/620",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "dca8991036",
+      "source": "Congress.gov: On the House floor today",
+      "title": "S.296",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/296",
+      "published": "2026-12-22T00:42:15Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "10f5ccf269",
+      "source": "White House",
+      "title": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
+      "published": "2026-12-21T22:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "494d6fc974",
+      "source": "White House",
+      "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
+      "link": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+      "published": "2026-12-21T21:29:20Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "63fe34c467",
+      "source": "White House",
+      "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children’s Accounts TODAY!",
+      "link": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
+      "published": "2026-12-21T20:30:05Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "bdf0c100e0",
+      "source": "White House",
+      "title": "Presidential Message on the Seventh Birthday of the United States Space Force",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/",
+      "published": "2026-12-21T01:42:46Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "810165c87e",
+      "source": "White House",
+      "title": "President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories",
+      "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/",
+      "published": "2026-12-20T22:13:03Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "388f779587",
+      "source": "White House",
+      "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
+      "link": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
+      "published": "2026-12-19T20:11:03Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "bd75bf57aa",
+      "source": "White House",
+      "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
+      "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
+      "published": "2026-12-19T02:12:18Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "0104b224ec",
+      "source": "White House",
+      "title": "25 America First Wins This Week",
+      "link": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
+      "published": "2026-12-18T23:11:23Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "c25d03dd73",
+      "source": "White House",
+      "title": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
+      "link": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/",
+      "published": "2026-12-18T19:39:43Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "8a66c5a348",
+      "source": "White House",
+      "title": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
+      "link": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
+      "published": "2026-12-17T21:17:16Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "58b950509b",
+      "source": "White House",
+      "title": "Presidential Message on Wright Brothers Day",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
+      "published": "2026-12-17T17:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "963379f0f6",
+      "source": "White House",
+      "title": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
+      "link": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
+      "published": "2026-12-17T16:02:05Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "587238ceb5",
+      "source": "White House",
+      "title": "Congressional Bill H.R. 185 Vetoed",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
+      "published": "2026-12-17T04:58:36Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "6aef9f9a27",
+      "source": "Federal Register: Presidential documents",
+      "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
+      "published": "2026-12-17T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "0865dade36",
+      "source": "White House",
+      "title": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
+      "published": "2026-12-16T22:53:48Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "0969a06302",
+      "source": "White House",
+      "title": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
+      "link": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
+      "published": "2026-12-16T20:30:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "ade1522205",
+      "source": "Federal Register: Presidential documents",
+      "title": "Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry",
+      "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas",
+      "published": "2026-12-16T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "4a8e18cd61",
+      "source": "Federal Register: Presidential documents",
+      "title": "Establishing the National Compact To Defeat Violent Crime",
+      "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime",
+      "published": "2026-12-16T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "1bbb23ad48",
+      "source": "Federal Register: Presidential documents",
+      "title": "Protecting Americans From Foreign Extremism",
+      "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
+      "published": "2026-12-15T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "5d0b6f79e8",
+      "source": "Federal Register: Presidential documents",
+      "title": "Providing an Order of Succession Within the Department of Justice",
+      "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
+      "published": "2026-12-14T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "0f43ab5d84",
+      "source": "Federal Register: Presidential documents",
+      "title": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
+      "link": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
+      "published": "2026-12-09T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "fb56389f69",
+      "source": "Federal Register: Presidential documents",
+      "title": "National Pearl Harbor Remembrance Day, 2026",
+      "link": "https://www.federalregister.gov/documents/2026/12/09/2026-25041/national-pearl-harbor-remembrance-day-2026",
+      "published": "2026-12-09T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "0e78838329",
+      "source": "Federal Register: Presidential documents",
+      "title": "Granting Pardon to Joe Louis",
+      "link": "https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis",
+      "published": "2026-12-08T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "fa1767d2e0",
+      "source": "Federal Register: Presidential documents",
+      "title": "Presidential Determination Pursuant to Section 907 of the FREEDOM Support Act",
+      "link": "https://www.federalregister.gov/documents/2026/12/08/2026-24970/presidential-determination-pursuant-to-section-907-of-the-freedom-support-act",
+      "published": "2026-12-08T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "1ee6cb2998",
+      "source": "Federal Register: Presidential documents",
+      "title": "Continuation of the National Emergency With Respect to the Global Illicit Drug Trade",
+      "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24615/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade",
+      "published": "2026-12-03T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "60e96a1da3",
+      "source": "Federal Register: Presidential documents",
+      "title": "Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption",
+      "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption",
+      "published": "2026-12-03T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "ace74a2b59",
+      "source": "Federal Register: Presidential documents",
+      "title": "Thanksgiving Day, 2026",
+      "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24500/thanksgiving-day-2026",
+      "published": "2026-12-02T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "ba50154543",
+      "source": "Federal Register: Presidential documents",
+      "title": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
+      "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
+      "published": "2026-12-02T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "5a51799b82",
+      "source": "Federal Register: Presidential documents",
+      "title": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
+      "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking",
+      "published": "2026-12-02T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    },
+    {
+      "id": "b27713c575",
+      "source": "Federal Register: Presidential documents",
+      "title": "Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
+      "link": "https://www.federalregister.gov/documents/2026/11/27/2026-24236/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous",
+      "published": "2026-11-27T00:00:00Z",
+      "found": "2026-12-22T00:42:15Z",
+      "show": false,
+      "plain": ""
+    }
+  ]
+}
