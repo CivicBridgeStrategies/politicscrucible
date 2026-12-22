@@ -199,12 +199,19 @@ def wire_li(i):
     return (f'<li><span class="src">{esc(i.get("source"))}</span><span class="wt">{esc(text)}</span>'
             f'<span class="meta">{esc(wire_when(i))} · <a href="{esc(i["link"])}" rel="noopener">Read the official source</a></span></li>')
 
-def wire_box(base, limit=8):
-    if not WIRE: return ""
-    more = f'<a class="more-link" href="{base}wire.html">See all official wire items</a>' if len(WIRE) > limit else ""
+def wire_section(i):
+    s = i.get("source", "")
+    if s.startswith("Congress.gov"): return "Congress"
+    if s.startswith(("White House", "Federal Register")): return "White House"
+    return ""
+
+def wire_box(base, limit=8, items=None):
+    items = WIRE if items is None else items
+    if not items: return ""
+    more = f'<a class="more-link" href="{base}wire.html">See all official wire items</a>' if len(items) > limit or items is not WIRE else ""
     return (f'<section class="wire" aria-labelledby="wh"><div class="wire-h"><h2 id="wh">Official Wire</h2>'
             f'<span class="meta">Selected by our editors from government sources</span></div>'
-            f'<ul>{"".join(wire_li(i) for i in WIRE[:limit])}</ul>{more}</section>')
+            f'<ul>{"".join(wire_li(i) for i in items[:limit])}</ul>{more}</section>')
 
 def sponsor_html(base, compact=False):
     sp = CFG.get("sponsor") or {}
@@ -287,7 +294,7 @@ def section_pages():
         items = [s for s in STORIES if s.get("section") == n]
         h = head(base, f"{n} | {NAME}", f"Latest {n} coverage from {NAME}.", f"{slug}.html")
         h += top(base, slug)
-        h += f'<section class="page-h"><div class="wrap"><span class="kick">Coverage</span><h1>{n}</h1><p>The latest from {n}, newest first.</p></div></section>\n<div class="wrap"><div class="list">'
+        h += f'<section class="page-h"><div class="wrap"><span class="kick">Coverage</span><h1>{n}</h1><p>The latest from {n}, newest first.</p></div></section>\n<div class="wrap">{wire_box(base, 5, [w for w in WIRE if wire_section(w) == n])}<div class="list">'
         if not items: h += "<p>No stories yet.</p>"
         for s in items:
             h += (f'<article class="row">{kick(s)}<a class="hl" href="{url(s, base)}">{esc(s["headline"])}</a>'
