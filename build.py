@@ -1,3 +1,4 @@
+import re
 #!/usr/bin/env python3
 """PoliticsCrucible site builder. Plain Python 3, no installs needed.
 
@@ -88,6 +89,10 @@ SKYLINE = ('<svg viewBox="0 0 800 200" preserveAspectRatio="xMidYMax slice" aria
            '<path d="M80 200V120h40v80M120 200v-90h50v90M170 200V100h60v100M230 200v-70h40v70M300 200V80h30M330 200V60h30v140M360 200V40h14v160M374 200V60h30v140M404 200V80h30M434 200V100h60v100M494 200V120h50v80M544 200V130h40v70M584 200V110h50v90"/></g></svg>')
 
 def sign_form(fid, base):
+    bid = (CFG.get("newsletterBeehiivFormId") or "").strip()
+    if re.fullmatch(r"[0-9a-f-]{36}", bid):
+        return (f'<div class="embedbox"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" '
+                f'data-beehiiv-form="{bid}"></script></div>')
     emb = (CFG.get("newsletterEmbedUrl") or "").strip()
     if emb.startswith("https://embeds.beehiiv.com/") or emb.startswith("https://subscribe-forms.beehiiv.com/"):
         return (f'<div class="embedbox"><iframe src="{esc(emb)}" title="Subscribe to the newsletter" loading="lazy" '
