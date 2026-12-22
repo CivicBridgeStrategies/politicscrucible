@@ -1,138 +1,300 @@
 {
   "stories": [
     {
-      "headline": "Sample: what the new executive order does, and what it cannot do",
-      "section": "White House",
-      "dek": "Placeholder. Explain the order, the legal authority it cites, and the first obstacle.",
+      "headline": "Congress overrides Trump's veto of the Epstein files bill, a first for his second term",
+      "section": "Congress",
+      "dek": "The House voted 415–5 and the Senate 98–1, hours after the veto, so the law takes effect without the President's signature.",
       "byline": "PoliticsCrucible Staff",
-      "date": "2026-12-21",
-      "time": "7:05 AM ET",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "date": "2026-12-17",
+      "time": "",
+      "body": "President Donald Trump vetoed the Epstein Files Transparency Act II (H.R. 185) on the night of Wednesday, December 16, shortly before it would have become law without his signature. Less than a day later, Congress overrode him.\n\nThe House voted 415–5 on Thursday morning. The Senate followed that afternoon with a 98–1 vote. Sen. Tommy Tuberville of Alabama cast the only no vote. It is the first successful veto override of Trump's second term.\n\nThe bill, sponsored by Rep. Thomas Massie of Kentucky, builds on the 2025 law that ordered the Justice Department to release its Epstein records. It had passed both chambers earlier this month with almost no opposition.\n\nIn his veto message, the President argued that the bill would expose victims' private information, let state and local officials sue the attorney general, and put prosecutors and agents at risk of criminal liability. He said the Justice Department has already released every document it lawfully can, more than 3.5 million pages.\n\nLawmakers of both parties disagreed. Senate Democratic Leader Chuck Schumer called the veto \"one of the most pathetic presidential vetoes of all time.\" House Speaker Mike Johnson said he would let members make their own decision. Attorney General Todd Blanche has signaled that the Justice Department could challenge parts of the law in court.\n\n## What changes\nOur policy desk explains how the new law works: what the Justice Department can no longer do, and who can now sue.",
+      "lead": true,
+      "breaking": false,
+      "popular": true,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "White House: veto message on H.R. 185",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
+        },
+        {
+          "label": "Associated Press via OPB: House votes to override",
+          "url": "https://www.opb.org/article/2026/12/17/house-votes-overwhelmingly-to-override-trump-s-veto-of-epstein-transparency-bill-senate-comes-next/"
+        },
+        {
+          "label": "Florida Voice: Senate overrides 98-1",
+          "url": "https://flvoicenews.com/senate-overrides-trump-veto-of-epstein-files-bill-98-1-tuberville-casts-lone-no-vote/"
+        },
+        {
+          "label": "Congress.gov: H.R. 185",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/185"
+        }
+      ]
+    },
+    {
+      "headline": "Congress sends the first full farm bill since 2018 to the President",
+      "section": "Congress",
+      "dek": "The Senate passed the five-year Farm, Food, and National Security Act 88–9, a week after the House approved it 376–43.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-18",
+      "time": "",
+      "body": "Congress has finished work on the Farm, Food, and National Security Act of 2026 (H.R. 11270), the first full five-year farm bill since 2018. The Senate passed it 88–9 on Friday, December 18, and it now goes to President Trump for his signature.\n\nA week earlier, the House passed the same bill 376–43. Forty-three Republicans voted no, and every Democrat who voted supported it.\n\nThe 2018 farm law expired in 2023 and had been extended three times since. The bipartisan leaders of both agriculture committees announced the negotiated text on December 6, which left less than two weeks before the 119th Congress ends. Had it not passed, the whole process would have started over in the next Congress, where Democrats will hold the majority.\n\nThe bill reauthorizes Agriculture Department programs through fiscal year 2031. Our policy desk has a breakdown of what is in it.",
       "lead": false,
       "breaking": false,
       "popular": true,
-      "analysis": true
+      "analysis": false,
+      "sources": [
+        {
+          "label": "Farm Progress: Senate passes farm bill 88-9",
+          "url": "https://www.farmprogress.com/farm-policy/senate-passes-farm-bill-88-9"
+        },
+        {
+          "label": "DTN: House passes farm bill 376-43",
+          "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/11/house-passes-farm-bill-deal-senate"
+        },
+        {
+          "label": "Feedstuffs: Congress passes 2026 farm bill",
+          "url": "https://www.feedstuffs.com/policy/congress-gets-it-done-and-passes-2026-farm-bill"
+        },
+        {
+          "label": "Congress.gov: H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        }
+      ]
     },
     {
-      "headline": "Sample: the fine print in the spending deal nobody is talking about",
-      "section": "Policy",
-      "dek": "Placeholder. Point to the provision, the dollar figure and who is affected.",
+      "headline": "Government funded through March 19, setting up the first spending fight with Democrats in charge",
+      "section": "Congress",
+      "dek": "Trump signed a stopgap bill on December 12 after the Senate passed it 82–14 with hours to spare.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-12",
+      "time": "",
+      "body": "Congress avoided a government shutdown on Friday, December 11, when the Senate passed a stopgap spending bill 82–14, a few hours before the midnight deadline. President Trump signed it the next day, saying there would be no shutdown.\n\nThe House had passed the bill 344–74 on December 9. It keeps most federal agencies funded at current levels through March 19. The Department of Veterans Affairs, military construction and the legislative branch are funded for the full year. NPR reported it spares the country what would have been the third shutdown of 2026.\n\nThe deal was narrower than the Senate had wanted. Senators tried to assemble a larger year-end package before the new Congress takes over, but Senate Democrats blocked it. One sticking point was Democratic demands for limits on money for offensive operations in the Iran war, which the stopgap does not include. Sen. Rick Scott of Florida also briefly slowed the final vote while pushing for a vote of his own on permanent daylight saving time.\n\nThe deadline in March will be the first big spending test after Democrats take control of both the House and the Senate in January, following their gains in the November midterm elections.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "Associated Press via WABE: Trump signs bill",
+          "url": "https://www.wabe.org/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march/"
+        },
+        {
+          "label": "NPR: Senate passes stopgap bill",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+        },
+        {
+          "label": "Philadelphia Inquirer (AP): what the bill left out",
+          "url": "https://www.inquirer.com/news/nation-world/trump-shutdown-senate-house-funding-agencies-march-20261212.html"
+        }
+      ]
+    },
+    {
+      "headline": "Bill making certain threats to share child abuse images a federal crime goes to the President",
+      "section": "Congress",
+      "dek": "The James T. Woods Act passed the House 423–0 and was presented to the President on December 18.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-18",
+      "time": "",
+      "body": "A bipartisan bill that would create a new federal offense for certain threats involving child sexual abuse material is now on the President's desk.\n\nThe James T. Woods Act (S. 6019) would make it a federal crime to threaten to share child sexual abuse material in certain cases, even when no such image exists. According to the official Congress.gov summary, it would also give federal prosecutors a new tool to pursue people who coerce children into harming themselves or others.\n\nThe House passed the bill 423–0. It was presented to the President on December 18. The President has ten days, not counting Sundays, to sign it or veto it. If he does neither while Congress is in session, it becomes law.\n\nWe will update this story when the President acts.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "Congress.gov: S. 6019, James T. Woods Act",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6019"
+        }
+      ]
+    },
+    {
+      "headline": "Trump orders a 100% tariff on imported anthracite coal, starting January 11",
+      "section": "White House",
+      "dek": "The proclamation cites national security under Section 232. Partners with trade deals face lower rates.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-21",
-      "time": "6:30 AM ET",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "time": "",
+      "body": "President Trump signed a proclamation on Monday, December 21, putting a 100% duty on imported anthracite coal. It takes effect at 12:01 a.m. Eastern on January 11, 2027.\n\nThe order rests on Section 232 of the Trade Expansion Act of 1962, which lets the President restrict imports that threaten national security, following a Commerce Department investigation. Anthracite is a raw material used in electric arc furnace steelmaking, which the proclamation calls the most common way American steel is made. It says imports have surged since 2024 and that the U.S. trade surplus in anthracite has fallen 43%. These are the administration's findings.\n\nNot every country faces the full rate. For Japan, South Korea, Taiwan, Switzerland, Liechtenstein and European Union members, the combined duty would be 15%. For the United Kingdom it would be 10%. The order also allows duty refunds, called drawback, on goods made entirely from anthracite sourced from countries with trade agreements with the U.S.\n\nThe Commerce Secretary and the U.S. Trade Representative are told to negotiate with trading partners. If no deal is reached within 180 days, or an agreement proves ineffective, the President may take further steps.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "White House: Adjusting Imports of Anthracite Coal into the United States",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/"
+        }
+      ]
+    },
+    {
+      "headline": "Rubio clears the way to deport thousands of Somali refugees without green cards",
+      "section": "White House",
+      "dek": "The State Department says more than 4,440 people are affected. Refugee advocates are condemning the move.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-19",
+      "time": "",
+      "body": "Secretary of State Marco Rubio has determined that Somali nationals who were admitted to the United States as refugees, and who have not become lawful permanent residents, can lose their refugee status. The decision, announced Friday, December 19, lets the Department of Homeland Security begin removal proceedings against them.\n\nThe White House says it affects more than 4,440 people. It argues that Somali nationals cannot be screened and vetted properly because of conditions in Somalia. The State Department also tied the decision to its efforts against public benefits fraud, claiming Somali refugees disproportionately receive federal welfare. Those are the administration's assertions.\n\nRefugee advocacy group Global Refuge condemned the move, saying the people affected had gone through extensive security screening before they were admitted.\n\nThe decision follows earlier steps against Somali immigrants. The administration moved in January to end Temporary Protected Status for Somalis, and the end of that status took effect after litigation, according to reports. The latest decision applies only to those who came as refugees and have not obtained green cards.\n\nWe will follow any court challenge or guidance from the Department of Homeland Security.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "White House: Trump Administration Ends the Refugee Status of Somali Nationals",
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/"
+        },
+        {
+          "label": "Reuters via Star-Advertiser: Rubio lays groundwork",
+          "url": "https://www.staradvertiser.com/2026/12/19/breaking-news/rubio-lays-groundwork-to-deport-somali-refugees-from-u-s/"
+        },
+        {
+          "label": "DW via Times of Oman: administration moves to deport 4,400",
+          "url": "https://timesofoman.com/article/180569-trump-administration-moves-to-deport-4400-somali-refugees"
+        }
+      ]
+    },
+    {
+      "headline": "Federal offices will be closed on Christmas Eve under a Trump order",
+      "section": "White House",
+      "dek": "Executive Order 14444 excuses federal employees from duty on Thursday, December 24, with exceptions for national security and public need.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-21",
+      "time": "",
+      "body": "Federal government offices will be closed on Thursday, December 24, the day before Christmas, under an executive order the President signed on December 11.\n\nExecutive Order 14444 says all executive departments and agencies are closed that day and their employees are excused from duty. It applies to the executive branch, not to Congress or the courts.\n\nThere are exceptions. The heads of agencies may decide that certain offices, installations or employees must stay on duty for reasons of national security, defense or other public need.\n\nThe order was published in the Federal Register on December 17. If you need a federal service on December 24, check with the agency first, as some offices and services will still operate.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "White House: Executive Order 14444 (PDF)",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/eo-14444.pdf"
+        },
+        {
+          "label": "Federal Register: Providing for the Closing of Executive Departments and Agencies on December 24, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on"
+        }
+      ]
+    },
+    {
+      "headline": "White House says Trump Accounts have topped $13 billion and urges parents to claim them",
+      "section": "White House",
+      "dek": "The figure is the administration's own and includes private gifts, such as SpaceX shares and a $6.25 billion Dell foundation donation.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-21",
+      "time": "",
+      "body": "The White House said Monday that more than $13 billion has been deposited into Trump Accounts since July 4, 2026, and urged parents to claim their children's accounts this holiday season.\n\nTrump Accounts are tax-advantaged investment accounts for children. According to the White House, they can receive up to $5,000 a year. The release says the accounts already exist and parents only need to claim them, at TrumpAccounts.gov or in the Trump Accounts app, which it says takes a few minutes. Family, friends and employers can add money only after an account is claimed.\n\nThe release also describes a one-time $1,000 Treasury deposit for children born from January 1, 2025 through December 31, 2028. It gives no formal deadline for claiming an account.\n\nThe $13 billion figure is the administration's and the release does not fully itemize it. It points to a gift of SpaceX shares from Elon Musk and SpaceX that went into more than 9 million claimed accounts, and to philanthropic gifts including $6.25 billion from the Michael and Susan Dell Foundation. The release also says the accounts could grow to $100,000 or more by age 18, which is a projection, not a guarantee.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "White House: Trump Accounts Top $13 Billion",
+          "url": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/"
+        }
+      ]
+    },
+    {
+      "headline": "ACA enrollment deadline extended to December 22 after ID-verification problems",
+      "section": "Policy",
+      "dek": "Enhanced subsidies expired at the end of 2025, and experts expect more people to drop coverage.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-21",
+      "time": "",
+      "body": "If you still need health coverage for 2027 through HealthCare.gov, the deadline is Tuesday, December 22. The Trump administration extended the Affordable Care Act open enrollment deadline by one week, according to CNBC.\n\nCMS announced the extension on December 15 for states that use HealthCare.gov. The extension comes amid problems with new identity-verification requirements the agency added to the federal marketplace. A CMS spokesperson said the requirements are meant to strengthen safeguards and prevent unauthorized activity.\n\nThe deadline matters more this year because the enhanced subsidies that lowered monthly premiums for most enrollees have lapsed. Health policy experts expect many more people to drop coverage in 2026 and into 2027, CNBC reported.\n\nIf you have not finished enrolling, do it at HealthCare.gov as soon as you can. Check the site for the exact cutoff time, since we could not confirm it. States that run their own marketplaces set their own deadlines.",
       "lead": false,
       "breaking": false,
       "popular": true,
-      "analysis": false
+      "analysis": false,
+      "sources": [
+        {
+          "label": "CNBC: Trump administration extends ACA enrollment deadline to Dec. 22",
+          "url": "https://cnbc.com/2026/12/16/aca-enrollment-deadline-extended-trump-cms.html"
+        },
+        {
+          "label": "Alston & Bird: Health Care Week in Review, December 18",
+          "url": "https://www.alston.com/en/insights/publications/2026/12/health-care-week-in-review-december-18-2026"
+        }
+      ]
     },
     {
-      "headline": "Sample: the vote count to watch in the Senate this week",
-      "section": "Congress",
-      "dek": "Placeholder. Name the swing votes and the deadline.",
+      "headline": "Year-end health package heads to the President, extending Medicare and Medicaid programs through 2027",
+      "section": "Policy",
+      "dek": "The Health Care Extenders and Improvement Act passed the House 358–6 and the Senate by voice vote.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-20",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "time": "",
+      "body": "Congress has sent President Trump a year-end health care bill that extends a series of Medicare, Medicaid and public health programs through December 31, 2027.\n\nThe Health Care Extenders and Improvement Act (H.R. 11321) passed the House 358–6 on December 14. The Senate approved it by voice vote on December 20, after last-minute disagreements, and it now awaits the President's signature, according to the American Journal of Managed Care.\n\nAmong its provisions, the bill:\n- keeps Puerto Rico's higher Medicaid matching rate of 76%, delaying a scheduled drop to 55%;\n- extends Medicare physician fee schedule adjustments, the Medicare-Dependent Hospital program, the Community Health Center Fund, the National Health Service Corps and special diabetes programs;\n- requires electronic prior authorization processes and new Medicare Advantage reporting;\n- sets protocols for contaminated or misbranded infant formula;\n- adds xylazine, an animal sedative, to Schedule III of controlled substances; and\n- requires more price and claims transparency for certain services.\n\nThe bill does not renew the enhanced ACA premium subsidies, which expired at the end of 2025.",
       "lead": false,
       "breaking": false,
       "popular": false,
-      "analysis": false
+      "analysis": false,
+      "sources": [
+        {
+          "label": "American Journal of Managed Care: Year-End Health Care Package Clears Congress",
+          "url": "https://ajmc.com/view/year-end-health-care-package-clears-congress-awaits-trump-signature"
+        }
+      ]
     },
     {
-      "headline": "Sample: committee hearing preview: three questions to expect",
-      "section": "Congress",
-      "dek": "Placeholder. A short, useful preview.",
-      "byline": "PoliticsCrucible Staff",
-      "date": "2026-12-20",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
-      "lead": false,
-      "breaking": false,
-      "popular": false,
-      "analysis": false
-    },
-    {
-      "headline": "Sample: who blocked the nomination, and why now",
-      "section": "Congress",
-      "dek": "Placeholder.",
-      "byline": "PoliticsCrucible Staff",
-      "date": "2026-12-20",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
-      "lead": false,
-      "breaking": false,
-      "popular": false,
-      "analysis": false
-    },
-    {
-      "headline": "Sample: the President's schedule and what it signals",
-      "section": "White House",
-      "dek": "Placeholder. Use only confirmed schedule items.",
-      "byline": "PoliticsCrucible Staff",
-      "date": "2026-12-20",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
-      "lead": false,
-      "breaking": false,
-      "popular": false,
-      "analysis": false
-    },
-    {
-      "headline": "Sample: new agency guidance explained in plain English",
-      "section": "White House",
-      "dek": "Placeholder.",
+      "headline": "What is in the farm bill Congress just passed",
+      "section": "Policy",
+      "dek": "Year-round E15, country-of-origin labels for imported beef and a return of a rural energy program are among the provisions.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-18",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "time": "",
+      "body": "The farm bill now headed to the President covers far more than farming. Here are the provisions trade reports have confirmed.\n\n- **E15 ethanol:** the bill allows year-round sales of E15, a fuel blend with 15% ethanol.\n- **Beef labeling:** it requires country-of-origin labels on imported beef.\n- **Rural energy:** it brings back the Rural Energy for America Program, or REAP.\n- **SNAP:** it extends by two years the transition period for states' share of costs in the food assistance program. Reports we reviewed do not detail the cost-share changes.\n- **Duration:** it reauthorizes Agriculture Department programs through fiscal year 2031.\n\nSenate Agriculture Committee Chairman John Boozman said the bill builds new markets for farmers, protects voluntary conservation programs and invests in rural communities. Forty-three House Republicans voted against it.\n\nThe bill is long and we have not yet reviewed every title. We will add to this list as we confirm more provisions, including crop insurance and commodity programs.",
       "lead": false,
       "breaking": false,
       "popular": false,
-      "analysis": false
+      "analysis": false,
+      "sources": [
+        {
+          "label": "DTN: House passes farm bill",
+          "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/11/house-passes-farm-bill-deal-senate"
+        },
+        {
+          "label": "Farm Progress: Senate passes farm bill 88-9",
+          "url": "https://www.farmprogress.com/farm-policy/senate-passes-farm-bill-88-9"
+        },
+        {
+          "label": "Congress.gov: H.R. 11270",
+          "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270"
+        }
+      ]
     },
     {
-      "headline": "Sample: the veto threat, and what Congress can do about it",
-      "section": "White House",
-      "dek": "Placeholder.",
-      "byline": "PoliticsCrucible Staff",
-      "date": "2026-12-18",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
-      "lead": false,
-      "breaking": false,
-      "popular": false,
-      "analysis": false
-    },
-    {
-      "headline": "Sample: how the new rule changes your monthly costs",
+      "headline": "How the new Epstein law works: redactions, lawsuits and what the Justice Department must do",
       "section": "Policy",
-      "dek": "Placeholder. Show the cost to a household.",
+      "dek": "The override makes the Epstein Files Transparency Act II law. It limits how files can be withheld and who can sue.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-17",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "time": "",
+      "body": "The Epstein Files Transparency Act II became law on December 17 after Congress overrode the President's veto. It strengthens the 2025 law that required the Justice Department to release its Epstein records.\n\nAccording to a summary of the bill, it:\n- bars the Justice Department from withholding or redacting files on common-law privilege grounds; and\n- requires a written justification for each redaction.\n\nIt also lets Epstein's victims, state prosecutors and members of Congress sue the Justice Department in federal court if it does not comply with the original law.\n\nHow much has been released so far is in dispute. The President says the Justice Department has published more than 3.5 million pages and everything it can without violating victims' privacy. Business Today reported that the department has identified about six million pages and released nearly 3.5 million.\n\nAttorney General Todd Blanche has indicated that the Justice Department may fight parts of the law in court, so how it is carried out is not settled.",
       "lead": false,
       "breaking": false,
       "popular": false,
-      "analysis": false
-    },
-    {
-      "headline": "Sample: lobbying filings reveal who is pushing the hardest",
-      "section": "Policy",
-      "dek": "Placeholder. Cite the filing.",
-      "byline": "PoliticsCrucible Staff",
-      "date": "2026-12-17",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
-      "lead": false,
-      "breaking": false,
-      "popular": false,
-      "analysis": false
-    },
-    {
-      "headline": "Sample: the budget number, explained in one chart",
-      "section": "Policy",
-      "dek": "Placeholder.",
-      "byline": "PoliticsCrucible Staff",
-      "date": "2026-12-16",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
-      "lead": false,
-      "breaking": false,
-      "popular": false,
-      "analysis": false
+      "analysis": false,
+      "sources": [
+        {
+          "label": "White House: veto message on H.R. 185",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/"
+        },
+        {
+          "label": "Legis1: Senate votes 98-1 to override",
+          "url": "https://legis1.com/news/epstein-files-bill-senate-votes-98-1-to-override"
+        },
+        {
+          "label": "Florida Voice: Senate overrides Trump veto",
+          "url": "https://flvoicenews.com/senate-overrides-trump-veto-of-epstein-files-bill-98-1-tuberville-casts-lone-no-vote/"
+        },
+        {
+          "label": "Business Today: Congress overrides Trump's veto",
+          "url": "https://www.businesstoday.in/world/story/epstein-files-congress-overrides-trumps-veto-for-first-time-in-six-years-enacting-law-574146-2026-12-18"
+        }
+      ]
     }
   ]
 }

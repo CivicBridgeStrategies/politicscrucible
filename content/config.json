@@ -7,7 +7,7 @@
   "contactEmail": "info@civicbridgestrategies.com",
   "newsletterFormAction": "",
   "newsletterEmailField": "email",
-  "showSampleNotice": true,
+  "showSampleNotice": false,
   "sponsor": {
     "enabled": false,
     "name": "",
