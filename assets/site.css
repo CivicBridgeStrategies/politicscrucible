@@ -306,3 +306,4 @@ a.inl{display:inline;color:#fff}a.inl.red{color:var(--red);font-weight:700}
 .row .th{display:block;order:2}
 @media(max-width:600px){.row{grid-template-columns:1fr 112px;gap:14px}.latest li{grid-template-columns:1fr 92px}}
 a:hover .art{filter:brightness(1.08)}
+.archive .row.ar{display:block;padding:10px 0}.archive .row.ar .hl{font-size:19px}

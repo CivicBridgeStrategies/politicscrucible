@@ -8,7 +8,7 @@
       "date": "2026-12-17",
       "time": "",
       "body": "President Donald Trump vetoed the Epstein Files Transparency Act II (H.R. 185) on the night of Wednesday, December 16, shortly before it would have become law without his signature. The next day, Congress overrode him.\n\nThe House voted 415–5 on Thursday, December 17. The Senate followed with a 98–1 vote. Sen. Tommy Tuberville of Alabama cast the only no vote. It is the first successful veto override of Trump's second term.\n\nThe bill, sponsored by Rep. Thomas Massie of Kentucky, passed the House on December 1 and the Senate by unanimous consent on December 2.\n\nIn his veto message, the President argued that the bill would expose victims' private information, let state and local officials sue the attorney general, and put prosecutors and agents at risk of criminal liability. He said the Justice Department has already released every document it lawfully can, more than 3.5 million pages.\n\nAttorney General Todd Blanche has signaled that the Justice Department could challenge parts of the law in court.\n\nOur policy desk explains how the new law works.",
-      "lead": true,
+      "lead": false,
       "breaking": false,
       "popular": true,
       "analysis": false,
@@ -197,13 +197,13 @@
       ]
     },
     {
-      "headline": "ACA enrollment deadline extended to December 22 after ID-verification problems",
+      "headline": "ACA enrollment closes today: December 22 is the HealthCare.gov deadline",
       "section": "Policy",
-      "dek": "Enhanced subsidies expired at the end of 2025, and experts expect more people to drop coverage.",
+      "dek": "The one-week extension ends tonight. Enhanced subsidies expired at the end of 2025, and experts expect more people to drop coverage.",
       "byline": "PoliticsCrucible Staff",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "time": "",
-      "body": "If you still need health coverage for 2027 through HealthCare.gov, the deadline is Tuesday, December 22. The Trump administration extended the Affordable Care Act open enrollment deadline by one week, according to CNBC.\n\nThe extension applies to states that use HealthCare.gov and came after identity-verification problems on the federal marketplace.\n\nThe deadline matters more this year because the enhanced subsidies that lowered monthly premiums for most enrollees have lapsed. Health policy experts expect many more people to drop coverage in 2026 and into 2027, CNBC reported.\n\nIf you have not finished enrolling, do it at HealthCare.gov as soon as you can. Check the site for the exact cutoff time, since we could not confirm it. States that run their own marketplaces set their own deadlines.",
+      "body": "If you still need health coverage for 2027 through HealthCare.gov, the deadline is today, Tuesday, December 22. The Trump administration extended the Affordable Care Act open enrollment deadline by one week, according to CNBC.\n\nThe extension applies to states that use HealthCare.gov and came after identity-verification problems on the federal marketplace.\n\nThe deadline matters more this year because the enhanced subsidies that lowered monthly premiums for most enrollees have lapsed. Health policy experts expect many more people to drop coverage in 2026 and into 2027, CNBC reported.\n\nIf you have not finished enrolling, do it at HealthCare.gov as soon as you can. Check the site for the exact cutoff time, since we could not confirm it. States that run their own marketplaces set their own deadlines.",
       "lead": false,
       "breaking": false,
       "popular": true,
@@ -226,7 +226,7 @@
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-20",
       "time": "",
-      "body": "Congress has sent President Trump a year-end health care bill that extends a series of Medicare, Medicaid and public health programs through December 31, 2027.\n\nThe Health Care Extenders and Improvement Act (H.R. 11321) passed the House 358–6 on December 14. The Senate approved it by voice vote on December 20, after last-minute disagreements, and it now awaits the President's signature, according to the American Journal of Managed Care.\n\nAmong its provisions, the bill:\n- keeps Puerto Rico's higher Medicaid matching rate of 76%, delaying a scheduled drop to 55%;\n- extends Medicare physician fee schedule adjustments, the Medicare-Dependent Hospital program, the Community Health Center Fund, the National Health Service Corps and special diabetes programs;\n- requires electronic prior authorization processes and new Medicare Advantage reporting;\n- sets protocols for contaminated or misbranded infant formula;\n- adds xylazine, an animal sedative, to Schedule III of controlled substances; and\n- requires more price and claims transparency for certain services.\n\nThe enhanced ACA premium subsidies that expired at the end of 2025 have not been restored.",
+      "body": "Congress has sent President Trump a year-end health care bill that extends a series of Medicare, Medicaid and public health programs through December 31, 2027.\n\nThe Health Care Extenders and Improvement Act (H.R. 11321) passed the House 358–6 on December 14. The Senate approved it by voice vote on December 20, after last-minute disagreements, and it now awaits the President's signature, according to the American Journal of Managed Care.\n\nAmong its provisions, the bill:\n- keeps Puerto Rico's higher Medicaid matching rate of 76%, delaying a scheduled drop to 55%;\n- extends Medicare physician fee schedule adjustments, the Medicare-Dependent Hospital program, the Community Health Center Fund, the National Health Service Corps and special diabetes programs;\n- requires electronic prior authorization processes and new Medicare Advantage reporting;\n- sets protocols for contaminated or misbranded infant formula;\n- adds xylazine, an animal sedative, to Schedule III of controlled substances;\n- fully offsets a scheduled Medicare payment cut for physicians; and\n- expands price transparency requirements for hospitals and insurers.\n\nThe enhanced ACA premium subsidies that expired at the end of 2025 have not been restored.",
       "lead": false,
       "breaking": false,
       "popular": false,
@@ -235,6 +235,10 @@
         {
           "label": "American Journal of Managed Care: Year-End Health Care Package Clears Congress",
           "url": "https://ajmc.com/view/year-end-health-care-package-clears-congress-awaits-trump-signature"
+        },
+        {
+          "label": "KFF Health News: Morning Briefing, December 21 (citing Modern Healthcare)",
+          "url": "https://kffhealthnews.org/morning-briefing/monday-december-21-2026"
         }
       ]
     },
@@ -245,7 +249,7 @@
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-18",
       "time": "",
-      "body": "The farm bill now headed to the President covers far more than farming. Here are the provisions trade reports have confirmed.\n\n- **E15 ethanol:** the bill allows year-round sales of E15, a fuel blend with 15% ethanol.\n- **Beef labeling:** it requires country-of-origin labels on imported beef.\n- **Rural energy:** it brings back the Rural Energy for America Program, or REAP.\n- **SNAP:** it extends by two years the transition period for states' share of costs in the food assistance program. Reports we reviewed do not detail the cost-share changes.\n- **Duration:** it reauthorizes Agriculture Department programs through fiscal year 2031.\n\nForty-three House Republicans voted against it.\n\nThe bill is long and we have not yet reviewed every title.",
+      "body": "The farm bill now headed to the President covers far more than farming. Here are the provisions trade reports have confirmed.\n\n- **E15 ethanol:** the bill allows year-round sales of E15, a fuel blend with 15% ethanol.\n- **Beef labeling:** it requires country-of-origin labels on imported beef.\n- **Rural energy:** it brings back the Rural Energy for America Program, or REAP.\n- **SNAP:** it extends by two years the transition period for states' share of costs in the food assistance program. Reports we reviewed do not detail the cost-share changes.\n- **SNAP pause:** AP reported that the bill pauses planned SNAP cuts for two years.\n- **Duration:** it reauthorizes Agriculture Department programs through fiscal year 2031.\n\nForty-three House Republicans voted against it.\n\nThe bill is long and we have not yet reviewed every title.\n\nPresident Trump has said the bill will be signed soon. Some conservative Republicans have criticized parts of it, which we cover separately.",
       "lead": false,
       "breaking": false,
       "popular": false,
@@ -289,6 +293,292 @@
         {
           "label": "Florida Voice: Senate overrides Trump veto",
           "url": "https://flvoicenews.com/senate-overrides-trump-veto-of-epstein-files-bill-98-1-tuberville-casts-lone-no-vote/"
+        }
+      ]
+    },
+    {
+      "headline": "Congress passes sweeping limits on AI chip exports to China",
+      "section": "Congress",
+      "dek": "The House voted 331–0 on Monday, a day after the Senate passed the Export Controls Modernization Act unanimously.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-22",
+      "time": "",
+      "body": "Congress has passed a package of export controls meant to keep the most advanced American artificial intelligence chips out of China. The House voted 331–0 on Monday, December 21 to approve the bill, one day after the Senate passed it by unanimous consent in the early hours of Sunday.\n\nThe measure, S. 6088, is called the Export Controls Modernization Act. A Senate aide told Bloomberg Government it includes versions of three earlier bills: the AI Overwatch Act, the Chip Security Act and the MATCH Act. The Next Web reported that the Overwatch language would bar exports of the most powerful AI chips to U.S. adversaries, including China, Iran, Cuba and North Korea, and give Congress more say over which chips can go to China. The Chip Security Act, written by Sen. Tom Cotton of Arkansas, is aimed at improving oversight of advanced chips and preventing them from being diverted.\n\nThe provisions had been attached to a defense policy bill that failed, so lawmakers moved them as a separate package. The push followed scrutiny of the Trump administration's handling of exports, after Nvidia's most advanced chips reached China despite U.S. restrictions, according to the Pittsburgh Post-Gazette.\n\nWe have not found a White House statement on whether the President will sign the bill.",
+      "lead": true,
+      "breaking": false,
+      "popular": true,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "Democracy Now: Headlines for December 22, 2026",
+          "url": "https://www.democracynow.org/2026/12/22/headlines"
+        },
+        {
+          "label": "Newsweek: Senate approves AI chip export controls",
+          "url": "https://newsweek.com/senate-ai-chip-export-controls-china-house-vote-12844240"
+        },
+        {
+          "label": "The Next Web: Senate passes AI chip export curbs",
+          "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+        },
+        {
+          "label": "Bloomberg Government: chip export controls head to the House",
+          "url": "https://news.bgov.com/ip-law/chips-export-controls-pass-senate-head-to-house-for-votes-2"
+        },
+        {
+          "label": "Pittsburgh Post-Gazette: Congress and Nvidia exports",
+          "url": "https://www.post-gazette.com/politics/national/congress-nvidia-exports-55YEKAFAICQCNBOERTDSRIBGMY/"
+        }
+      ]
+    },
+    {
+      "headline": "Senate passes the biggest overhaul of college sports in decades and sends it to Trump",
+      "section": "Congress",
+      "dek": "The Protect College Sports Act passed 71–27. It sets national rules on athlete pay and transfers.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-20",
+      "time": "",
+      "body": "Congress has sent President Trump a sweeping overhaul of college sports. The Senate passed the Protect College Sports Act 71–27 in the early hours of Sunday, December 20, after the House approved a revised version on Tuesday.\n\nThe bill sets national rules for how athletes are paid and how they transfer. According to Scripps News, it:\n- limits international athletes to 20% of Division I team rosters, starting in 2029;\n- caps coaches' contract buyouts at less than one year of their average base salary;\n- lets schools spend an extra $27.5 million a year to retain athletes, with $5 million tied to non-revenue sports;\n- restricts spending by boosters and collectives, and requires name, image and likeness deals to be legitimate commercial endorsements;\n- gives colleges and athletic associations a limited antitrust exemption to enforce their rules; and\n- generally gives athletes five years of eligibility and one penalty-free transfer.\n\nThe bill leaves open whether athletes count as school employees. Critics say it would effectively cap what athletes can earn.\n\nSens. Ted Cruz, a Texas Republican, and Maria Cantwell, a Washington Democrat, led the effort. Sen. Eric Schmitt, a Missouri Republican, said Trump was excited about the result and that supporters hope he will sign it at a playoff game.",
+      "lead": false,
+      "breaking": false,
+      "popular": true,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "Scripps News: Congress approves sweeping overhaul of college sports",
+          "url": "https://www.scrippsnews.com/politics/senate-passes-college-sports-overhaul-and-key-surveillance-bill-but-fails-to-pass-defense-policy-package"
+        },
+        {
+          "label": "Associated Press via ABC News: Congress approves overhaul",
+          "url": "https://abc13.com/story/congress-approves-sweeping-overhaul-college-sports-sending-trump/20181828/"
+        },
+        {
+          "label": "Associated Press via OPB",
+          "url": "https://www.opb.org/article/2026/12/20/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump/"
+        }
+      ]
+    },
+    {
+      "headline": "Congress sends a sweeping veterans benefits package to the President",
+      "section": "Congress",
+      "dek": "The Take Care of America's Veterans Act passed the House 372–51. It includes help for combat-disabled retirees and surviving spouses.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-17",
+      "time": "",
+      "body": "Congress has passed a large veterans benefits bill and sent it to President Trump. The House passed the Take Care of America's Veterans Act 372–51 on Wednesday, December 16, after the Senate approved it by unanimous consent the week before, Newsweek reported.\n\nThe bill bundles dozens of earlier proposals. Two stand out:\n- **Major Richard Star Act.** It lets combat-disabled military retirees receive both their full retirement pay and their disability compensation, according to Task & Purpose.\n- **Love Lives On Act.** It stops surviving spouses of service members from losing survivor benefits if they remarry before age 55.\n\nA provision that would have tightened eligibility for sleep apnea disability pay and curtailed standalone tinnitus benefits was dropped in a bipartisan deal. Veterans' groups had opposed it. The House passed an earlier version on November 11.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "Newsweek: Congress passes major VA bill",
+          "url": "https://newsweek.com/congress-passes-major-va-bill-what-means-thousands-veterans-12834727"
+        },
+        {
+          "label": "Task & Purpose: veterans bill heads to Trump",
+          "url": "https://taskandpurpose.com/news/take-care-of-americas-veterans-passes/"
+        },
+        {
+          "label": "Newsweek: disability benefit cuts dropped",
+          "url": "https://newsweek.com/va-disability-benefit-cuts-dropped-from-major-bill-in-win-for-veterans-12819491"
+        },
+        {
+          "label": "MOAA: veterans benefits bill moves to the President's desk",
+          "url": "https://www.moaa.org/tcavapasses"
+        }
+      ]
+    },
+    {
+      "headline": "Congress heads home for the holidays with defense bill unfinished",
+      "section": "Congress",
+      "dek": "The Senate cast its last votes on Sunday and the House on Monday. A new Congress convenes in January.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-22",
+      "time": "",
+      "body": "The 119th Congress has finished its work for the year. The Senate held its final votes on Sunday, December 20, and the House cast its last votes on Monday, December 21. The House is not in session on December 22 or 23 and holds a brief pro forma session on December 24, according to the House Republican Cloakroom.\n\nNot everything got done. NBC News reported that senators left critical military spending decisions unfinished, and a defense policy package failed in the Senate this weekend. Lawmakers did pass the farm bill, a stopgap spending bill, a veterans benefits package, a college sports overhaul and the chip export controls.\n\nNPR described a Congress with razor-thin Republican majorities that allowed three government shutdowns, struggled to advance routine procedural votes and lost time to attendance problems. A new Congress convenes in January, with Democrats set to take control of both the House and the Senate.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "NPR: The legacy of the outgoing Congress",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy"
+        },
+        {
+          "label": "NBC/KYMA: Congress' legislative session enters final week",
+          "url": "https://kyma.com/decision-politics/national-politics/2026/12/21/congress-legislative-session-enters-final-week/"
+        },
+        {
+          "label": "House Republican Cloakroom: schedule",
+          "url": "https://repcloakroom.house.gov/leader_daily/12232"
+        },
+        {
+          "label": "The Next Web: defense bill failed, chip curbs moved separately",
+          "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+        }
+      ]
+    },
+    {
+      "headline": "Trump to meet Israel's prime minister in Palm Beach after Trump Accounts event",
+      "section": "White House",
+      "dek": "The White House schedule lists a closed-press working visit on Tuesday afternoon.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-22",
+      "time": "",
+      "body": "President Trump is spending the week before Christmas in Palm Beach, Florida, according to the White House press pool schedule. On Monday, December 21 he made an announcement on Trump Accounts. On Tuesday, December 22, the schedule lists a working visit with the prime minister of Israel at 5:00 p.m. Eastern, closed to reporters.\n\nTuesday also includes morning \"Executive Time\" and an afternoon intelligence briefing, both closed to the press.\n\nThe White House has not said what the two leaders will discuss. Monday's Trump Accounts event, which the administration used to claim more than $13 billion in deposits, is covered in our earlier report.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "White House Press Pool: weekly schedule, December 21–27",
+          "url": "https://x.com/WHPressPool/status/2134818455798927580"
+        },
+        {
+          "label": "White House: President Trump makes an announcement on Trump Accounts",
+          "url": "https://www.whitehouse.gov/videos/president-trump-makes-an-announcement-on-trump-accounts/"
+        }
+      ]
+    },
+    {
+      "headline": "What Trump's violent crime order asks states to do",
+      "section": "White House",
+      "dek": "Executive Order 14443 creates a National Compact to Defeat Violent Crime. It is built on separate deals with each state.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-10",
+      "time": "",
+      "body": "President Trump signed an executive order on Thursday, December 10 that directs the Justice Department to build a \"National Compact to Defeat Violent Crime\" with the states. The order was signed at the FBI National Academy in Quantico, Virginia, and published in the Federal Register on December 16 as Executive Order 14443.\n\nUnder the order, the Attorney General is to set up the compact with the White House Office of Intergovernmental Affairs, develop model state legislation within 45 days, and work with governors and legislatures to adopt it. Trade and news reports describe model provisions that include pretrial detention for repeat felons and adult prosecution for minors who commit serious violent offenses. The Justice Department is told to prioritize help for states that join, including grants, federal law enforcement deployments and training.\n\nThe order says this is not an interstate compact under the Constitution. It is a set of separate arrangements between the federal government and each participating state, and carrying it out depends on existing law and available funding. A federal order cannot rewrite state criminal law, so any new penalties would need state legislatures to act.\n\nThe order's opening text says the administration has achieved the largest reduction in violent crime ever recorded. That is the administration's own claim.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "White House: Establishing the National Compact to Defeat Violent Crime",
+          "url": "https://whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime"
+        },
+        {
+          "label": "White House: fact sheet",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/"
+        },
+        {
+          "label": "Federal Register (public inspection): Executive Order 14443",
+          "url": "https://public-inspection.federalregister.gov/2026-25680.pdf"
+        },
+        {
+          "label": "Officer.com: President Trump establishes National Compact",
+          "url": "https://www.officer.com/command-hq/technology/computers-software/crime-analytics/news/55424603/president-trump-establishes-national-compact-to-defeat-violent-crime"
+        },
+        {
+          "label": "Police1: order targets gangs and repeat offenders",
+          "url": "https://www.police1.com/legal/trump-order-targets-gangs-repeat-offenders-and-lenient-local-officials"
+        }
+      ]
+    },
+    {
+      "headline": "Trump praises the farm bill and says it will be signed soon, as some conservatives push back",
+      "section": "White House",
+      "dek": "Critics on the right object to its handling of farmland sales, SNAP and pesticide reviews.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-19",
+      "time": "",
+      "body": "President Trump has praised Congress for passing the farm bill and said it will soon be signed, while some conservative Republicans have attacked parts of it. In a Truth Social post, Trump called it a strong bipartisan victory and noted that he signed the previous farm bill in December 2018, according to the conservative outlet Just the News. Agriculture Secretary Brooke Rollins called the bill transformative.\n\nJust the News reported that critics on the right, including members of the \"Make America Healthy Again\" movement, object to provisions that they say:\n- leave foreign adversaries able to buy American farmland;\n- delay SNAP changes that Trump had backed; and\n- extend the EPA's deadline for pesticide safety reviews by five years, which critics say extends a liability shield for pesticide makers.\n\nRep. Tim Burchett, a Tennessee Republican, said about 80% of the bill goes to food stamps. We have not independently verified that figure. AP reported that the bill pauses planned SNAP cuts for two years.\n\nBoth chambers passed the bill by wide margins, 376–43 in the House and 88–9 in the Senate. All 52 no votes came from Republicans, Just the News reported.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "Just the News: Trump praises farm bill as MAHA Republicans pull it apart",
+          "url": "https://justthenews.com/politics-policy/health/trump-praises-bipartisan-farm-bill-maha-republicans-pull-it-apart"
+        },
+        {
+          "label": "Associated Press via WCAX: Congress passes farm bill, delaying SNAP costs",
+          "url": "https://wlos.com/news/nation-world/gallery/congress-passes-first-farm-bill-in-years-delaying-new-costs-for-states-running-snap?photo=1"
+        }
+      ]
+    },
+    {
+      "headline": "FDA proposes the first major rewrite of its clinical trial rules in nearly 40 years",
+      "section": "Policy",
+      "dek": "The proposal would make quality management mandatory and sets up a faster path for early human trials.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-21",
+      "time": "",
+      "body": "The Food and Drug Administration has proposed what it calls the first major overhaul of its clinical trial rules in nearly 40 years. The agency announced the proposal on Friday, December 18, and it was scheduled to be published in the Federal Register on Monday, December 21, with comments due March 21, 2027, according to the law firm Hogan Lovells.\n\nThe proposal rewrites the responsibilities of drug and biologics sponsors and clinical investigators. FDA officials say the current rules have not been significantly revised since 1987 and do not reflect how trials are run today. Under the proposal, quality management would become mandatory, sponsors would need written agreements before outside service providers start work, and oversight would be based on risk. The change is meant to reduce paperwork and align U.S. rules with international guidelines.\n\nThe agency also picked nine pairs of drug developers and research institutions, from more than 100 applicants, for an expedited pilot for early human trials. STAT reported the pilot aims to cut early-stage development timelines by 6 to 12 months. Both steps are part of Operation TrialBlazer, an HHS effort launched in June.\n\nThe rule is a proposal, so it could change after the public comment period.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "HHS: FDA proposes first major clinical trial overhaul in 40 years",
+          "url": "https://www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html"
+        },
+        {
+          "label": "STAT: FDA proposes rule to speed up clinical trials",
+          "url": "https://statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials"
+        },
+        {
+          "label": "Hogan Lovells: FDA proposes overhaul of clinical trial rules",
+          "url": "https://hlc.com/en/publications/fda-proposes-overhaul-of-clinical-trial-rules"
+        },
+        {
+          "label": "RAPS: This Week at FDA",
+          "url": "https://www.raps.org/resource/this-week-at-fda-fda-proposes-clinical-trial-overhaul-names-ind-pilot-participants-and-more.html"
+        }
+      ]
+    },
+    {
+      "headline": "Medicare sets the rules for delivering negotiated drug prices in 2028",
+      "section": "Policy",
+      "dek": "CMS final guidance covers manufacturers, plans, pharmacies and Part B providers, including refunds.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-21",
+      "time": "",
+      "body": "The Centers for Medicare & Medicaid Services has issued final guidance on how drug manufacturers must make Medicare's negotiated prices available in 2028. The agency released the guidance on December 17, according to a summary from EY, and the Federal Register published the notice on December 21.\n\nThe negotiated price is called the \"maximum fair price,\" and it comes from the drug price negotiation program created by the Inflation Reduction Act of 2022. The guidance covers drugs paid for under Part B, which are typically administered by doctors, as well as drugs bought at pharmacies.\n\nIt sets out responsibilities for manufacturers, drug plans, pharmacies and Part B providers, including how claims are verified and how refunds are handled. The details are mainly for drugmakers and pharmacies. For patients, the practical effect is that the negotiated prices are meant to reach them at the pharmacy counter or the doctor's office.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "Federal Register: Medicare Drug Price Negotiation Program Final Guidance",
+          "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25858/medicare-program-inflation-reduction-act-of-2022-ira-medicare-drug-price-negotiation-program-final"
+        },
+        {
+          "label": "EY: This Week in Health Policy for December 21",
+          "url": "https://taxnews.ey.com/news/2026-2723-this-week-in-health-policy-for-december-21"
+        }
+      ]
+    },
+    {
+      "headline": "Administration moves to let stay-at-home parents qualify for federal child care aid",
+      "section": "Policy",
+      "dek": "The plan would open a program for low-income working families to married couples where one parent stays home, NPR reported.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-22",
+      "time": "",
+      "body": "The Trump administration wants to widen a federal child care program to include married stay-at-home parents whose spouses work, NPR reported Tuesday. NPR said the Department of Health and Human Services announced the plan in a press release that calls it part of the administration's \"pro-family agenda.\" NPR also said the proposal considers the immigration status of a child's parents. Its summary gave no start date.\n\nNPR reported that the program does not have enough money to meet current demand, so the change would put more families in competition for the same funds. Naomi Cahn, a University of Virginia law professor, told NPR the move does not fix the underlying shortcomings of the U.S. child care system.\n\nNPR's short summary does not name the program. Earlier reporting does. In September, The New York Times reported on a draft rule that would let married couples with one stay-at-home parent collect subsidies from the Child Care and Development Fund. That fund is meant to help low-income working families, and the subsidy typically runs about $9,000 per child per year. The Philadelphia Inquirer reported that the change could be made without Congress.\n\nWe have not seen the full HHS release, so details such as income limits and timing may differ from the earlier reporting.",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false,
+      "sources": [
+        {
+          "label": "NPR Illinois: 119th Congress comes to a close; Trump aims to expand federal childcare program",
+          "url": "https://www.nprillinois.org/2026-12-22/119th-congress-comes-to-a-close-and-trump-aims-to-expand-federal-childcare-program"
+        },
+        {
+          "label": "Philadelphia Inquirer: Trump officials draft plan to pay at-home parents",
+          "url": "https://www.inquirer.com/news/nation-world/trump-vance-draft-rule-change-subsidize-stay-home-parents-fund-working-childcare-daycare-20260906.html"
+        },
+        {
+          "label": "Honolulu Star-Advertiser: draft plan reported by The New York Times",
+          "url": "https://www.staradvertiser.com/2026/09/05/hawaii-news/trump-officials-draft-plan-to-pay-at-home-parents-using-funds-for-working-ones/"
         }
       ]
     }
