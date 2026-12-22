@@ -50,6 +50,7 @@ content:
       - { name: xUrl, label: X link, type: string }
       - { name: siteUrl, label: Website address (https://...), type: string }
       - { name: contactEmail, label: Contact email, type: string }
+      - { name: newsletterEmbedUrl, label: "Newsletter embed address (beehiiv: https://embeds.beehiiv.com/...)", type: string }
       - { name: newsletterFormAction, label: Newsletter signup form address, type: string }
       - { name: newsletterEmailField, label: Newsletter email field name, type: string }
       - { name: showSampleNotice, label: Show the yellow "sample content" banner, type: boolean }

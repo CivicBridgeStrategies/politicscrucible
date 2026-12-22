@@ -270,3 +270,5 @@ a.inl{display:inline;color:#fff}a.inl.red{color:var(--red);font-weight:700}
 .sponsor .sp-text{display:grid;font-size:14.5px;color:#434c5f}
 .sponsor .sp-text b{color:var(--navy)}
 .sponsor.compact{margin:0 0 24px}
+
+.embedbox{background:#fff;border-radius:6px;padding:8px 10px;max-width:100%;overflow:hidden}.embedbox iframe{display:block;max-width:100%}
