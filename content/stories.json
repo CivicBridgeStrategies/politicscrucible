@@ -1,15 +1,17 @@
 {
   "stories": [
     {
+      "headline": "TEST: editor works",
       "section": "Congress",
-      "headline": "Sample lead: the bill that passed overnight, and the one line that will cost you",
-      "dek": "Placeholder text. Replace with your top story: what Congress passed or blocked, who voted how, and what it means for readers.",
+      "dek": "Testing this to see how it works ",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-21",
       "time": "7:40 AM ET",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "body": "Testing to see how it works on the site. ",
       "lead": true,
+      "breaking": false,
       "popular": true,
+      "analysis": false,
       "sources": [
         {
           "label": "Example: congress.gov bill text",
@@ -18,106 +20,138 @@
       ]
     },
     {
-      "section": "White House",
       "headline": "Sample: what the new executive order does, and what it cannot do",
+      "section": "White House",
       "dek": "Placeholder. Explain the order, the legal authority it cites, and the first obstacle.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-21",
       "time": "7:05 AM ET",
       "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "lead": false,
+      "breaking": false,
       "popular": true,
       "analysis": true
     },
     {
-      "section": "Policy",
       "headline": "Sample: the fine print in the spending deal nobody is talking about",
+      "section": "Policy",
       "dek": "Placeholder. Point to the provision, the dollar figure and who is affected.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-21",
       "time": "6:30 AM ET",
       "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
-      "popular": true
+      "lead": false,
+      "breaking": false,
+      "popular": true,
+      "analysis": false
     },
     {
-      "section": "Congress",
       "headline": "Sample: the vote count to watch in the Senate this week",
+      "section": "Congress",
       "dek": "Placeholder. Name the swing votes and the deadline.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-20",
-      "time": "",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short"
+      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false
     },
     {
-      "section": "Congress",
       "headline": "Sample: committee hearing preview: three questions to expect",
+      "section": "Congress",
       "dek": "Placeholder. A short, useful preview.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-20",
-      "time": "",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short"
+      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false
     },
     {
-      "section": "Congress",
       "headline": "Sample: who blocked the nomination, and why now",
+      "section": "Congress",
       "dek": "Placeholder.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-20",
-      "time": "",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short"
+      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false
     },
     {
-      "section": "White House",
       "headline": "Sample: the President's schedule and what it signals",
+      "section": "White House",
       "dek": "Placeholder. Use only confirmed schedule items.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-20",
-      "time": "",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short"
+      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false
     },
     {
-      "section": "White House",
       "headline": "Sample: new agency guidance explained in plain English",
-      "dek": "Placeholder.",
-      "byline": "PoliticsCrucible Staff",
-      "date": "2026-12-18",
-      "time": "",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short"
-    },
-    {
       "section": "White House",
-      "headline": "Sample: the veto threat, and what Congress can do about it",
       "dek": "Placeholder.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-18",
-      "time": "",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short"
+      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false
     },
     {
-      "section": "Policy",
+      "headline": "Sample: the veto threat, and what Congress can do about it",
+      "section": "White House",
+      "dek": "Placeholder.",
+      "byline": "PoliticsCrucible Staff",
+      "date": "2026-12-18",
+      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false
+    },
+    {
       "headline": "Sample: how the new rule changes your monthly costs",
+      "section": "Policy",
       "dek": "Placeholder. Show the cost to a household.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-17",
-      "time": "",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short"
+      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false
     },
     {
-      "section": "Policy",
       "headline": "Sample: lobbying filings reveal who is pushing the hardest",
+      "section": "Policy",
       "dek": "Placeholder. Cite the filing.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-17",
-      "time": "",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short"
+      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false
     },
     {
-      "section": "Policy",
       "headline": "Sample: the budget number, explained in one chart",
+      "section": "Policy",
       "dek": "Placeholder.",
       "byline": "PoliticsCrucible Staff",
       "date": "2026-12-16",
-      "time": "",
-      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short"
+      "body": "SAMPLE ARTICLE TEXT. This is placeholder copy that shows how a story page looks.\n\nWrite your reporting here. Separate paragraphs with a blank line. Use **bold** for emphasis and [link text](https://example.com) for links.\n\n## A subheading\n\nShort paragraphs and plain language work best on a phone.\n\n- Bullet lists work too\n- Keep them short",
+      "lead": false,
+      "breaking": false,
+      "popular": false,
+      "analysis": false
     }
   ]
 }
