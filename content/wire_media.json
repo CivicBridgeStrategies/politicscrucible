@@ -1,6 +1,94 @@
 {
   "items": [
     {
+      "id": "bc285ed3b6",
+      "source": "Axios",
+      "title": "When Santa becomes a chatbot",
+      "link": "https://www.axios.com/2026/12/22/ai-chatbots-santa-claus",
+      "published": "2026-12-22T10:20:08Z",
+      "found": "2026-12-22T10:24:51Z"
+    },
+    {
+      "id": "885f0fd450",
+      "source": "Axios",
+      "title": "Scoop: GOP mobilizes to save Electoral College",
+      "link": "https://www.axios.com/2026/12/22/national-popular-vote-compact-electoral-college",
+      "published": "2026-12-22T10:20:07Z",
+      "found": "2026-12-22T10:24:51Z"
+    },
+    {
+      "id": "7a2a109f78",
+      "source": "Axios",
+      "title": "Scoop: Anthropic's AI pause isn't actually slowing it down",
+      "link": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+      "published": "2026-12-22T10:10:05Z",
+      "found": "2026-12-22T10:24:51Z"
+    },
+    {
+      "id": "fd32f55502",
+      "source": "Fox News: Politics",
+      "title": "Trump official splits lawmakers on whether scandal should send him packing",
+      "link": "https://www.foxnews.com/politics/trump-official-splits-lawmakers-whether-scandal-should-send-him-packing",
+      "published": "2026-12-22T10:00:47Z",
+      "found": "2026-12-22T10:24:51Z"
+    },
+    {
+      "id": "fd1baa7477",
+      "source": "Fox News: Politics",
+      "title": "'Moderate' senator's pick to replace her in the Senate sets off wave of conservative backlash: 'Dr. Death'",
+      "link": "https://www.foxnews.com/politics/moderate-senators-pick-replace-senate-sets-wave-conservative-backlash-dr-death",
+      "published": "2026-12-22T10:00:43Z",
+      "found": "2026-12-22T10:24:51Z"
+    },
+    {
+      "id": "1f04b23817",
+      "source": "Fox News: Politics",
+      "title": "Singham-linked groups plot day-one Capitol Hill protests as DSA-backed flank enters Democratic Congress",
+      "link": "https://www.foxnews.com/politics/singham-linked-groups-plot-day-one-capitol-hill-protests-dsa-backed-flank-enters-democratic-congress",
+      "published": "2026-12-22T10:00:09Z",
+      "found": "2026-12-22T10:24:51Z"
+    },
+    {
+      "id": "4dd770ab2e",
+      "source": "Fox News: Politics",
+      "title": "State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security",
+      "link": "https://www.foxnews.com/politics/state-department-revokes-visas-latin-america-china",
+      "published": "2026-12-22T08:05:04Z",
+      "found": "2026-12-22T10:24:51Z"
+    },
+    {
+      "id": "58af8dc446",
+      "source": "Fox News: Politics",
+      "title": "Pro-life group sets 'modest' bar on abortion for 2028 GOP field with Iowa pledge",
+      "link": "https://www.foxnews.com/politics/pro-life-group-sets-modest-bar-abortion-2028-gop-field-iowa-pledge",
+      "published": "2026-12-22T04:20:55Z",
+      "found": "2026-12-22T10:24:51Z"
+    },
+    {
+      "id": "09039aab3d",
+      "source": "Fox News: Politics",
+      "title": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
+      "link": "https://www.foxnews.com/politics/asra-nomani-anthropic-constitution-claude-ai-dignity-love-fun",
+      "published": "2026-12-22T02:48:56Z",
+      "found": "2026-12-22T10:24:51Z"
+    },
+    {
+      "id": "418a07986e",
+      "source": "Axios",
+      "title": "Assassinated scientist led Iran's chemical weapons effort, sources say",
+      "link": "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons",
+      "published": "2026-12-22T01:58:13Z",
+      "found": "2026-12-22T10:24:51Z"
+    },
+    {
+      "id": "6fbff9ab43",
+      "source": "Fox News: Politics",
+      "title": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
+      "link": "https://www.foxnews.com/politics/kentucky-democrat-who-campaigned-public-safety-lands-behind-bars-weeks-before-taking-office",
+      "published": "2026-12-22T01:48:54Z",
+      "found": "2026-12-22T10:24:51Z"
+    },
+    {
       "id": "6eb8a693e4",
       "source": "Fox News: Politics",
       "title": "Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts",

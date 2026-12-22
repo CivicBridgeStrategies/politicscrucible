@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "id": "63288d314b",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.R.9237",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/9237",
+      "published": "2026-12-22T10:24:51Z",
+      "found": "2026-12-22T10:24:51Z",
+      "show": false,
+      "plain": "",
+      "detail": "Major Richard Star Take Care of America’s Veterans Act"
+    },
+    {
+      "id": "8548a46862",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.R.8481",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/8481",
+      "published": "2026-12-22T10:24:51Z",
+      "found": "2026-12-22T10:24:51Z",
+      "show": false,
+      "plain": "",
+      "detail": "Kayleigh’s Law Act of 2026"
+    },
+    {
       "show": false,
       "plain": "Congress Targets Child Sextortion Even When No Image Exists",
       "title": "S.6019",
