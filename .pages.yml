@@ -53,3 +53,48 @@ content:
       - { name: newsletterFormAction, label: Newsletter signup form address, type: string }
       - { name: newsletterEmailField, label: Newsletter email field name, type: string }
       - { name: showSampleNotice, label: Show the yellow "sample content" banner, type: boolean }
+      - name: sponsor
+        label: Sponsor spot (always shown with a Sponsored label)
+        type: object
+        fields:
+          - { name: enabled, label: Show the sponsor spot, type: boolean }
+          - { name: name, label: Sponsor name, type: string }
+          - { name: headline, label: One-line message, type: string }
+          - { name: url, label: Link when clicked (https://...), type: string }
+          - { name: image, label: Logo or banner (optional), type: image }
+  - name: wire_official
+    label: "Wire inbox: Official (you choose what to show)"
+    type: file
+    path: content/wire_official.json
+    format: json
+    fields:
+      - name: items
+        label: Official headlines
+        type: object
+        list: true
+        fields:
+          - { name: show, label: SHOW on the website, type: boolean }
+          - { name: plain, label: Your plain-English version (shown instead of the official title), type: text }
+          - { name: title, label: Official title (do not edit), type: string }
+          - { name: source, label: Source, type: string }
+          - { name: link, label: Link, type: string }
+          - { name: published, label: Published, type: string }
+          - { name: found, label: Found, type: string }
+          - { name: id, label: ID, type: string }
+  - name: wire_media
+    label: "Media Watch (private, never published)"
+    type: file
+    path: content/wire_media.json
+    format: json
+    fields:
+      - name: items
+        label: Headlines from news outlets
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Headline, type: string }
+          - { name: source, label: Outlet, type: string }
+          - { name: link, label: Link, type: string }
+          - { name: published, label: Published, type: string }
+          - { name: found, label: Found, type: string }
+          - { name: id, label: ID, type: string }

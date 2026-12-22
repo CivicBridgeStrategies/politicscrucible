@@ -1,0 +1,12 @@
+{
+  "note": "Each source tries its addresses in order and uses the first that works. group 'official' can be shown publicly after you tick Show. group 'media' is private (headline and link only, never published).",
+  "sources": [
+    {"name": "Congress.gov: Bills presented to the President", "group": "official", "type": "rss", "limit": 10, "urls": ["https://www.congress.gov/rss/presented-to-president.xml"]},
+    {"name": "Congress.gov: On the House floor today", "group": "official", "type": "rss", "limit": 10, "urls": ["https://www.congress.gov/rss/house-floor-today.xml"]},
+    {"name": "Congress.gov: On the Senate floor today", "group": "official", "type": "rss", "limit": 10, "urls": ["https://www.congress.gov/rss/senate-floor-today.xml"]},
+    {"name": "Federal Register: Presidential documents", "group": "official", "type": "federal_register", "limit": 15, "urls": ["https://www.federalregister.gov/api/v1/documents.json?conditions%5Btype%5D%5B%5D=PRESDOCU&order=newest&per_page=15"]},
+    {"name": "White House", "group": "official", "type": "rss", "limit": 15, "urls": ["https://www.whitehouse.gov/feed/", "https://www.whitehouse.gov/news/feed/"]},
+    {"name": "Fox News: Politics", "group": "media", "type": "rss", "limit": 15, "urls": ["https://moxie.foxnews.com/google-publisher/politics.xml"]},
+    {"name": "Axios", "group": "media", "type": "rss", "limit": 15, "urls": ["https://api.axios.com/feed/"]}
+  ]
+}

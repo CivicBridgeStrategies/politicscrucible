@@ -249,3 +249,24 @@ a.inl{display:inline;color:#fff}a.inl.red{color:var(--red);font-weight:700}
   .cols section+section{border-left:1px solid var(--line)}
 }
 @media(max-width:900px){.lead h1{font-size:31px}.story h1{font-size:31px}.art-body p,.art-body li{font-size:19px}}
+
+/* ---- official wire + sponsor ---- */
+.wire{background:#fff;border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:4px;padding:20px 24px;margin:8px 0 24px}
+.wire-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.wire-h h2{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+.wire ul,.wire-list{list-style:none;margin:0;padding:0}
+.wire li{display:grid;gap:3px;padding:12px 0;border-top:1px solid var(--line)}
+.wire .src{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.wire .wt{font-family:var(--head,Georgia,serif);font-weight:600;font-size:18px;line-height:1.3;color:var(--navy)}
+.wire .meta a{color:var(--red);font-weight:600}
+.more-link{display:inline-block;margin-top:8px;font-weight:700;font-size:14px;color:var(--red)}
+.wirepage .wire-list li{display:grid;gap:3px;padding:14px 0;border-bottom:1px solid var(--line)}
+.wirepage .src{font-size:11.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.wirepage .wt{font-family:var(--head,Georgia,serif);font-weight:600;font-size:19px;color:var(--navy)}
+.sponsor{margin:20px 0 0;border:1px solid var(--line);background:#fff;border-radius:4px;padding:10px 14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.sponsor .sp-label{font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.sponsor a{display:flex;gap:14px;align-items:center;flex:1;min-width:0}
+.sponsor img{max-height:48px;max-width:160px;object-fit:contain}
+.sponsor .sp-text{display:grid;font-size:14.5px;color:#434c5f}
+.sponsor .sp-text b{color:var(--navy)}
+.sponsor.compact{margin:0 0 24px}

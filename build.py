@@ -156,7 +156,7 @@ def foot(base):
   <div class="fc">
     <div><div class="fb">Politics<i>Crucible</i></div><p>The melting point of politics. What Washington passed, what it blocked, and what it costs you.</p></div>
     <div><h4>Coverage</h4>{''.join(f'<a href="{base}{s}.html">{n}</a>' for n, s, _ in SECTIONS)}</div>
-    <div><h4>{esc(NAME)}</h4><a href="{base}newsletter.html">Newsletter</a><a href="{base}membership.html">Membership</a><a href="{base}about.html">About and standards</a><a href="{base}rss.xml">RSS</a></div>
+    <div><h4>{esc(NAME)}</h4><a href="{base}newsletter.html">Newsletter</a><a href="{base}membership.html">Membership</a><a href="{base}about.html">About and standards</a><a href="{base}wire.html">Official Wire</a><a href="{base}rss.xml">RSS</a></div>
     <div><h4>Connect</h4><a href="{esc(CFG.get('xUrl', '#'))}">X: @{esc(CFG.get('handle', ''))}</a>{f'<a href="mailto:{esc(mail)}">{esc(mail)}</a>' if mail else ''}</div>
   </div>
   <div class="legal">&copy; {datetime.now().year} {esc(NAME)}. All rights reserved. {esc(NAME)} is independent. See <a class="inl" href="{base}about.html#disclosure">our disclosure</a>.</div>
@@ -176,6 +176,50 @@ def kick(s):
     a = ' <span class="badge">Analysis</span>' if s.get("analysis") else ""
     return f'<span class="kick {c}">{esc(s.get("section"))}</span>{a}'
 
+
+# ---------------- wire (official headlines you chose to show) and sponsor
+def load_json(path, default):
+    try: return json.load(open(os.path.join(ROOT, path), encoding="utf-8"))
+    except Exception: return default
+
+WIRE = sorted([i for i in load_json("content/wire_official.json", {}).get("items", []) if i.get("show") and i.get("link", "").startswith("http")],
+              key=lambda i: i.get("published", ""), reverse=True)
+
+def wire_when(i):
+    d = parse_date((i.get("published") or "")[:10])
+    return d.strftime("%b ") + str(d.day)
+
+def wire_li(i):
+    text = (i.get("plain") or "").strip() or i.get("title", "")
+    return (f'<li><span class="src">{esc(i.get("source"))}</span><span class="wt">{esc(text)}</span>'
+            f'<span class="meta">{esc(wire_when(i))} · <a href="{esc(i["link"])}" rel="noopener">Read the official source</a></span></li>')
+
+def wire_box(base, limit=8):
+    if not WIRE: return ""
+    more = f'<a class="more-link" href="{base}wire.html">See all official wire items</a>' if len(WIRE) > limit else ""
+    return (f'<section class="wire" aria-labelledby="wh"><div class="wire-h"><h2 id="wh">Official Wire</h2>'
+            f'<span class="meta">Selected by our editors from government sources</span></div>'
+            f'<ul>{"".join(wire_li(i) for i in WIRE[:limit])}</ul>{more}</section>')
+
+def sponsor_html(base, compact=False):
+    sp = CFG.get("sponsor") or {}
+    url_ = (sp.get("url") or "").strip()
+    if not (sp.get("enabled") and url_.startswith("http")): return ""
+    img = (sp.get("image") or "").strip()
+    if img and not img.startswith("http"): img = base + img.lstrip("/")
+    im = f'<img src="{esc(img)}" alt="{esc(sp.get("name"))}" loading="lazy">' if img else ""
+    return (f'<aside class="sponsor{" compact" if compact else ""}" aria-label="Sponsored"><span class="sp-label">Sponsored</span>'
+            f'<a href="{esc(url_)}" rel="sponsored noopener" target="_blank">{im}<span class="sp-text"><b>{esc(sp.get("name"))}</b>'
+            f'<span>{esc(sp.get("headline"))}</span></span></a></aside>')
+
+def wire_page():
+    base = ""
+    h = head(base, f"Official Wire | {NAME}", "Headlines from official government sources, selected by our editors.", "wire.html") + top(base, "wire")
+    h += '<section class="page-h"><div class="wrap"><span class="kick">Official Wire</span><h1>From the official record</h1><p>Items from Congress, the White House and federal records, picked by our editors. Each links to the original government source.</p></div></section>\n<div class="wrap"><div class="list wirepage">'
+    h += (f'<ul class="wire-list">{"".join(wire_li(i) for i in WIRE[:60])}</ul>' if WIRE else "<p>Nothing selected yet.</p>")
+    h += "</div></div>\n" + foot(base)
+    write("wire.html", h)
+
 # ---------------- homepage
 def homepage():
     base = ""
@@ -194,6 +238,8 @@ def homepage():
     h += '<aside class="latest"><h2>Latest</h2><ul>' + "".join(
         f'<li>{kick(s)}<a href="{url(s, base)}">{esc(s["headline"])}</a><div class="meta">{esc(when(s))}</div></li>' for s in rest[:6]
     ) + '</ul></aside></section></div>\n'
+    sp = sponsor_html(base)
+    if sp: h += f'<div class="wrap">{sp}</div>\n'
     h += f'''<section class="band" id="subscribe"><div class="wrap">
   <div><span class="kick">Free daily newsletter</span><h2>Start your day knowing what Washington did overnight.</h2><p>Crucible Morning: the votes, orders and rulings that matter, in five minutes, every weekday.</p></div>
   <div>{sign_form("em1", base)}<div class="fine">Free. No spam. Unsubscribe any time.</div></div>
@@ -205,7 +251,7 @@ def homepage():
         h += f'<section id="{slug}"><h2 class="blk-h"><a href="{base}{slug}.html">{n}</a></h2><div>' + "".join(
             f'<article><a href="{url(s, base)}">{esc(s["headline"])}</a><p>{esc(s.get("dek"))}</p><div class="meta">{esc(when(s))}</div></article>' for s in items
         ) + '</div></section>\n'
-    h += '''</div>
+    h += '</div>' + wire_box(base) + '''
   <section class="ledger" aria-labelledby="lh"><span class="kick">The Crucible Ledger</span><h2 id="lh">What they passed. What they blocked. What it costs you.</h2>
     <p>Our signature tracker turns every major bill, order and vote into three plain answers, so you never have to read the fine print to know what happened.</p>
     <div class="three">
@@ -286,6 +332,7 @@ def story_pages():
   <div class="share">{share}<a class="btn ghost" href="{base}newsletter.html">Get Crucible Morning</a></div>
 </article>
 <aside class="story-side">
+  {sponsor_html(base, True)}
   <div class="mini-sign"><span class="kick">Free newsletter</span><h3>Crucible Morning</h3><p>The day in Washington, in five minutes.</p>{sign_form("em3", base)}</div>
   {more_html}
 </aside></div>
@@ -348,7 +395,7 @@ def feeds():
                   f"<pubDate>{pub}</pubDate><description>{esc(s.get('dek'))}</description></item>\n")
     write("rss.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(NAME)}</title>'
           f'<link>{esc(SITE_URL or "/")}</link><description>{esc(CFG.get("tagline", ""))}</description>\n{items}</channel></rss>\n')
-    urls = [""] + [f"{s}.html" for _, s, _ in SECTIONS] + ["newsletter.html", "membership.html", "about.html"] + [f"s/{s['_slug']}/" for s in STORIES]
+    urls = [""] + [f"{s}.html" for _, s, _ in SECTIONS] + ["newsletter.html", "membership.html", "about.html", "wire.html"] + [f"s/{s['_slug']}/" for s in STORIES]
     sm = "".join(f"<url><loc>{esc(SITE_URL)}/{u}</loc></url>\n" for u in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm}</urlset>\n')
     if CFG.get("showSampleNotice"):
@@ -357,5 +404,5 @@ def feeds():
         write("robots.txt", "User-agent: *\nAllow: /\n" + (f"Sitemap: {SITE_URL}/sitemap.xml\n" if SITE_URL else ""))
 
 if __name__ == "__main__":
-    homepage(); section_pages(); story_pages(); static_pages(); feeds()
+    homepage(); section_pages(); story_pages(); static_pages(); wire_page(); feeds()
     print(f"Built {len(STORIES)} stories.")
