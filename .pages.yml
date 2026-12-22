@@ -22,6 +22,8 @@ content:
             options:
               values: [Congress, White House, Policy]
           - { name: dek, label: One-line summary, type: text }
+          - { name: image, label: Photo (optional; leave empty to use the illustration), type: image }
+          - { name: imageCredit, label: Photo credit (required for a photo, e.g. Photo: AP), type: string }
           - { name: byline, label: Byline, type: string }
           - { name: date, label: Date (YYYY-MM-DD), type: string, required: true, pattern: "^\\d{4}-\\d{2}-\\d{2}$" }
           - { name: time, label: Time (optional, e.g. 7:40 AM ET), type: string }

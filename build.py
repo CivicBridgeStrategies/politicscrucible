@@ -244,6 +244,45 @@ def wire_page():
     write("wire.html", h)
 
 # ---------------- homepage
+
+# ---------------- original illustrated artwork (one scene per section) and optional photos
+_W='fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"'
+def _cols(x0,x1,y0,y1,n):
+    st=(x1-x0)/(n-1)
+    return "".join(f'<path d="M{x0+i*st:.1f} {y0}V{y1}"/>' for i in range(n))
+SCENES = {
+ "Congress": ('<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g '+_W+'>'
+   '<path d="M60 410H740M90 396H710M120 382H680"/><path d="M150 382V300H650V382M150 300L400 262 650 300"/>'+_cols(180,620,300,382,12)+
+   '<path d="M330 262V210H470V262M330 210H470"/>'+_cols(340,460,210,262,7)+
+   '<path d="M322 210C322 120 478 120 478 210"/><path d="M400 118V210M360 128C346 150 340 180 340 210M440 128C454 150 460 180 460 210M380 120C372 150 370 180 370 210M420 120C428 150 430 180 430 210"/>'
+   '<path d="M388 118H412V100H388ZM392 100C392 86 408 86 408 100M400 86V62"/><path d="M60 300H150V382M650 300H740V382"/></g></svg>'),
+ "White House": ('<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g '+_W+'>'
+   '<path d="M50 410H750M80 396H720"/><path d="M110 396V290H690V396M110 290H690M110 270H690V290"/>'
+   '<path d="M300 290V230L400 190 500 230V290M300 230H500M330 218L400 190 470 218"/>'+_cols(315,485,230,290,6)+
+   '<path d="M315 290H485V396H315Z"/>'
+   +"".join(f'<rect x="{x}" y="{y}" width="26" height="38" rx="2"/>' for x in (140,190,240,540,590,640) for y in (305,350))+
+   '<path d="M110 270V250H690V270M130 250V238M170 250V238M210 250V238M250 250V238M550 250V238M590 250V238M630 250V238M670 250V238"/>'
+   '<path d="M720 396V150"/><path d="M720 156H780L760 176 780 196H720"/></g></svg>'),
+ "Policy": ('<svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g '+_W+'>'
+   '<path d="M60 410H740"/><path d="M190 380V90H420L470 140V380Z"/><path d="M420 90V140H470"/>'
+   '<path d="M225 150H385M225 185H440M225 220H440M225 255H400M225 290H440"/>'
+   '<circle cx="330" cy="345" r="26"/><path d="M318 345L327 355 344 335"/>'
+   '<path d="M520 380V300M580 380V240M640 380V170M700 380V110"/><path d="M505 380H715"/>'
+   '<path d="M515 280L580 220 640 150 705 90M705 90H675M705 90V120"/></g></svg>'),
+}
+def art_html(s, size="lead"):
+    img = (s.get("image") or "").strip()
+    if img:
+        src = img if img.startswith("http") else BASE_FOR_IMG + img.lstrip("/")
+        cr = f'<span class="credit">{esc(s["imageCredit"])}</span>' if s.get("imageCredit") else ""
+        return f'<div class="art photo {size}"><img src="{esc(src)}" alt="" loading="lazy">{cr}</div>'
+    sec = s.get("section") or "Congress"
+    hsh = sum(ord(c) for c in s.get("headline", ""))
+    gx, gy = 30 + (hsh * 7) % 50, 40 + (hsh * 13) % 40
+    cls = {"Congress": "sec-c", "White House": "sec-w", "Policy": "sec-p"}.get(sec, "sec-c")
+    return f'<div class="art scene {cls} {size}" style="--gx:{gx}%;--gy:{gy}%" role="img" aria-label="Illustration">{SCENES.get(sec, SCENES["Congress"])}</div>'
+BASE_FOR_IMG = ""
+
 def homepage():
     base = ""
     lead = next((s for s in STORIES if s.get("lead")), STORIES[0] if STORIES else None)
@@ -255,11 +294,11 @@ def homepage():
         h += f'<div class="brk"><div class="wrap"><b>Breaking</b><a href="{url(brk, base)}">{esc(brk["headline"])}</a></div></div>\n'
     h += '<div class="wrap"><section class="hero" aria-label="Top stories">\n'
     if lead:
-        h += (f'<div class="lead"><div class="art" role="img" aria-label="Illustration">{SKYLINE}</div>{kick(lead)}'
+        h += (f'<div class="lead"><a href="{url(lead, base)}" tabindex="-1" aria-hidden="true">{art_html(lead)}</a>{kick(lead)}'
               f'<h1><a href="{url(lead, base)}">{esc(lead["headline"])}</a></h1><p>{esc(lead.get("dek"))}</p>'
               f'<div class="meta">{esc(lead.get("byline"))} · {esc(when(lead))}</div></div>')
     h += '<aside class="latest"><h2>Latest</h2><ul>' + "".join(
-        f'<li>{kick(s)}<a href="{url(s, base)}">{esc(s["headline"])}</a><div class="meta">{esc(when(s))}</div></li>' for s in rest[:6]
+        f'<li><div class="tx">{kick(s)}<a href="{url(s, base)}">{esc(s["headline"])}</a><div class="meta">{esc(when(s))}</div></div><a class="th" href="{url(s, base)}" tabindex="-1" aria-hidden="true">{art_html(s,"thumb")}</a></li>' for s in rest[:6]
     ) + '</ul></aside></section></div>\n'
     sp = sponsor_html(base)
     if sp: h += f'<div class="wrap">{sp}</div>\n'
@@ -272,7 +311,7 @@ def homepage():
     for n, slug, _ in SECTIONS:
         items = [s for s in rest if s.get("section") == n][:3]
         h += f'<section id="{slug}"><h2 class="blk-h"><a href="{base}{slug}.html">{n}</a></h2><div>' + "".join(
-            f'<article><a href="{url(s, base)}">{esc(s["headline"])}</a><p>{esc(s.get("dek"))}</p><div class="meta">{esc(when(s))}</div></article>' for s in items
+            f'<article>{(chr(60)+"a href=" + chr(34) + url(s, base) + chr(34) + " tabindex=" + chr(34) + "-1" + chr(34) + " aria-hidden=" + chr(34) + "true" + chr(34) + chr(62) + art_html(s, "card") + chr(60) + "/a" + chr(62)) if i == 0 else ""}<a href="{url(s, base)}">{esc(s["headline"])}</a><p>{esc(s.get("dek"))}</p><div class="meta">{esc(when(s))}</div></article>' for i, s in enumerate(items)
         ) + '</div></section>\n'
     h += '</div>' + wire_box(base) + '''
   <section class="ledger" aria-labelledby="lh"><span class="kick">The Crucible Ledger</span><h2 id="lh">What they passed. What they blocked. What it costs you.</h2>
@@ -308,15 +347,18 @@ def section_pages():
         h += f'<section class="page-h"><div class="wrap"><span class="kick">Coverage</span><h1>{n}</h1><p>The latest from {n}, newest first.</p></div></section>\n<div class="wrap">{wire_box(base, 5, [w for w in WIRE if wire_section(w) == n])}<div class="list">'
         if not items: h += "<p>No stories yet.</p>"
         for s in items:
-            h += (f'<article class="row">{kick(s)}<a class="hl" href="{url(s, base)}">{esc(s["headline"])}</a>'
-                  f'<p>{esc(s.get("dek"))}</p><div class="meta">{esc(s.get("byline"))} · {esc(when(s))}</div></article>')
+            h += (f'<article class="row"><div class="tx">{kick(s)}<a class="hl" href="{url(s, base)}">{esc(s["headline"])}</a>'
+                  f'<p>{esc(s.get("dek"))}</p><div class="meta">{esc(s.get("byline"))} · {esc(when(s))}</div></div>'
+                  f'<a class="th" href="{url(s, base)}" tabindex="-1" aria-hidden="true">{art_html(s,"thumb")}</a></article>')
         h += '</div></div>\n' + foot(base)
         write(f"{slug}.html", h)
 
 # ---------------- story pages
 def story_pages():
+    global BASE_FOR_IMG
     shutil.rmtree(os.path.join(ROOT, "s"), ignore_errors=True)
     base = "../../"
+    BASE_FOR_IMG = base
     for s in STORIES:
         title = f"{s['headline']} | {NAME}"
         path = f"s/{s['_slug']}/"
@@ -348,6 +390,7 @@ def story_pages():
   <div>{kick(s)}</div>
   <h1>{esc(s["headline"])}</h1>
   <p class="dek">{esc(s.get("dek"))}</p>
+  <div class="story-art">{art_html(s, "hero")}</div>
   <div class="by"><b>By {esc(s.get("byline"))}</b> · <time datetime="{iso}">{esc(when(s, short=False))}</time></div>
   {note}
   <div class="art-body">{md(s.get("body"))}</div>
@@ -362,6 +405,7 @@ def story_pages():
 '''
         h += foot(base)
         write(path + "index.html", h)
+    BASE_FOR_IMG = ""
 
 # ---------------- static pages
 def static_pages():
