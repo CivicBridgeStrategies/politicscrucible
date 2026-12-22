@@ -91,7 +91,8 @@ SKYLINE = ('<svg viewBox="0 0 800 200" preserveAspectRatio="xMidYMax slice" aria
 def sign_form(fid, base):
     bid = (CFG.get("newsletterBeehiivFormId") or "").strip()
     if re.fullmatch(r"[0-9a-f-]{36}", bid):
-        return (f'<div class="embedbox"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" '
+        trim = " trim" if CFG.get("newsletterTrimBeehiiv", True) else ""
+        return (f'<div class="embedbox{trim}"><script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" '
                 f'data-beehiiv-form="{bid}"></script></div>')
     emb = (CFG.get("newsletterEmbedUrl") or "").strip()
     if emb.startswith("https://embeds.beehiiv.com/") or emb.startswith("https://subscribe-forms.beehiiv.com/"):

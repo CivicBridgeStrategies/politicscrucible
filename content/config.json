@@ -16,5 +16,6 @@
     "image": ""
   },
   "newsletterEmbedUrl": "",
-  "newsletterBeehiivFormId": "6a924f67-3932-49fb-a874-1bfd180a9fff"
+  "newsletterBeehiivFormId": "6a924f67-3932-49fb-a874-1bfd180a9fff",
+  "newsletterTrimBeehiiv": true
 }

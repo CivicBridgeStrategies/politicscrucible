@@ -281,3 +281,6 @@ a.inl{display:inline;color:#fff}a.inl.red{color:var(--red);font-weight:700}
 .mini-sign .embedbox,.story-side .embedbox{max-width:100%}
 .brand img.seal{width:46px;height:46px;flex:none;border-radius:50%}
 .band .embedbox{max-width:560px}
+.embedbox.trim{height:92px;overflow:hidden;border-radius:6px;background:#fff}
+.embedbox.trim>*:not(script){margin-top:-196px!important}
+@media(max-width:520px){.embedbox.trim>*:not(script){margin-top:-214px!important}}
