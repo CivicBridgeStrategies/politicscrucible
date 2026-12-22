@@ -127,7 +127,8 @@ def head(base, title, desc, path, og_type="website", extra="", noindex=False):
 <meta property="og:image" content="{esc(og_img)}">
 <meta name="twitter:card" content="summary_large_image">
 {f'<meta name="twitter:site" content="@{esc(handle)}">' if handle else ''}
-<link rel="icon" href="{base}assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="{base}assets/seal-180.png" type="image/png">
+<link rel="apple-touch-icon" href="{base}assets/seal-180.png">
 <link rel="alternate" type="application/rss+xml" title="{esc(NAME)}" href="{base}rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -150,7 +151,7 @@ def top(base, active=""):
     return f'''{notice}
 <div class="util"><div class="wrap"><span class="date" id="today"></span><span class="links"><a href="{base}membership.html">Become a member</a><a href="{esc(CFG.get('xUrl', '#'))}">Follow on X</a></span></div></div>
 <header class="mast"><div class="wrap">
-  <a class="brand" href="{base}index.html" aria-label="{esc(NAME)} home">{LOGO}<span><span class="word">Politics<i>Crucible</i></span><span class="tag">The melting point of politics</span></span></a>
+  <a class="brand" href="{base}index.html" aria-label="{esc(NAME)} home"><img src="{base}assets/seal.png" width="46" height="46" alt="" class="seal"><span><span class="word">Politics<i>Crucible</i></span><span class="tag">The melting point of politics</span></span></a>
   <a class="btn" href="{base}newsletter.html">Get the newsletter</a>
   <button class="burger" aria-label="Menu" aria-expanded="false">&#9776;</button>
 </div></header>

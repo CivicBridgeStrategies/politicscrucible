@@ -279,3 +279,4 @@ a.inl{display:inline;color:#fff}a.inl.red{color:var(--red);font-weight:700}
 .band .embedbox{max-width:400px;margin:0}
 .band .embedbox iframe{height:auto}
 .mini-sign .embedbox,.story-side .embedbox{max-width:100%}
+.brand img.seal{width:46px;height:46px;flex:none;border-radius:50%}
