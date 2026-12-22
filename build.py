@@ -10,7 +10,7 @@ Writes index.html, congress.html, white-house.html, policy.html, newsletter.html
 Run it by hand with:  python3 build.py
 On GitHub it runs automatically every time you save a change (see .github/workflows/deploy.yml).
 """
-import json, os, re, shutil, html, hashlib
+import json, urllib.parse, os, re, shutil, html, hashlib
 from datetime import datetime
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -272,14 +272,18 @@ SCENES = {
 }
 def art_html(s, size="lead"):
     img = (s.get("image") or "").strip()
-    if img:
-        src = img if img.startswith("http") else BASE_FOR_IMG + img.lstrip("/")
-        cr = f'<span class="credit">{esc(s["imageCredit"])}</span>' if s.get("imageCredit") else ""
-        return f'<div class="art photo {size}"><img src="{esc(src)}" alt="" loading="lazy">{cr}</div>'
     sec = s.get("section") or "Congress"
     hsh = sum(ord(c) for c in s.get("headline", ""))
     gx, gy = 30 + (hsh * 7) % 50, 40 + (hsh * 13) % 40
     cls = {"Congress": "sec-c", "White House": "sec-w", "Policy": "sec-p"}.get(sec, "sec-c")
+    if img:
+        if img.startswith("http"): src = img
+        elif img.startswith("commons:"):
+            src = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(img[8:].replace(" ", "_")) + ("?width=640" if size == "thumb" else "?width=1280")
+        else: src = BASE_FOR_IMG + img.lstrip("/")
+        cr = f'<span class="credit">{esc(s["imageCredit"])}</span>' if s.get("imageCredit") and size != "thumb" else ""
+        return (f'<div class="art scene has-photo {cls} {size}" style="--gx:{gx}%;--gy:{gy}%">{SCENES.get(sec, SCENES["Congress"])}'
+                f'<img src="{esc(src)}" alt="{esc(s.get("imageAlt",""))}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'nophoto\');this.remove()">{cr}</div>')
     return f'<div class="art scene {cls} {size}" style="--gx:{gx}%;--gy:{gy}%" role="img" aria-label="Illustration">{SCENES.get(sec, SCENES["Congress"])}</div>'
 BASE_FOR_IMG = ""
 
