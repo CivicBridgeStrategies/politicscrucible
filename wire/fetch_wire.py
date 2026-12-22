@@ -7,7 +7,7 @@ merges them into two private inboxes:
   content/wire_media.json     news outlets (private watch list, never published)
 Existing items keep your edits (Show, plain-English line). A status report goes to content/wire_status.json.
 """
-import json, os, hashlib, re, sys, urllib.request, urllib.error
+import json, os, hashlib, re, sys, html, urllib.request, urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
@@ -102,6 +102,9 @@ def main():
             inbox[g].append(rec); known[g][it["link"]] = rec; new += 1
         status.append({"source": s["name"], "ok": True, "detail": f"{len(got)} items read, {new} new", "checked": NOW}); print("OK  ", s["name"], len(got), "new:", new)
     for g, items in inbox.items():
+        for i in items:
+            for k in ("title", "detail"):
+                if i.get(k): i[k] = re.sub(r"\s+", " ", html.unescape(i[k])).strip()
         items.sort(key=lambda i: i.get("published", ""), reverse=True)
         keep = [i for i in items if i.get("show")]
         rest = [i for i in items if not i.get("show")][: CAPS[g]]
