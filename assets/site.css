@@ -310,3 +310,8 @@ a:hover .art{filter:brightness(1.08)}
 
 .art.has-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:2}
 .art.has-photo .credit{z-index:3;background:linear-gradient(transparent,rgba(0,0,0,.55));left:0;right:0;bottom:0;padding:14px 10px 6px;text-align:right}
+
+.art.thumb.has-photo .credit{font-size:8px;padding:10px 5px 3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.art.has-photo .credit{font-size:10px;line-height:1.3}
+.art.has-photo.thumb,.art.has-photo.card,.art.has-photo.hero{overflow:hidden}
+.art.has-photo img{object-position:50% 40%}

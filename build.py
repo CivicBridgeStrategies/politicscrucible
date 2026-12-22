@@ -281,7 +281,9 @@ def art_html(s, size="lead"):
         elif img.startswith("commons:"):
             src = "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(img[8:].replace(" ", "_")) + ("?width=640" if size == "thumb" else "?width=1280")
         else: src = BASE_FOR_IMG + img.lstrip("/")
-        cr = f'<span class="credit">{esc(s["imageCredit"])}</span>' if s.get("imageCredit") and size != "thumb" else ""
+        full = s.get("imageCredit") or ""
+        short = full.replace("Photo: ", "").split(" / ")[0] if size == "thumb" else full
+        cr = f'<span class="credit">{esc(("© " if size == "thumb" else "") + short)}</span>' if full else ""
         return (f'<div class="art scene has-photo {cls} {size}" style="--gx:{gx}%;--gy:{gy}%">{SCENES.get(sec, SCENES["Congress"])}'
                 f'<img src="{esc(src)}" alt="{esc(s.get("imageAlt",""))}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'nophoto\');this.remove()">{cr}</div>')
     return f'<div class="art scene {cls} {size}" style="--gx:{gx}%;--gy:{gy}%" role="img" aria-label="Illustration">{SCENES.get(sec, SCENES["Congress"])}</div>'
