@@ -276,3 +276,6 @@ a.inl{display:inline;color:#fff}a.inl.red{color:var(--red);font-weight:700}
 .embedbox *{max-width:100%;box-sizing:border-box}
 .embedbox iframe,.embedbox [data-beehiiv-form],.embedbox > div{width:100%!important;max-width:100%!important}
 .band .wrap>div{min-width:0}
+.band .embedbox{max-width:400px;margin:0}
+.band .embedbox iframe{height:auto}
+.mini-sign .embedbox,.story-side .embedbox{max-width:100%}
