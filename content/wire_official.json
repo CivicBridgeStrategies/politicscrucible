@@ -1,539 +1,490 @@
 {
   "items": [
     {
-      "id": "e9e3ce6a81",
-      "source": "Congress.gov: Bills presented to the President",
+      "show": true,
+      "plain": "Congress Targets Child Sextortion Even When No Image Exists",
       "title": "S.6019",
+      "detail": "James T. Woods Act. The bipartisan bill would make certain threats to share child sexual abuse material a federal offense, even when no image exists. It would also give federal prosecutors a new tool to pursue people who coerce children into harming themselves or others. The House passed it 423–0, and the bill was presented to the President on December 18.",
+      "source": "Congress.gov: Bills presented to the President",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "James T. Woods Act"
+      "id": "e9e3ce6a81"
     },
     {
-      "id": "082008845a",
-      "source": "Congress.gov: Bills presented to the President",
+      "show": false,
       "title": "S.5985",
+      "detail": "A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes.",
+      "source": "Congress.gov: Bills presented to the President",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes."
+      "id": "082008845a"
     },
     {
-      "id": "986dfea868",
-      "source": "Congress.gov: Bills presented to the President",
+      "show": false,
       "title": "S.5948",
+      "detail": "A bill to amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
+      "source": "Congress.gov: Bills presented to the President",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/5948",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "A bill to amend the Toxic Substances Control Act to extend the fee authority, and for other purposes."
+      "id": "986dfea868"
     },
     {
-      "id": "cc757488c0",
-      "source": "Congress.gov: Bills presented to the President",
+      "show": false,
       "title": "H.R.11270",
+      "detail": "Farm, Food, and National Security Act of 2026",
+      "source": "Congress.gov: Bills presented to the President",
       "link": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Farm, Food, and National Security Act of 2026"
+      "id": "cc757488c0"
     },
     {
-      "id": "f8ba99a28f",
-      "source": "Congress.gov: Bills presented to the President",
+      "show": false,
       "title": "S.5848",
+      "detail": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
+      "source": "Congress.gov: Bills presented to the President",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/5848",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes."
+      "id": "f8ba99a28f"
     },
     {
-      "id": "941244ea30",
-      "source": "Congress.gov: Bills presented to the President",
+      "show": false,
       "title": "H.J.Res.213",
+      "detail": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of",
+      "source": "Congress.gov: Bills presented to the President",
       "link": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/213",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the \"California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of"
+      "id": "941244ea30"
     },
     {
-      "id": "916a0f6da7",
-      "source": "Congress.gov: Bills presented to the President",
+      "show": false,
       "title": "H.J.Res.210",
+      "detail": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decisio",
+      "source": "Congress.gov: Bills presented to the President",
       "link": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/210",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decisio"
+      "id": "916a0f6da7"
     },
     {
-      "id": "f81381a567",
-      "source": "Congress.gov: Bills presented to the President",
+      "show": false,
       "title": "H.R.9489",
+      "detail": "GRACE for Military Survivors Act",
+      "source": "Congress.gov: Bills presented to the President",
       "link": "https://www.congress.gov/bill/119th-congress/house-bill/9489",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "GRACE for Military Survivors Act"
+      "id": "f81381a567"
     },
     {
-      "id": "cccc6c1535",
-      "source": "Congress.gov: Bills presented to the President",
+      "show": false,
       "title": "H.R.9416",
+      "detail": "Ocmulgee Mounds National Park Redesignation Act",
+      "source": "Congress.gov: Bills presented to the President",
       "link": "https://www.congress.gov/bill/119th-congress/house-bill/9416",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Ocmulgee Mounds National Park Redesignation Act"
+      "id": "cccc6c1535"
     },
     {
-      "id": "3b2c5b6e9d",
-      "source": "Congress.gov: Bills presented to the President",
+      "show": false,
       "title": "S.4850",
+      "detail": "Diversity Jurisdiction Inflation Adjustment Act",
+      "source": "Congress.gov: Bills presented to the President",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/4850",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Diversity Jurisdiction Inflation Adjustment Act"
+      "id": "3b2c5b6e9d"
     },
     {
-      "id": "d72435e7bf",
-      "source": "Congress.gov: On the House floor today",
+      "show": false,
       "title": "H.R.6504",
+      "detail": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments. (12/21/2026)",
+      "source": "Congress.gov: On the House floor today",
       "link": "https://www.congress.gov/bill/119th-congress/house-bill/6504",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments. (12/21/2026)"
+      "id": "d72435e7bf"
     },
     {
-      "id": "e3de6167ff",
-      "source": "Congress.gov: On the House floor today",
+      "show": false,
       "title": "S.6088",
+      "detail": "Export Controls Modernization Act of 2026 (12/21/2026)",
+      "source": "Congress.gov: On the House floor today",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Export Controls Modernization Act of 2026 (12/21/2026)"
+      "id": "e3de6167ff"
     },
     {
-      "id": "f22e848f9e",
-      "source": "Congress.gov: On the House floor today",
+      "show": false,
       "title": "S.2440",
+      "detail": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes. (12/21/2026)",
+      "source": "Congress.gov: On the House floor today",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/2440",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes. (12/21/2026)"
+      "id": "f22e848f9e"
     },
     {
-      "id": "b66cb4ad81",
-      "source": "Congress.gov: On the House floor today",
+      "show": false,
       "title": "S.277",
+      "detail": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes. (12/21/2026)",
+      "source": "Congress.gov: On the House floor today",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/277",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes. (12/21/2026)"
+      "id": "b66cb4ad81"
     },
     {
-      "id": "5f9b0bd1ea",
-      "source": "Congress.gov: On the House floor today",
+      "show": false,
       "title": "S.1262",
+      "detail": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes. (12/21/2026)",
+      "source": "Congress.gov: On the House floor today",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/1262",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes. (12/21/2026)"
+      "id": "5f9b0bd1ea"
     },
     {
-      "id": "3797d7885d",
-      "source": "Congress.gov: On the House floor today",
+      "show": false,
       "title": "S.4035",
+      "detail": "DEATH BETS Act (12/21/2026)",
+      "source": "Congress.gov: On the House floor today",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "DEATH BETS Act (12/21/2026)"
+      "id": "3797d7885d"
     },
     {
-      "id": "9d3d5a8021",
-      "source": "Congress.gov: On the House floor today",
+      "show": false,
       "title": "S.1514",
+      "detail": "Quinault Indian Nation Land Transfer Act (12/21/2026)",
+      "source": "Congress.gov: On the House floor today",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/1514",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Quinault Indian Nation Land Transfer Act (12/21/2026)"
+      "id": "9d3d5a8021"
     },
     {
-      "id": "4e8cf63b87",
-      "source": "Congress.gov: On the House floor today",
+      "show": false,
       "title": "S.282",
+      "detail": "Katahdin Woods and Waters National Monument Access Act (12/21/2026)",
+      "source": "Congress.gov: On the House floor today",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/282",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Katahdin Woods and Waters National Monument Access Act (12/21/2026)"
+      "id": "4e8cf63b87"
     },
     {
-      "id": "effc3f6958",
-      "source": "Congress.gov: On the House floor today",
+      "show": false,
       "title": "S.620",
+      "detail": "Veterinary Services to Improve Public Health in Rural Communities Act (12/21/2026)",
+      "source": "Congress.gov: On the House floor today",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/620",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Veterinary Services to Improve Public Health in Rural Communities Act (12/21/2026)"
+      "id": "effc3f6958"
     },
     {
-      "id": "dca8991036",
-      "source": "Congress.gov: On the House floor today",
+      "show": false,
       "title": "S.296",
+      "detail": "Finish the Arkansas Valley Conduit Act (12/21/2026)",
+      "source": "Congress.gov: On the House floor today",
       "link": "https://www.congress.gov/bill/119th-congress/senate-bill/296",
       "published": "2026-12-22T00:42:15Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Finish the Arkansas Valley Conduit Act (12/21/2026)"
+      "id": "dca8991036"
     },
     {
-      "id": "10f5ccf269",
-      "source": "White House",
+      "show": false,
       "title": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
+      "detail": "An Action-Oriented Transformative Agenda, Ambitious Vision, and Measurable Results AMERICA’S FOSTER CARE CHILDREN Fostering the Future Accounts (June 11, 2026) First Lady Melania Trump introduced savings and investments accounts that children in foster care can personally own. “Fostering the Future",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
       "published": "2026-12-21T22:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "An Action-Oriented Transformative Agenda, Ambitious Vision, and Measurable Results AMERICA’S FOSTER CARE CHILDREN Fostering the Future Accounts (June 11, 2026) First Lady Melania Trump introduced savings and investments accounts that children in foster care can personally own. “Fostering the Future"
+      "id": "10f5ccf269"
     },
     {
-      "id": "494d6fc974",
-      "source": "White House",
+      "show": false,
       "title": "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
+      "detail": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Anthracite coal is an integral component used in electric arc furnace steelmaking, which is the most common form of steel production in the United States. American steel builds our Navy ships, Army vehicle armor plating,",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
       "published": "2026-12-21T21:29:20Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "BY THE PRESIDENT OF THE UNITED STATES OF AMERICA A PROCLAMATION 1. Anthracite coal is an integral component used in electric arc furnace steelmaking, which is the most common form of steel production in the United States. American steel builds our Navy ships, Army vehicle armor plating,"
+      "id": "494d6fc974"
     },
     {
-      "id": "63fe34c467",
-      "source": "White House",
+      "show": false,
       "title": "Trump Accounts Top $13 Billion as President Trump Urges Parents to Claim Their Children’s Accounts TODAY!",
+      "detail": "“Trump Accounts are like a rocket ship – it’s been amazing… we’re encouraging every parent to claim your child’s Trump Account today. Get it fast!” – President Donald J. Trump Today, President Donald J. Trump hosted philanthropic leaders and parents to celebrate the historic growth of Trump Accounts",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-13-billion-as-president-trump-urges-parents-to-claim-their-childrens-accounts-today/",
       "published": "2026-12-21T20:30:05Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "“Trump Accounts are like a rocket ship – it’s been amazing… we’re encouraging every parent to claim your child’s Trump Account today. Get it fast!” – President Donald J. Trump Today, President Donald J. Trump hosted philanthropic leaders and parents to celebrate the historic growth of Trump Accounts"
+      "id": "63fe34c467"
     },
     {
-      "id": "bdf0c100e0",
-      "source": "White House",
+      "show": false,
       "title": "Presidential Message on the Seventh Birthday of the United States Space Force",
+      "detail": "For more than 250 years, our country has drawn its strength from the brilliance and courage of American warriors who have fought for our freedom on land, at sea, and in the air. Today, on the seventh anniversary of the establishment of the United States Space Force, we celebrate the patriots w",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-seventh-birthday-of-the-united-states-space-force/",
       "published": "2026-12-21T01:42:46Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "For more than 250 years, our country has drawn its strength from the brilliance and courage of American warriors who have fought for our freedom on land, at sea, and in the air. Today, on the seventh anniversary of the establishment of the United States Space Force, we celebrate the patriots w"
+      "id": "bdf0c100e0"
     },
     {
-      "id": "810165c87e",
-      "source": "White House",
+      "show": false,
       "title": "President Trump Delivers Historic Results in the 119th Congress, Caps Year with Major Lame-Duck Victories",
+      "detail": "Under President Donald J. Trump’s leadership, the 119th Congress delivered historic results for the American people, advancing an America First agenda and securing bipartisan victories on long sought-after priorities, including generational permitting reform that naysayers said would never be",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-results-in-the-119th-congress-caps-year-with-major-lame-duck-victories/",
       "published": "2026-12-20T22:13:03Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Under President Donald J. Trump’s leadership, the 119th Congress delivered historic results for the American people, advancing an America First agenda and securing bipartisan victories on long sought-after priorities, including generational permitting reform that naysayers said would never be"
+      "id": "810165c87e"
     },
     {
-      "id": "388f779587",
-      "source": "White House",
+      "show": false,
       "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
+      "detail": "President Donald J. Trump and Secretary of State Marco Rubio have taken decisive action to clear the way for the Department of Homeland Security (DHS) to initiate deportation proceedings against thousands of Somali nationals. While the Biden Administration overlooked serious screening and vetti",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/",
       "published": "2026-12-19T20:11:03Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "President Donald J. Trump and Secretary of State Marco Rubio have taken decisive action to clear the way for the Department of Homeland Security (DHS) to initiate deportation proceedings against thousands of Somali nationals. While the Biden Administration overlooked serious screening and vetti"
+      "id": "388f779587"
     },
     {
-      "id": "bd75bf57aa",
-      "source": "White House",
+      "show": false,
       "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
+      "detail": "PROTECTING AMERICANS FROM NATIONAL SECURITY AND PUBLIC SAFETY THREATS: President Donald J. Trump is taking decisive action to protect American communities, confront national security threats, crack down on crime, and stop those exploiting American taxpayers and costing our country billions of dollar",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/",
       "published": "2026-12-19T02:12:18Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "PROTECTING AMERICANS FROM NATIONAL SECURITY AND PUBLIC SAFETY THREATS: President Donald J. Trump is taking decisive action to protect American communities, confront national security threats, crack down on crime, and stop those exploiting American taxpayers and costing our country billions of dollar"
+      "id": "bd75bf57aa"
     },
     {
-      "id": "0104b224ec",
-      "source": "White House",
+      "show": false,
       "title": "25 America First Wins This Week",
+      "detail": "Under President Donald J. Trump, America is winning again at a pace and scale that the old political class never dreamed possible. This is what putting America First looks like: secure borders, American energy dominance, reshoring manufacturing, protecting our kids, and delivering real prosperity fo",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/releases/2026/12/25-america-first-wins-this-week/",
       "published": "2026-12-18T23:11:23Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Under President Donald J. Trump, America is winning again at a pace and scale that the old political class never dreamed possible. This is what putting America First looks like: secure borders, American energy dominance, reshoring manufacturing, protecting our kids, and delivering real prosperity fo"
+      "id": "0104b224ec"
     },
     {
-      "id": "c25d03dd73",
-      "source": "White House",
+      "show": false,
       "title": "America First at Work – President Trump Fortified American Energy Dominance and Revived American Manufacturing with U.S.-Korea Deals",
+      "detail": "President Donald J. Trump is delivering real results for the American people through his strong relationship with the Republic of Korea – ensuring fair trade, modernizing our alliance, and securing hundreds of billions of dollars of investments for American energy, shipbuilding, and manufacturing.&#",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/releases/2026/12/america-first-at-work-president-trump-fortified-american-energy-dominance-and-revived-american-manufacturing-with-u-s-korea-deals/",
       "published": "2026-12-18T19:39:43Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "President Donald J. Trump is delivering real results for the American people through his strong relationship with the Republic of Korea – ensuring fair trade, modernizing our alliance, and securing hundreds of billions of dollars of investments for American energy, shipbuilding, and manufacturing.&#"
+      "id": "c25d03dd73"
     },
     {
-      "id": "8a66c5a348",
-      "source": "White House",
+      "show": false,
       "title": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
+      "detail": "Under President Donald J. Trump, the Administration is delivering results at a scale and speed unmatched by any previous White House. From securing hundreds of billions of dollars in new purchases of American goods and uniting nearly every G20 nation behind the pro-growth Doral Declaration, to exten",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/releases/2026/12/at-historic-pace-the-trump-administration-is-racking-up-big-wins-on-security-trade-energy-and-more/",
       "published": "2026-12-17T21:17:16Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "Under President Donald J. Trump, the Administration is delivering results at a scale and speed unmatched by any previous White House. From securing hundreds of billions of dollars in new purchases of American goods and uniting nearly every G20 nation behind the pro-growth Doral Declaration, to exten"
+      "id": "8a66c5a348"
     },
     {
-      "id": "58b950509b",
-      "source": "White House",
+      "show": false,
       "title": "Presidential Message on Wright Brothers Day",
+      "detail": "On December 17, 1903, on the sands near Kitty Hawk, North Carolina, the Wright brothers achieved what generations had once considered impossible—the first powered, controlled flight of an airplane. This Wright Brothers Day, we honor the legacies of Orville and Wilbur Wright, two great American",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
       "published": "2026-12-17T17:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "On December 17, 1903, on the sands near Kitty Hawk, North Carolina, the Wright brothers achieved what generations had once considered impossible—the first powered, controlled flight of an airplane. This Wright Brothers Day, we honor the legacies of Orville and Wilbur Wright, two great American"
+      "id": "58b950509b"
     },
     {
-      "id": "963379f0f6",
-      "source": "White House",
+      "show": false,
       "title": "President Trump Calls on Congress to Pass The Epstein Victims Bill of Rights",
+      "detail": "President Donald J. Trump is calling on Congress to pass the Epstein Victims Bill of Rights, legislation that puts victims first, strengthens accountability, and protects the constitutional safeguards necessary for the Department of Justice (DOJ) to pursue justice. President Trump signed the Ep",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trump-calls-on-congress-to-pass-the-epstein-victims-bill-of-rights/",
       "published": "2026-12-17T16:02:05Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "President Donald J. Trump is calling on Congress to pass the Epstein Victims Bill of Rights, legislation that puts victims first, strengthens accountability, and protects the constitutional safeguards necessary for the Department of Justice (DOJ) to pursue justice. President Trump signed the Ep"
+      "id": "963379f0f6"
     },
     {
-      "id": "587238ceb5",
-      "source": "White House",
+      "show": false,
       "title": "Congressional Bill H.R. 185 Vetoed",
+      "detail": "TO THE HOUSE OF REPRESENTATIVES: I am returning herewith without my approval H.R. 185, the Epstein Files Transparency Act II. Last year, Congress passed, and I signed, the Epstein Files Transparency Act, requiring the release of Department of Justice files on lifelong Democrat Jeffrey Epstein. Over",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
       "published": "2026-12-17T04:58:36Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "TO THE HOUSE OF REPRESENTATIVES: I am returning herewith without my approval H.R. 185, the Epstein Files Transparency Act II. Last year, Congress passed, and I signed, the Epstein Files Transparency Act, requiring the release of Department of Justice files on lifelong Democrat Jeffrey Epstein. Over"
+      "id": "587238ceb5"
     },
     {
-      "id": "6aef9f9a27",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25792/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on",
       "published": "2026-12-17T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "6aef9f9a27"
     },
     {
-      "id": "0865dade36",
-      "source": "White House",
+      "show": false,
       "title": "JOINT STATEMENT ON FRAMEWORK FOR UNITED STATES-COLOMBIA AGREEMENT ON RECIPROCAL TRADE",
+      "detail": "The United States of America (the United States) and the Republic of Colombia (Colombia) have substantially concluded negotiation of an Agreement on Reciprocal Trade (Agreement) that further strengthens our bilateral economic and security relationship. The Agreement will build&#",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/",
       "published": "2026-12-16T22:53:48Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "The United States of America (the United States) and the Republic of Colombia (Colombia) have substantially concluded negotiation of an Agreement on Reciprocal Trade (Agreement) that further strengthens our bilateral economic and security relationship. The Agreement will build&#"
+      "id": "0865dade36"
     },
     {
-      "id": "0969a06302",
-      "source": "White House",
+      "show": false,
       "title": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
+      "detail": "DELIVERING EXTRAORDINARY DEALS TO STRENGTHEN AMERICAN JOBS AND U.S. LEADERSHIP: President Donald J. Trump concluded G20 Miami, where he completed historic trade deals to increase American exports and remove barriers to market access; secured nearly $700 billion in new commercial deals—including more",
+      "source": "White House",
       "link": "https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/",
       "published": "2026-12-16T20:30:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": "",
-      "detail": "DELIVERING EXTRAORDINARY DEALS TO STRENGTHEN AMERICAN JOBS AND U.S. LEADERSHIP: President Donald J. Trump concluded G20 Miami, where he completed historic trade deals to increase American exports and remove barriers to market access; secured nearly $700 billion in new commercial deals—including more"
+      "id": "0969a06302"
     },
     {
-      "id": "ade1522205",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Authorizing the General Services Administration To Construct, Maintain, and Operate the Douglas Commercial Land Port of Entry",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25681/authorizing-the-general-services-administration-to-construct-maintain-and-operate-the-douglas",
       "published": "2026-12-16T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "ade1522205"
     },
     {
-      "id": "4a8e18cd61",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Establishing the National Compact To Defeat Violent Crime",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/16/2026-25680/establishing-the-national-compact-to-defeat-violent-crime",
       "published": "2026-12-16T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "4a8e18cd61"
     },
     {
-      "id": "1bbb23ad48",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Protecting Americans From Foreign Extremism",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
       "published": "2026-12-15T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "1bbb23ad48"
     },
     {
-      "id": "5d0b6f79e8",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Providing an Order of Succession Within the Department of Justice",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/14/2026-25444/providing-an-order-of-succession-within-the-department-of-justice",
       "published": "2026-12-14T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "5d0b6f79e8"
     },
     {
-      "id": "0f43ab5d84",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Renaming Geographic Features in the State of California To Preserve the Legacy of American Icon John Wayne",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/09/2026-25042/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john",
       "published": "2026-12-09T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "0f43ab5d84"
     },
     {
-      "id": "fb56389f69",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "National Pearl Harbor Remembrance Day, 2026",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/09/2026-25041/national-pearl-harbor-remembrance-day-2026",
       "published": "2026-12-09T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "fb56389f69"
     },
     {
-      "id": "0e78838329",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Granting Pardon to Joe Louis",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/08/2026-24997/granting-pardon-to-joe-louis",
       "published": "2026-12-08T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "0e78838329"
     },
     {
-      "id": "fa1767d2e0",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Presidential Determination Pursuant to Section 907 of the FREEDOM Support Act",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/08/2026-24970/presidential-determination-pursuant-to-section-907-of-the-freedom-support-act",
       "published": "2026-12-08T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "fa1767d2e0"
     },
     {
-      "id": "1ee6cb2998",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Continuation of the National Emergency With Respect to the Global Illicit Drug Trade",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24615/continuation-of-the-national-emergency-with-respect-to-the-global-illicit-drug-trade",
       "published": "2026-12-03T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "1ee6cb2998"
     },
     {
-      "id": "60e96a1da3",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Continuation of the National Emergency With Respect to Serious Human Rights Abuse and Corruption",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/03/2026-24614/continuation-of-the-national-emergency-with-respect-to-serious-human-rights-abuse-and-corruption",
       "published": "2026-12-03T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "60e96a1da3"
     },
     {
-      "id": "ace74a2b59",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Thanksgiving Day, 2026",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24500/thanksgiving-day-2026",
       "published": "2026-12-02T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "ace74a2b59"
     },
     {
-      "id": "ba50154543",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Presidential Determination on Eligibility of the Syrian Arab Republic To Receive Defense Articles and Defense Services Under the Foreign Assistance Act of 1961 and the Arms Export Control Act",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles",
       "published": "2026-12-02T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "ba50154543"
     },
     {
-      "id": "5a51799b82",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Presidential Determination With Respect to the Efforts of Foreign Governments Regarding Trafficking in Persons",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/12/02/2026-24498/presidential-determination-with-respect-to-the-efforts-of-foreign-governments-regarding-trafficking",
       "published": "2026-12-02T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "5a51799b82"
     },
     {
-      "id": "b27713c575",
-      "source": "Federal Register: Presidential documents",
+      "show": false,
       "title": "Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
+      "source": "Federal Register: Presidential documents",
       "link": "https://www.federalregister.gov/documents/2026/11/27/2026-24236/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous",
       "published": "2026-11-27T00:00:00Z",
       "found": "2026-12-22T00:42:15Z",
-      "show": false,
-      "plain": ""
+      "id": "b27713c575"
     }
   ]
 }
