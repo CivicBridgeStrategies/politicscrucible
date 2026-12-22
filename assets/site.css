@@ -272,3 +272,7 @@ a.inl{display:inline;color:#fff}a.inl.red{color:var(--red);font-weight:700}
 .sponsor.compact{margin:0 0 24px}
 
 .embedbox{background:#fff;border-radius:6px;padding:8px 10px;max-width:100%;overflow:hidden}.embedbox iframe{display:block;max-width:100%}
+.embedbox{background:transparent;padding:0;border-radius:6px;width:100%;max-width:100%;min-width:0;overflow:hidden}
+.embedbox *{max-width:100%;box-sizing:border-box}
+.embedbox iframe,.embedbox [data-beehiiv-form],.embedbox > div{width:100%!important;max-width:100%!important}
+.band .wrap>div{min-width:0}
