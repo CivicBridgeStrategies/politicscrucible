@@ -1,25 +1,6 @@
 {
   "stories": [
     {
-      "headline": "TEST: editor works",
-      "section": "Congress",
-      "dek": "Testing this to see how it works ",
-      "byline": "PoliticsCrucible Staff",
-      "date": "2026-12-21",
-      "time": "7:40 AM ET",
-      "body": "Testing to see how it works on the site. ",
-      "lead": true,
-      "breaking": false,
-      "popular": true,
-      "analysis": false,
-      "sources": [
-        {
-          "label": "Example: congress.gov bill text",
-          "url": "https://www.congress.gov"
-        }
-      ]
-    },
-    {
       "headline": "Sample: what the new executive order does, and what it cannot do",
       "section": "White House",
       "dek": "Placeholder. Explain the order, the legal authority it cites, and the first obstacle.",
