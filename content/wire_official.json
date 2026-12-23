@@ -1,6 +1,116 @@
 {
   "items": [
     {
+      "id": "c4b4a60643",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.R.11424",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/11424",
+      "published": "2026-12-23T10:19:14Z",
+      "found": "2026-12-23T10:19:14Z",
+      "show": false,
+      "plain": "",
+      "detail": "Sam Graves Water Resources Development Act of 2026"
+    },
+    {
+      "id": "9d203d38f4",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.R.11373",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/11373",
+      "published": "2026-12-23T10:19:14Z",
+      "found": "2026-12-23T10:19:14Z",
+      "show": false,
+      "plain": "",
+      "detail": "To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022."
+    },
+    {
+      "id": "28cb3972e2",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.J.Res.225",
+      "link": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/225",
+      "published": "2026-12-23T10:19:14Z",
+      "found": "2026-12-23T10:19:14Z",
+      "show": false,
+      "plain": "",
+      "detail": "Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution."
+    },
+    {
+      "id": "588a5a453b",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.J.Res.228",
+      "link": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/228",
+      "published": "2026-12-23T10:19:14Z",
+      "found": "2026-12-23T10:19:14Z",
+      "show": false,
+      "plain": "",
+      "detail": "Providing for the reappointment of Denise O’Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution."
+    },
+    {
+      "id": "303739dbbe",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.J.Res.227",
+      "link": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/227",
+      "published": "2026-12-23T10:19:14Z",
+      "found": "2026-12-23T10:19:14Z",
+      "show": false,
+      "plain": "",
+      "detail": "Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution."
+    },
+    {
+      "id": "3f5b3f04f0",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.J.Res.223",
+      "link": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/223",
+      "published": "2026-12-23T10:19:14Z",
+      "found": "2026-12-23T10:19:14Z",
+      "show": false,
+      "plain": "",
+      "detail": "Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution."
+    },
+    {
+      "id": "b8136275a3",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.J.Res.224",
+      "link": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/224",
+      "published": "2026-12-23T10:19:14Z",
+      "found": "2026-12-23T10:19:14Z",
+      "show": false,
+      "plain": "",
+      "detail": "Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution."
+    },
+    {
+      "id": "3577b7d906",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.J.Res.226",
+      "link": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/226",
+      "published": "2026-12-23T10:19:14Z",
+      "found": "2026-12-23T10:19:14Z",
+      "show": false,
+      "plain": "",
+      "detail": "Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution."
+    },
+    {
+      "id": "3a006e9268",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.R.10136",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/10136",
+      "published": "2026-12-23T10:19:14Z",
+      "found": "2026-12-23T10:19:14Z",
+      "show": false,
+      "plain": "",
+      "detail": "Crossett Experimental Forest Act of 2026"
+    },
+    {
+      "id": "e66f6dc853",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.R.9785",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/9785",
+      "published": "2026-12-23T10:19:14Z",
+      "found": "2026-12-23T10:19:14Z",
+      "show": false,
+      "plain": "",
+      "detail": "South Dakota Water Feasibility Studies Act"
+    },
+    {
       "id": "63288d314b",
       "source": "Congress.gov: Bills presented to the President",
       "title": "H.R.9237",

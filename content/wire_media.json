@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "89fea39c99",
+      "source": "Axios",
+      "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
+      "link": "https://www.axios.com/2026/12/23/energy-2026-oil-turmoil-ai-backlash-climate",
+      "published": "2026-12-23T10:15:46Z",
+      "found": "2026-12-23T10:19:14Z"
+    },
+    {
+      "id": "1eb829acb8",
+      "source": "Axios",
+      "title": "Democrats draw a line at the Red Cross",
+      "link": "https://www.axios.com/2026/12/23/democrats-trump-red-cross-white-house",
+      "published": "2026-12-23T10:10:05Z",
+      "found": "2026-12-23T10:19:14Z"
+    },
+    {
+      "id": "4fce0aaaa4",
+      "source": "Fox News: Politics",
+      "title": "FBI broke Section 702 domestic surveillance rules, newly released court ruling shows",
+      "link": "https://www.foxnews.com/politics/fbi-broke-section-702-domestic-surveillance-rules-newly-released-court-ruling-shows",
+      "published": "2026-12-23T10:08:24Z",
+      "found": "2026-12-23T10:19:14Z"
+    },
+    {
+      "id": "2dc54625df",
+      "source": "Axios",
+      "title": "Why AI giants publicize their own nightmares",
+      "link": "https://www.axios.com/2026/12/23/rogue-ai-safety-anthropic-openai-incidents",
+      "published": "2026-12-23T10:00:07Z",
+      "found": "2026-12-23T10:19:14Z"
+    },
+    {
+      "id": "c6221bc90f",
+      "source": "Axios",
+      "title": "Exclusive: Vance promotes Luke Schroeder as Taylor Van Kirk leaves for private sector",
+      "link": "https://www.axios.com/2026/12/23/vance-luke-schroeder-taylor-van-kirk",
+      "published": "2026-12-23T09:56:49Z",
+      "found": "2026-12-23T10:19:14Z"
+    },
+    {
+      "id": "03f3adb8b6",
+      "source": "Fox News: Politics",
+      "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
+      "link": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
+      "published": "2026-12-23T07:39:18Z",
+      "found": "2026-12-23T10:19:14Z"
+    },
+    {
+      "id": "ecb70cb3db",
+      "source": "Axios",
+      "title": "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
+      "link": "https://www.axios.com/2026/12/23/eisenkot-trump-iran-chemical-weapons",
+      "published": "2026-12-23T05:40:11Z",
+      "found": "2026-12-23T10:19:14Z"
+    },
+    {
+      "id": "f5da357546",
+      "source": "Fox News: Politics",
+      "title": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
+      "link": "https://www.foxnews.com/politics/georgia-judge-disqualifies-democrat-who-voted-nevada-primary-opening-seat-gop",
+      "published": "2026-12-23T02:54:42Z",
+      "found": "2026-12-23T10:19:14Z"
+    },
+    {
+      "id": "6860d8fc1a",
+      "source": "Fox News: Politics",
+      "title": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
+      "link": "https://www.foxnews.com/politics/california-city-council-members-refuse-stand-pledge-allegiance-igniting-political-firestorm",
+      "published": "2026-12-23T02:31:03Z",
+      "found": "2026-12-23T10:19:14Z"
+    },
+    {
       "id": "66e7a71450",
       "source": "Axios",
       "title": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
