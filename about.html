@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{var t=localStorage.getItem("pc-theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <title>About and standards | PoliticsCrucible</title>
 <meta name="claude:search" content="PoliticsCrucible is a political news site and newsletter covering Congress, the White House and policy. It has a homepage with a lead story, latest headlines, section pages, story pages, a newsletter signup, a membership page and an about page. Navy, red and ember-orange editorial design, similar in layout to Washington insider news sites.">
 <meta name="description" content="Our mission, standards and disclosure.">
@@ -22,13 +23,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=6878a619">
+<link rel="stylesheet" href="assets/site.css?v=4c08b95b">
 
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<div class="util"><div class="wrap"><span class="date" id="today"></span><span class="links"><a href="membership.html">Become a member</a><a href="https://x.com/PolCrucible">Follow on X</a></span></div></div>
+<div class="util"><div class="wrap"><span class="date" id="today"></span><span class="links"><button class="theme" type="button" aria-label="Switch between light and dark display"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Dark mode</span></button><a href="membership.html">Become a member</a><a href="https://x.com/PolCrucible">Follow on X</a></span></div></div>
 <header class="mast"><div class="wrap">
   <a class="brand" href="index.html" aria-label="PoliticsCrucible home"><img src="assets/seal.png" width="46" height="46" alt="" class="seal"><span><span class="word">Politics<i>Crucible</i></span><span class="tag">The melting point of politics</span></span></a>
   <a class="btn" href="newsletter.html">Get the newsletter</a>
@@ -36,17 +37,28 @@
 </div></header>
 <nav class="main" aria-label="Primary"><div class="wrap"><a class="nl" href="congress.html">Congress</a><a class="nl" href="white-house.html">White House</a><a class="nl" href="policy.html">Policy</a><a class="nl" href="newsletter.html">Newsletter</a><a class="nl" href="membership.html">Membership</a><a class="nl on" href="about.html">About</a><span class="sp"></span></div></nav>
 <main id="main">
-<section class="page-h"><div class="wrap"><span class="kick">About</span><h1>Politics, put through the fire.</h1><p>PoliticsCrucible reports what Washington passed, what it blocked, and what it costs you.</p></div></section>
-<div class="wrap"><div class="body">
-<h2>Our mission</h2>
-<p>A crucible is where materials are heated until only what is real remains. That is the job: take the noise of Congress, the White House and policy, and keep what matters. We bridge the gap between the people and the politicians who serve them.</p>
-<h2>Our standards</h2>
-<ul><li>Facts first. News is reported as news.</li><li>Analysis and commentary are always labeled as such.</li><li>We link to primary documents: bills, votes, orders, filings.</li><li>We correct errors quickly and say so publicly.</li><li>We do not publish what we cannot confirm.</li></ul>
-<h2 id="disclosure">Disclosure</h2>
-<p>PoliticsCrucible is independent. Its founder is also a political consultant whose firm, CivicBridge Strategies, works with Democratic campaigns. We say so up front, we do not cover the firm's clients without disclosure, and our coverage is not for sale. Sponsored content, if any, is labeled as such.</p>
-<h2>Contact</h2>
-<p>Tips, corrections and partnership enquiries: <a class="inl red" href="mailto:info@civicbridgestrategies.com">info@civicbridgestrategies.com</a>. Follow us on <a class="inl red" href="https://x.com/PolCrucible">X</a>.</p>
-</div></div>
+<section class="ab-hero"><div class="wrap"><div><span class="kick">About us</span><h1>Politics, put through the fire.</h1><p>PoliticsCrucible is an independent political news site and newsletter. We report what Washington passed, what it blocked, and what it costs you.</p></div><img src="assets/seal.png" alt="PoliticsCrucible seal" width="300" height="300"></div></section>
+<section class="ab-stats"><div class="wrap"><div><b>3</b><span>Beats we cover</span></div><div><b>5 min</b><span>Daily briefing</span></div><div><b>Free</b><span>Newsletter</span></div><div><b>Linked</b><span>Sources on every story</span></div></div></section>
+<div class="wrap">
+<section class="ab-sec"><span class="kick">Our mission</span><h2>Keep what is real</h2><p class="lede">A crucible is where materials are heated until only what is real remains. That is the job. We take the noise of Congress, the White House and policy and keep what matters, so you can see how decisions made in Washington reach your life.</p></section>
+<section class="ab-sec"><span class="kick">What we cover</span><h2>Three beats, one briefing</h2>
+<div class="ab-cards">
+<a class="ab-card" href="congress.html"><div class="pic" style="background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/United_States_Capitol_-_west_front.jpg?width=700')"></div><div class="in"><h3>Congress</h3><p>Votes, deadlines and the fight over what passes.</p></div></a>
+<a class="ab-card" href="white-house.html"><div class="pic" style="background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/White_House.jpg?width=700')"></div><div class="in"><h3>White House</h3><p>Orders, schedules and the signals behind them.</p></div></a>
+<a class="ab-card" href="policy.html"><div class="pic" style="background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/Library_book_stacks.jpg?width=700')"></div><div class="in"><h3>Policy</h3><p>The fine print, who it affects and what it costs.</p></div></a>
+</div></section>
+<section class="ab-sec"><span class="kick">How we work</span><h2>Our standards</h2>
+<div class="ab-steps">
+<div class="ab-step"><i>1</i><h3>Facts first</h3><p>News is reported as news, in plain words.</p></div>
+<div class="ab-step"><i>2</i><h3>Analysis is labeled</h3><p>Opinion and analysis never pass as reporting.</p></div>
+<div class="ab-step"><i>3</i><h3>Show the sources</h3><p>We link to the bills, votes, orders and filings.</p></div>
+<div class="ab-step"><i>4</i><h3>Correct in public</h3><p>If we get it wrong, we fix it and say so.</p></div>
+</div></section>
+<section class="ab-sec"><span class="kick">Who is behind it</span><h2>An independent publication</h2>
+<div class="ab-who"><img src="assets/seal.png" alt="" width="110" height="110"><div><h3>Edosa Idada, founder</h3><p>PoliticsCrucible was started by Edosa Idada, a political consultant. He also runs CivicBridge Strategies, a consultancy that works with Democratic campaigns.</p><p>Stories are published under the PoliticsCrucible Staff byline.</p></div></div>
+<div class="ab-disc" id="disclosure"><h3>Disclosure</h3><p>Because the founder's firm works with Democratic campaigns, we say so up front. We do not cover the firm's clients without disclosing it, and our coverage is not for sale. Sponsored content, if any, is labeled as such.</p></div></section>
+</div>
+<section class="ab-cta"><div class="wrap"><div><h2>Start your morning with the facts</h2><p>Tips, corrections and partnerships: <a class="inl" style="text-decoration:underline" href="mailto:info@civicbridgestrategies.com">info@civicbridgestrategies.com</a></p></div><div class="acts"><a class="btn" href="newsletter.html">Get the newsletter</a><a class="btn light" href="https://x.com/PolCrucible">Follow on X</a></div></div></section>
 </main>
 <footer><div class="wrap">
   <div class="fc">
@@ -57,6 +69,6 @@
   </div>
   <div class="legal">&copy; 2026 PoliticsCrucible. All rights reserved. PoliticsCrucible is independent. See <a class="inl" href="about.html#disclosure">our disclosure</a>.</div>
 </div></footer>
-<script src="assets/site.js?v=6878a619"></script>
+<script src="assets/site.js?v=4c08b95b"></script>
 </body>
 </html>

@@ -115,6 +115,7 @@ def head(base, title, desc, path, og_type="website", extra="", noindex=False):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{{var t=localStorage.getItem("pc-theme");if(!t&&window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)t="dark";if(t)document.documentElement.setAttribute("data-theme",t)}}catch(e){{}}</script>
 <title>{esc(title)}</title>
 <meta name="claude:search" content="PoliticsCrucible is a political news site and newsletter covering Congress, the White House and policy. It has a homepage with a lead story, latest headlines, section pages, story pages, a newsletter signup, a membership page and an about page. Navy, red and ember-orange editorial design, similar in layout to Washington insider news sites.">
 <meta name="description" content="{esc(desc)}">
@@ -150,7 +151,7 @@ def top(base, active=""):
     nav = "".join(nl(n, f"{base}{s}.html", s) for n, s, _ in SECTIONS)
     nav += nl("Newsletter", f"{base}newsletter.html", "newsletter") + nl("Membership", f"{base}membership.html", "membership") + nl("About", f"{base}about.html", "about")
     return f'''{notice}
-<div class="util"><div class="wrap"><span class="date" id="today"></span><span class="links"><a href="{base}membership.html">Become a member</a><a href="{esc(CFG.get('xUrl', '#'))}">Follow on X</a></span></div></div>
+<div class="util"><div class="wrap"><span class="date" id="today"></span><span class="links"><button class="theme" type="button" aria-label="Switch between light and dark display"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Dark mode</span></button><a href="{base}membership.html">Become a member</a><a href="{esc(CFG.get('xUrl', '#'))}">Follow on X</a></span></div></div>
 <header class="mast"><div class="wrap">
   <a class="brand" href="{base}index.html" aria-label="{esc(NAME)} home"><img src="{base}assets/seal.png" width="46" height="46" alt="" class="seal"><span><span class="word">Politics<i>Crucible</i></span><span class="tag">The melting point of politics</span></span></a>
   <a class="btn" href="{base}newsletter.html">Get the newsletter</a>
@@ -344,13 +345,22 @@ def homepage():
     write("index.html", h)
 
 # ---------------- section pages
+HERO = {
+  "congress": ("United States Capitol - west front.jpg", "Photo: Architect of the Capitol / Wikimedia Commons"),
+  "white-house": ("White House.jpg", "Photo: Ed Brown / Wikimedia Commons"),
+  "policy": ("Library book stacks.jpg", "Photo: Gwyneth Perry / Wikimedia Commons (CC0)"),
+}
+def hero_url(slug):
+    f = HERO[slug][0]
+    return "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(f.replace(" ", "_")) + "?width=1600"
+
 def section_pages():
     base = ""
     for n, slug, cls in SECTIONS:
         items = [s for s in STORIES if s.get("section") == n]
         h = head(base, f"{n} | {NAME}", f"Latest {n} coverage from {NAME}.", f"{slug}.html")
         h += top(base, slug)
-        h += f'<section class="page-h"><div class="wrap"><span class="kick">Coverage</span><h1>{n}</h1><p>The latest from {n}, newest first.</p></div></section>\n<div class="wrap">{wire_box(base, 5, [w for w in WIRE if wire_section(w) == n])}<div class="list">'
+        h += f'<section class="page-h hero" style="--hero:url(\'{hero_url(slug)}\')"><div class="wrap"><span class="kick">Coverage</span><h1>{n}</h1><p>The latest from {n}, newest first.</p></div><span class="hero-credit">{esc(HERO[slug][1])}</span></section>\n<div class="wrap">{wire_box(base, 5, [w for w in WIRE if wire_section(w) == n])}<div class="list">'
         if not items: h += "<p>No stories yet.</p>"
         for s in items:
             h += (f'<article class="row"><div class="tx">{kick(s)}<a class="hl" href="{url(s, base)}">{esc(s["headline"])}</a>'
@@ -439,17 +449,30 @@ def static_pages():
     # about
     mail = esc(CFG.get("contactEmail", ""))
     h = head(base, f"About and standards | {NAME}", "Our mission, standards and disclosure.", "about.html") + top(base, "about")
-    h += f'''<section class="page-h"><div class="wrap"><span class="kick">About</span><h1>Politics, put through the fire.</h1><p>{esc(NAME)} reports what Washington passed, what it blocked, and what it costs you.</p></div></section>
-<div class="wrap"><div class="body">
-<h2>Our mission</h2>
-<p>A crucible is where materials are heated until only what is real remains. That is the job: take the noise of Congress, the White House and policy, and keep what matters. We bridge the gap between the people and the politicians who serve them.</p>
-<h2>Our standards</h2>
-<ul><li>Facts first. News is reported as news.</li><li>Analysis and commentary are always labeled as such.</li><li>We link to primary documents: bills, votes, orders, filings.</li><li>We correct errors quickly and say so publicly.</li><li>We do not publish what we cannot confirm.</li></ul>
-<h2 id="disclosure">Disclosure</h2>
-<p>{esc(NAME)} is independent. Its founder is also a political consultant whose firm, CivicBridge Strategies, works with Democratic campaigns. We say so up front, we do not cover the firm's clients without disclosure, and our coverage is not for sale. Sponsored content, if any, is labeled as such.</p>
-<h2>Contact</h2>
-<p>Tips, corrections and partnership enquiries: <a class="inl red" href="mailto:{mail}">{mail}</a>. Follow us on <a class="inl red" href="{esc(CFG.get('xUrl', '#'))}">X</a>.</p>
-</div></div>
+    xurl = esc(CFG.get('xUrl', '#'))
+    def pic(slug): return "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(HERO[slug][0].replace(" ", "_")) + "?width=700"
+    h += f'''<section class="ab-hero"><div class="wrap"><div><span class="kick">About us</span><h1>Politics, put through the fire.</h1><p>{esc(NAME)} is an independent political news site and newsletter. We report what Washington passed, what it blocked, and what it costs you.</p></div><img src="assets/seal.png" alt="{esc(NAME)} seal" width="300" height="300"></div></section>
+<section class="ab-stats"><div class="wrap"><div><b>3</b><span>Beats we cover</span></div><div><b>5 min</b><span>Daily briefing</span></div><div><b>Free</b><span>Newsletter</span></div><div><b>Linked</b><span>Sources on every story</span></div></div></section>
+<div class="wrap">
+<section class="ab-sec"><span class="kick">Our mission</span><h2>Keep what is real</h2><p class="lede">A crucible is where materials are heated until only what is real remains. That is the job. We take the noise of Congress, the White House and policy and keep what matters, so you can see how decisions made in Washington reach your life.</p></section>
+<section class="ab-sec"><span class="kick">What we cover</span><h2>Three beats, one briefing</h2>
+<div class="ab-cards">
+<a class="ab-card" href="congress.html"><div class="pic" style="background-image:url('{pic("congress")}')"></div><div class="in"><h3>Congress</h3><p>Votes, deadlines and the fight over what passes.</p></div></a>
+<a class="ab-card" href="white-house.html"><div class="pic" style="background-image:url('{pic("white-house")}')"></div><div class="in"><h3>White House</h3><p>Orders, schedules and the signals behind them.</p></div></a>
+<a class="ab-card" href="policy.html"><div class="pic" style="background-image:url('{pic("policy")}')"></div><div class="in"><h3>Policy</h3><p>The fine print, who it affects and what it costs.</p></div></a>
+</div></section>
+<section class="ab-sec"><span class="kick">How we work</span><h2>Our standards</h2>
+<div class="ab-steps">
+<div class="ab-step"><i>1</i><h3>Facts first</h3><p>News is reported as news, in plain words.</p></div>
+<div class="ab-step"><i>2</i><h3>Analysis is labeled</h3><p>Opinion and analysis never pass as reporting.</p></div>
+<div class="ab-step"><i>3</i><h3>Show the sources</h3><p>We link to the bills, votes, orders and filings.</p></div>
+<div class="ab-step"><i>4</i><h3>Correct in public</h3><p>If we get it wrong, we fix it and say so.</p></div>
+</div></section>
+<section class="ab-sec"><span class="kick">Who is behind it</span><h2>An independent publication</h2>
+<div class="ab-who"><img src="assets/seal.png" alt="" width="110" height="110"><div><h3>Edosa Idada, founder</h3><p>{esc(NAME)} was started by Edosa Idada, a political consultant. He also runs CivicBridge Strategies, a consultancy that works with Democratic campaigns.</p><p>Stories are published under the {esc(NAME)} Staff byline.</p></div></div>
+<div class="ab-disc" id="disclosure"><h3>Disclosure</h3><p>Because the founder's firm works with Democratic campaigns, we say so up front. We do not cover the firm's clients without disclosing it, and our coverage is not for sale. Sponsored content, if any, is labeled as such.</p></div></section>
+</div>
+<section class="ab-cta"><div class="wrap"><div><h2>Start your morning with the facts</h2><p>Tips, corrections and partnerships: <a class="inl" style="text-decoration:underline" href="mailto:{mail}">{mail}</a></p></div><div class="acts"><a class="btn" href="newsletter.html">Get the newsletter</a><a class="btn light" href="{xurl}">Follow on X</a></div></div></section>
 ''' + foot(base)
     write("about.html", h)
     # 404

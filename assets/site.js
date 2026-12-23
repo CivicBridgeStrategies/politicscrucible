@@ -1,5 +1,17 @@
 /* PoliticsCrucible: small helpers. Plain JavaScript, no libraries. */
 (function () {
+  var tb = document.querySelector(".theme");
+  function paint() {
+    var dark = document.documentElement.getAttribute("data-theme") === "dark";
+    if (tb) { tb.setAttribute("aria-pressed", dark ? "true" : "false"); tb.querySelector("span").textContent = dark ? "Light mode" : "Dark mode"; }
+  }
+  if (tb) tb.addEventListener("click", function () {
+    var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("pc-theme", next); } catch (e) {}
+    paint();
+  });
+  paint();
   var d = document.getElementById("today");
   if (d) d.textContent = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
 
