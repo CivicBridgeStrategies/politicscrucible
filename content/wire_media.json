@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "id": "d5230e5bc1",
+      "source": "Fox News: Politics",
+      "title": "$2M for prison yoga, gastric bypass pill for beagles: Rand Paul highlights government waste in Festivus report",
+      "link": "https://www.foxnews.com/politics/2m-prison-yoga-gastric-bypass-pill-beagles-rand-paul-highlights-government-waste-festivus-report",
+      "published": "2026-12-23T17:30:40Z",
+      "found": "2026-12-23T19:05:30Z"
+    },
+    {
+      "id": "f77943727a",
+      "source": "Fox News: Politics",
+      "title": "Homeless population becomes unlikely hurdle for presidential library of America’s record vote-getter",
+      "link": "https://www.foxnews.com/politics/bidens-troubled-presidential-library-bid-hits-unlikely-roadblock-over-citys-homeless-population",
+      "published": "2026-12-23T17:03:09Z",
+      "found": "2026-12-23T19:05:30Z"
+    },
+    {
+      "id": "5ecc9b7791",
+      "source": "Fox News: Politics",
+      "title": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
+      "link": "https://www.foxnews.com/politics/latest-supreme-court-leak-probe-raises-question-who-decides-what-staff-can-tell-doj",
+      "published": "2026-12-23T14:00:13Z",
+      "found": "2026-12-23T19:05:30Z"
+    },
+    {
+      "id": "1e7ada3f53",
+      "source": "Fox News: Politics",
+      "title": "Leaked tapes expose SPLC’s internal battles, capture top official admitting ‘we are hypocrites’: report",
+      "link": "https://www.foxnews.com/politics/leaked-tapes-expose-splc-internal-battles-capture-top-official-admitting-we-are-hypocrites-report",
+      "published": "2026-12-23T13:54:34Z",
+      "found": "2026-12-23T19:05:30Z"
+    },
+    {
+      "id": "3b78aca30d",
+      "source": "Axios",
+      "title": "Trump warns China chip curbs could force trade war, hinting at veto",
+      "link": "https://www.axios.com/2026/12/23/trump-china-chips-veto",
+      "published": "2026-12-23T12:34:04Z",
+      "found": "2026-12-23T19:05:30Z"
+    },
+    {
+      "id": "b24bfd64e9",
+      "source": "Fox News: Politics",
+      "title": "Anti-Israel campaigners suffer setback as major union blocks pension divestment push — for now",
+      "link": "https://www.foxnews.com/politics/anti-israel-campaigners-suffer-setback-major-union-blocks-pension-divestment-push-for-now",
+      "published": "2026-12-23T11:12:20Z",
+      "found": "2026-12-23T19:05:30Z"
+    },
+    {
+      "id": "1158ba7a97",
+      "source": "Fox News: Politics",
+      "title": "DeSantis delivers crushing blow to Dem prosecutor with just two weeks left as governor",
+      "link": "https://www.foxnews.com/politics/desantis-delivers-crushing-blow-dem-prosecutor-two-weeks-left-governor",
+      "published": "2026-12-23T11:00:55Z",
+      "found": "2026-12-23T19:05:30Z"
+    },
+    {
+      "id": "4fee04c8ca",
+      "source": "Fox News: Politics",
+      "title": "Schumer's retirement sparks debate over AOC's influence as Dems acknowledge 'appetite for change'",
+      "link": "https://www.foxnews.com/politics/schumers-retirement-sparks-debate-over-aocs-influence-dems-acknowledge-appetite-change",
+      "published": "2026-12-23T11:00:38Z",
+      "found": "2026-12-23T19:05:30Z"
+    },
+    {
+      "id": "d8a3e5c146",
+      "source": "Fox News: Politics",
+      "title": "Anti-Trump union boss sentenced to prison for stealing nearly $1M in union funds to bankroll swanky lifestyle",
+      "link": "https://www.foxnews.com/politics/anti-trump-union-boss-sentenced-prison-stealing-nearly-1m-union-funds-bankroll-swanky-lifestyle",
+      "published": "2026-12-23T11:00:18Z",
+      "found": "2026-12-23T19:05:30Z"
+    },
+    {
+      "id": "f694599ec4",
+      "source": "Axios",
+      "title": "Scoop: New AI breakthroughs cut encryption's survival clock",
+      "link": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+      "published": "2026-12-23T10:20:06Z",
+      "found": "2026-12-23T19:05:30Z"
+    },
+    {
       "id": "89fea39c99",
       "source": "Axios",
       "title": "Energy's 2026 surprises: Oil turmoil, AI backlash and climate discord",
