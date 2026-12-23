@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "66e7a71450",
+      "source": "Axios",
+      "title": "Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
+      "link": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+      "published": "2026-12-23T00:52:28Z",
+      "found": "2026-12-23T01:27:50Z"
+    },
+    {
+      "id": "201e6b49ef",
+      "source": "Fox News: Politics",
+      "title": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
+      "link": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
+      "published": "2026-12-22T23:58:54Z",
+      "found": "2026-12-23T01:27:50Z"
+    },
+    {
+      "id": "5f42d47d6d",
+      "source": "Fox News: Politics",
+      "title": "Trump admin cuts red tape for newlyweds with free tool to simplify last name changes",
+      "link": "https://www.foxnews.com/politics/trump-admin-cuts-red-tape-newlyweds-free-tool-simplify-last-name-changes",
+      "published": "2026-12-22T21:17:30Z",
+      "found": "2026-12-23T01:27:50Z"
+    },
+    {
+      "id": "ee2b31f842",
+      "source": "Fox News: Politics",
+      "title": "Senators at odds over congressional stock trading ban as fight spills into new Congress: 'Totally corrupt'",
+      "link": "https://www.foxnews.com/politics/senators-odds-congressional-stock-trading-ban-fight-spills-new-congress-totally-corrupt",
+      "published": "2026-12-22T20:50:23Z",
+      "found": "2026-12-23T01:27:50Z"
+    },
+    {
+      "id": "781cd96cf1",
+      "source": "Fox News: Politics",
+      "title": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+      "link": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
+      "published": "2026-12-22T20:48:42Z",
+      "found": "2026-12-23T01:27:50Z"
+    },
+    {
+      "id": "24495b3eae",
+      "source": "Fox News: Politics",
+      "title": "Trump closes out 2026 with more than 3 million illegal alien departures, White House says",
+      "link": "https://www.foxnews.com/politics/trump-closes-out-2026-more-than-3-million-illegal-alien-departures-white-house-says",
+      "published": "2026-12-22T20:13:53Z",
+      "found": "2026-12-23T01:27:50Z"
+    },
+    {
+      "id": "e9f73da60c",
+      "source": "Axios",
+      "title": "The U.S. lost measles elimination status. The CDC pitched a plan to get it back.",
+      "link": "https://www.axios.com/2026/12/22/cdc-measles-plan-elimination-status",
+      "published": "2026-12-22T19:53:59Z",
+      "found": "2026-12-23T01:27:50Z"
+    },
+    {
+      "id": "339148db0a",
+      "source": "Fox News: Politics",
+      "title": "Dem senator unveils Supreme Court overhaul that could force 3 conservative justices off the bench",
+      "link": "https://www.foxnews.com/politics/dem-senator-unveils-supreme-court-overhaul-could-force-3-conservative-justices-off-bench",
+      "published": "2026-12-22T19:25:43Z",
+      "found": "2026-12-23T01:27:50Z"
+    },
+    {
+      "id": "9f07fae09b",
+      "source": "Fox News: Politics",
+      "title": "Trump causes Dem rift with move that has top party figures splintering",
+      "link": "https://www.foxnews.com/politics/trump-causes-dem-rift-move-top-party-figures-splintering",
+      "published": "2026-12-22T19:20:09Z",
+      "found": "2026-12-23T01:27:50Z"
+    },
+    {
       "id": "0ca3c67b69",
       "source": "Fox News: Politics",
       "title": "New Israeli PM Gadi Eisenkot to present Trump with personal gift at Mar-a-Lago meeting",
