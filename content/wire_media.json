@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d3121c936a",
+      "source": "Axios",
+      "title": "Superintelligence is here, and we're not ready",
+      "link": "https://www.axios.com/2026/12/24/superintelligence-were-not-ready",
+      "published": "2026-12-24T10:30:08Z",
+      "found": "2026-12-24T10:35:11Z"
+    },
+    {
+      "id": "18fc49e4d2",
+      "source": "Axios",
+      "title": "Santa's new helpers: Robots, AI and autonomous trucks",
+      "link": "https://www.axios.com/2026/12/24/santas-new-helpers-robots-ai-autonomous-trucks",
+      "published": "2026-12-24T10:30:07Z",
+      "found": "2026-12-24T10:35:11Z"
+    },
+    {
+      "id": "ec9cdd9fc8",
+      "source": "Fox News: Politics",
+      "title": "Retiring GOP senator reveals the one phone call he'd take after leaving Washington",
+      "link": "https://www.foxnews.com/politics/retiring-gop-senator-reveals-one-phone-call-hed-take-after-leaving-washington",
+      "published": "2026-12-24T10:00:36Z",
+      "found": "2026-12-24T10:35:11Z"
+    },
+    {
+      "id": "4b311c189d",
+      "source": "Fox News: Politics",
+      "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
+      "link": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed",
+      "published": "2026-12-24T08:04:08Z",
+      "found": "2026-12-24T10:35:11Z"
+    },
+    {
       "id": "ac154906d3",
       "source": "Axios",
       "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",

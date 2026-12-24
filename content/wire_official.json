@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "7b4131d482",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.R.6332",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/6332",
+      "published": "2026-12-24T10:35:11Z",
+      "found": "2026-12-24T10:35:11Z",
+      "show": false,
+      "plain": "",
+      "detail": "To designate the facility of the United States Postal Service located at 10660 Page Avenue in Fairfax, Virginia, as the \"Congressman Gerald E. Connolly Post Office Building\"."
+    },
+    {
+      "id": "6b6cb76097",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.R.2846",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/2846",
+      "published": "2026-12-24T10:35:11Z",
+      "found": "2026-12-24T10:35:11Z",
+      "show": false,
+      "plain": "",
+      "detail": "To amend title II of the Public Health Service Act to include as an additional right or privilege of commissioned officers of the Public Health Service (and their beneficiaries) certain leave provided under title 10, United States Code to commissioned officers of the Ar"
+    },
+    {
+      "id": "5a42b22da0",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "H.R.2001",
+      "link": "https://www.congress.gov/bill/119th-congress/house-bill/2001",
+      "published": "2026-12-24T10:35:11Z",
+      "found": "2026-12-24T10:35:11Z",
+      "show": false,
+      "plain": "",
+      "detail": "Action for Dental Health Act"
+    },
+    {
       "id": "e1c9e46778",
       "source": "White House",
       "title": "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
