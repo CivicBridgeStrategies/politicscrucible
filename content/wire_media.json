@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "ac154906d3",
+      "source": "Axios",
+      "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+      "link": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink",
+      "published": "2026-12-24T00:11:14Z",
+      "found": "2026-12-24T01:32:17Z"
+    },
+    {
+      "id": "3df9807145",
+      "source": "Fox News: Politics",
+      "title": "DOJ sues Rhode Island injection site over allegations it allows pregnant women to use heroin",
+      "link": "https://www.foxnews.com/politics/doj-sues-rhode-island-injection-site-allegations-allows-pregnant-women-use-heroin",
+      "published": "2026-12-23T22:54:33Z",
+      "found": "2026-12-24T01:32:17Z"
+    },
+    {
+      "id": "c1320c0588",
+      "source": "Fox News: Politics",
+      "title": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
+      "link": "https://www.foxnews.com/politics/trump-blocks-newsoms-green-agenda-climate-tax-californias-gas-price-battle-continues",
+      "published": "2026-12-23T22:11:54Z",
+      "found": "2026-12-24T01:32:17Z"
+    },
+    {
+      "id": "c5c0202ffc",
+      "source": "Fox News: Politics",
+      "title": "Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown",
+      "link": "https://www.foxnews.com/politics/trump-admin-sidelines-36000-truckers-failed-english-proficiency-requirements-safety-crackdown",
+      "published": "2026-12-23T20:21:32Z",
+      "found": "2026-12-24T01:32:17Z"
+    },
+    {
+      "id": "ff03d71b97",
+      "source": "Fox News: Politics",
+      "title": "Dems offer rare praise of Musk’s generous Christmastime gift to children’s Trump accounts",
+      "link": "https://www.foxnews.com/politics/dems-offer-rare-praise-musks-generous-christmastime-gift-childrens-trump-accounts",
+      "published": "2026-12-23T19:39:58Z",
+      "found": "2026-12-24T01:32:17Z"
+    },
+    {
+      "id": "65ec76613a",
+      "source": "Fox News: Politics",
+      "title": "China could turn US chip crackdown against America’s own military by cutting off rare earths",
+      "link": "https://www.foxnews.com/politics/china-turn-us-chip-crackdown-against-americas-military-cutting-rare-earths",
+      "published": "2026-12-23T19:30:36Z",
+      "found": "2026-12-24T01:32:17Z"
+    },
+    {
+      "id": "d02a8a63bc",
+      "source": "Axios",
+      "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+      "link": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire",
+      "published": "2026-12-23T19:19:02Z",
+      "found": "2026-12-24T01:32:17Z"
+    },
+    {
       "id": "d5230e5bc1",
       "source": "Fox News: Politics",
       "title": "$2M for prison yoga, gastric bypass pill for beagles: Rand Paul highlights government waste in Festivus report",
