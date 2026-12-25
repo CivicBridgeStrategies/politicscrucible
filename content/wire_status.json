@@ -1,47 +1,47 @@
 {
-  "last_run": "2026-12-24T18:52:57Z",
+  "last_run": "2026-12-25T01:25:16Z",
   "sources": [
     {
       "source": "Congress.gov: Bills presented to the President",
       "ok": true,
       "detail": "100 items read, 0 new",
-      "checked": "2026-12-24T18:52:57Z"
+      "checked": "2026-12-25T01:25:16Z"
     },
     {
       "source": "Congress.gov: On the House floor today",
       "ok": false,
       "detail": "https://www.congress.gov/rss/house-floor-today.xml: no items found",
-      "checked": "2026-12-24T18:52:57Z"
+      "checked": "2026-12-25T01:25:16Z"
     },
     {
       "source": "Congress.gov: On the Senate floor today",
       "ok": false,
       "detail": "https://www.congress.gov/rss/senate-floor-today.xml: no items found",
-      "checked": "2026-12-24T18:52:57Z"
+      "checked": "2026-12-25T01:25:16Z"
     },
     {
       "source": "Federal Register: Presidential documents",
       "ok": true,
       "detail": "15 items read, 0 new",
-      "checked": "2026-12-24T18:52:57Z"
+      "checked": "2026-12-25T01:25:16Z"
     },
     {
       "source": "White House",
       "ok": true,
-      "detail": "30 items read, 3 new",
-      "checked": "2026-12-24T18:52:57Z"
+      "detail": "30 items read, 1 new",
+      "checked": "2026-12-25T01:25:16Z"
     },
     {
       "source": "Fox News: Politics",
       "ok": true,
-      "detail": "25 items read, 8 new",
-      "checked": "2026-12-24T18:52:57Z"
+      "detail": "25 items read, 2 new",
+      "checked": "2026-12-25T01:25:16Z"
     },
     {
       "source": "Axios",
       "ok": true,
-      "detail": "100 items read, 1 new",
-      "checked": "2026-12-24T18:52:57Z"
+      "detail": "100 items read, 0 new",
+      "checked": "2026-12-25T01:25:16Z"
     }
   ]
 }

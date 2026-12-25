@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "f1534e28b2",
+      "source": "White House",
+      "title": "Presidential Message on Christmas",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
+      "published": "2026-12-24T19:34:39Z",
+      "found": "2026-12-25T01:25:16Z",
+      "show": false,
+      "plain": "",
+      "detail": "Over 2,000 years ago, our Lord and Savior, Jesus Christ, was born in a humble manger in the city of Bethlehem. Two millennia later, this holy and joyous miracle remains the most precious and wonderous gift to mankind. This Christmas, we join our brothers and sisters in Christ to celebrat"
+    },
+    {
       "id": "ae403db533",
       "source": "White House",
       "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
