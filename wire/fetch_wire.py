@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-UA = "PoliticsCrucibleWire/1.0 (headline monitor; contact info@civicbridgestrategies.com)"
+UA = "PoliticsCrucibleWire/1.0 (headline monitor)"
 NOW = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 CAPS = {"official": 150, "media": 250}
 

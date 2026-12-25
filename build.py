@@ -171,7 +171,7 @@ def foot(base):
     <div><h4>{esc(NAME)}</h4><a href="{base}newsletter.html">Newsletter</a><a href="{base}membership.html">Membership</a><a href="{base}about.html">About and standards</a><a href="{base}archive.html">Archive</a><a href="{base}wire.html">Official Wire</a><a href="{base}rss.xml">RSS</a></div>
     <div><h4>Connect</h4><a href="{esc(CFG.get('xUrl', '#'))}">X: @{esc(CFG.get('handle', ''))}</a>{f'<a href="mailto:{esc(mail)}">{esc(mail)}</a>' if mail else ''}</div>
   </div>
-  <div class="legal">&copy; {datetime.now().year} {esc(NAME)}. All rights reserved. {esc(NAME)} is independent. See <a class="inl" href="{base}about.html#disclosure">our disclosure</a>.</div>
+  <div class="legal">&copy; {datetime.now().year} {esc(NAME)}. All rights reserved. {esc(NAME)} is independent.</div>
 </div></footer>
 <script src="{base}assets/site.js?v={CSS_V}"></script>
 </body>
@@ -348,7 +348,7 @@ def homepage():
 HERO = {
   "congress": ("United States Capitol - west front.jpg", "Photo: Architect of the Capitol / Wikimedia Commons"),
   "white-house": ("White House.jpg", "Photo: Ed Brown / Wikimedia Commons"),
-  "policy": ("Library book stacks.jpg", "Photo: Gwyneth Perry / Wikimedia Commons (CC0)"),
+  "policy": ("Government-Vedder-Highsmith.jpeg", "Photo: Carol M. Highsmith / Library of Congress"),
 }
 def hero_url(slug):
     f = HERO[slug][0]
@@ -448,10 +448,10 @@ def static_pages():
     write("membership.html", h)
     # about
     mail = esc(CFG.get("contactEmail", ""))
-    h = head(base, f"About and standards | {NAME}", "Our mission, standards and disclosure.", "about.html") + top(base, "about")
+    h = head(base, f"About and standards | {NAME}", "Our mission and standards.", "about.html") + top(base, "about")
     xurl = esc(CFG.get('xUrl', '#'))
     def pic(slug): return "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(HERO[slug][0].replace(" ", "_")) + "?width=700"
-    h += f'''<section class="ab-hero"><div class="wrap"><div><span class="kick">About us</span><h1>Politics, put through the fire.</h1><p>{esc(NAME)} is an independent political news site and newsletter. We report what Washington passed, what it blocked, and what it costs you.</p></div><img src="assets/seal.png" alt="{esc(NAME)} seal" width="300" height="300"></div></section>
+    h += f'''<section class="ab-hero"><div class="wrap"><div><span class="kick">About us</span><h1>Politics, put through the fire.</h1><p>{esc(NAME)} is an independent political news site and newsletter, built to deliver high meaningful and measurable latest news from Washington DC. We report what Washington passed, what it blocked, and what it costs you.</p></div><img src="assets/seal.png" alt="{esc(NAME)} seal" width="300" height="300"></div></section>
 <section class="ab-stats"><div class="wrap"><div><b>3</b><span>Beats we cover</span></div><div><b>5 min</b><span>Daily briefing</span></div><div><b>Free</b><span>Newsletter</span></div><div><b>Linked</b><span>Sources on every story</span></div></div></section>
 <div class="wrap">
 <section class="ab-sec"><span class="kick">Our mission</span><h2>Keep what is real</h2><p class="lede">A crucible is where materials are heated until only what is real remains. That is the job. We take the noise of Congress, the White House and policy and keep what matters, so you can see how decisions made in Washington reach your life.</p></section>
@@ -468,11 +468,8 @@ def static_pages():
 <div class="ab-step"><i>3</i><h3>Show the sources</h3><p>We link to the bills, votes, orders and filings.</p></div>
 <div class="ab-step"><i>4</i><h3>Correct in public</h3><p>If we get it wrong, we fix it and say so.</p></div>
 </div></section>
-<section class="ab-sec"><span class="kick">Who is behind it</span><h2>An independent publication</h2>
-<div class="ab-who"><img src="assets/seal.png" alt="" width="110" height="110"><div><h3>Edosa Idada, founder</h3><p>{esc(NAME)} was started by Edosa Idada, a political consultant. He also runs CivicBridge Strategies, a consultancy that works with Democratic campaigns.</p><p>Stories are published under the {esc(NAME)} Staff byline.</p></div></div>
-<div class="ab-disc" id="disclosure"><h3>Disclosure</h3><p>Because the founder's firm works with Democratic campaigns, we say so up front. We do not cover the firm's clients without disclosing it, and our coverage is not for sale. Sponsored content, if any, is labeled as such.</p></div></section>
 </div>
-<section class="ab-cta"><div class="wrap"><div><h2>Start your morning with the facts</h2><p>Tips, corrections and partnerships: <a class="inl" style="text-decoration:underline" href="mailto:{mail}">{mail}</a></p></div><div class="acts"><a class="btn" href="newsletter.html">Get the newsletter</a><a class="btn light" href="{xurl}">Follow on X</a></div></div></section>
+<section class="ab-cta"><div class="wrap"><div><h2>Start your morning with the facts</h2><p>Tips and corrections? Message us on X.</p></div><div class="acts"><a class="btn" href="newsletter.html">Get the newsletter</a><a class="btn light" href="{xurl}">Follow on X</a></div></div></section>
 ''' + foot(base)
     write("about.html", h)
     # 404
