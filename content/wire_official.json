@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "bcd1ea3bce",
+      "source": "White House",
+      "title": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
+      "published": "2026-12-25T13:00:00Z",
+      "found": "2026-12-25T18:47:31Z",
+      "show": false,
+      "plain": "",
+      "detail": "On this day 250 years ago, the cause of American Independence was gloriously rescued by General George Washington and 2,400 Patriots who braved the ice-choked Delaware River in the dead of night, shocked the world with Victory at Trenton, thereby saving the Revolution and setting the Continental Arm"
+    },
+    {
       "id": "f1534e28b2",
       "source": "White House",
       "title": "Presidential Message on Christmas",
