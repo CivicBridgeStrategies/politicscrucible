@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5ce0e9bf0c",
+      "source": "Axios",
+      "title": "IDF targets Hezbollah's top military commander, Israeli officials say",
+      "link": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander",
+      "published": "2026-12-26T21:05:49Z",
+      "found": "2026-12-26T21:58:40Z"
+    },
+    {
+      "id": "dfe83cac24",
+      "source": "Fox News: Politics",
+      "title": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
+      "link": "https://www.foxnews.com/politics/ex-la-mayor-karen-bass-microscope-california-expands-att-investigation",
+      "published": "2026-12-26T19:36:39Z",
+      "found": "2026-12-26T21:58:40Z"
+    },
+    {
+      "id": "59c3f83620",
+      "source": "Fox News: Politics",
+      "title": "Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to protect your savings",
+      "link": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings",
+      "published": "2026-12-26T19:00:07Z",
+      "found": "2026-12-26T21:58:40Z"
+    },
+    {
+      "id": "0f078a07ae",
+      "source": "Fox News: Politics",
+      "title": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
+      "link": "https://www.foxnews.com/politics/trumps-intel-chief-backs-feds-plan-ensure-new-york-city-subway-safety",
+      "published": "2026-12-26T17:44:10Z",
+      "found": "2026-12-26T21:58:40Z"
+    },
+    {
       "id": "b6d3e0d5bb",
       "source": "Fox News: Politics",
       "title": "From federal raids to fiery hearings: 6 moments that defined Capitol Hill in 2026",
