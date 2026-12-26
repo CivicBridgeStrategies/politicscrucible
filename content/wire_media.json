@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "b6d3e0d5bb",
+      "source": "Fox News: Politics",
+      "title": "From federal raids to fiery hearings: 6 moments that defined Capitol Hill in 2026",
+      "link": "https://www.foxnews.com/politics/from-federal-raids-fiery-hearings-6-moments-defined-capitol-hill-2026",
+      "published": "2026-12-26T16:00:31Z",
+      "found": "2026-12-26T17:43:17Z"
+    },
+    {
+      "id": "9ec0e9d881",
+      "source": "Fox News: Politics",
+      "title": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’",
+      "link": "https://www.foxnews.com/politics/spencer-pratt-calls-out-mamdanis-christmas-day-message-cheap-socialist-points",
+      "published": "2026-12-26T15:50:20Z",
+      "found": "2026-12-26T17:43:17Z"
+    },
+    {
+      "id": "26dbe2d6dc",
+      "source": "Fox News: Politics",
+      "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
+      "link": "https://www.foxnews.com/politics/cuba-regime-shaky-losing-footing-un-ambassador-mike-waltz-says",
+      "published": "2026-12-26T15:25:28Z",
+      "found": "2026-12-26T17:43:17Z"
+    },
+    {
+      "id": "d6f5e3207b",
+      "source": "Fox News: Politics",
+      "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
+      "link": "https://www.foxnews.com/politics/japanese-wallet-theft-voting-rights-gun-bans-justice-jacksons-year-supreme-court-showdowns",
+      "published": "2026-12-26T13:00:05Z",
+      "found": "2026-12-26T17:43:17Z"
+    },
+    {
+      "id": "ee849fc3f4",
+      "source": "Axios",
+      "title": "Congress \"literally can't keep up\" with all the AI bills",
+      "link": "https://www.axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+      "published": "2026-12-26T12:00:12Z",
+      "found": "2026-12-26T17:43:17Z"
+    },
+    {
+      "id": "093b97dd1a",
+      "source": "Axios",
+      "title": "Americans are arming up for an uncertain 2027",
+      "link": "https://www.axios.com/2026/12/26/gun-sales-midterms-ai-2027",
+      "published": "2026-12-26T11:50:09Z",
+      "found": "2026-12-26T17:43:17Z"
+    },
+    {
+      "id": "56e0ecffd8",
+      "source": "Axios",
+      "title": "Kwanzaa turns 60 amid renewed battles over Black history and identity",
+      "link": "https://www.axios.com/2026/12/26/kwanzaa-holiday-black-history",
+      "published": "2026-12-26T11:40:09Z",
+      "found": "2026-12-26T17:43:17Z"
+    },
+    {
+      "id": "a3a4aeaa91",
+      "source": "Axios",
+      "title": "Workers don't want to be AI's fall guy",
+      "link": "https://www.axios.com/2026/12/26/ai-worker-sentiment-agent-responsibility",
+      "published": "2026-12-26T11:30:07Z",
+      "found": "2026-12-26T17:43:17Z"
+    },
+    {
+      "id": "5bb76b80ff",
+      "source": "Fox News: Politics",
+      "title": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
+      "link": "https://www.foxnews.com/politics/snake-bites-dj-gigs-toddler-trouble-trump-administrations-wildest-viral-moments-2026",
+      "published": "2026-12-26T11:00:07Z",
+      "found": "2026-12-26T17:43:17Z"
+    },
+    {
       "id": "0cce495788",
       "source": "Fox News: Politics",
       "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
