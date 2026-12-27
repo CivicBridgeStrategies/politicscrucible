@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "id": "1eaa2e156a",
+      "source": "Axios",
+      "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
+      "link": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+      "published": "2026-12-27T19:37:11Z",
+      "found": "2026-12-27T19:51:17Z"
+    },
+    {
+      "id": "f252ee81c4",
+      "source": "Axios",
+      "title": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
+      "link": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+      "published": "2026-12-27T18:51:36Z",
+      "found": "2026-12-27T19:51:17Z"
+    },
+    {
+      "id": "ba344df89a",
+      "source": "Fox News: Politics",
+      "title": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
+      "link": "https://www.foxnews.com/politics/doj-says-trump-critics-trying-judge-shop-block-capital-construction-projects",
+      "published": "2026-12-27T18:38:14Z",
+      "found": "2026-12-27T19:51:17Z"
+    },
+    {
+      "id": "b19c87140d",
+      "source": "Fox News: Politics",
+      "title": "The nation’s debt tab now costs more than defending the country — and it’s still growing",
+      "link": "https://www.foxnews.com/politics/nations-debt-tab-costs-more-than-defending-country-still-growing",
+      "published": "2026-12-27T18:30:55Z",
+      "found": "2026-12-27T19:51:17Z"
+    },
+    {
+      "id": "72c5e369ac",
+      "source": "Fox News: Politics",
+      "title": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
+      "link": "https://www.foxnews.com/politics/trump-announces-plans-ban-money-transfers-from-scammers-us-somalia",
+      "published": "2026-12-27T17:53:39Z",
+      "found": "2026-12-27T19:51:17Z"
+    },
+    {
+      "id": "5a5bbee2eb",
+      "source": "Fox News: Politics",
+      "title": "Christmas uproar exposes clash between Maldives' religious rules and tourism economy",
+      "link": "https://www.foxnews.com/politics/christmas-uproar-exposes-clash-maldives-religious-rules-tourism-economy",
+      "published": "2026-12-27T16:17:29Z",
+      "found": "2026-12-27T19:51:17Z"
+    },
+    {
+      "id": "bc078cfc58",
+      "source": "Fox News: Politics",
+      "title": "California spends billions on 'shadow welfare' for illegal immigrants. Can Trump rein it in?",
+      "link": "https://www.foxnews.com/politics/california-spends-billions-shadow-welfare-illegal-immigrants-can-trump-rein-it-in",
+      "published": "2026-12-27T16:00:55Z",
+      "found": "2026-12-27T19:51:17Z"
+    },
+    {
+      "id": "d0530c023e",
+      "source": "Axios",
+      "title": "Cancer treatments leapt forward in 2026",
+      "link": "https://www.axios.com/2026/12/27/cancer-vaccines-2026",
+      "published": "2026-12-27T14:05:22Z",
+      "found": "2026-12-27T19:51:17Z"
+    },
+    {
+      "id": "9c32447816",
+      "source": "Axios",
+      "title": "GOP women call out \"boys' club\" after midterm losses",
+      "link": "https://www.axios.com/2026/12/27/women-congress-republicans-democrats-record-number",
+      "published": "2026-12-27T14:01:49Z",
+      "found": "2026-12-27T19:51:17Z"
+    },
+    {
+      "id": "21d645e4b5",
+      "source": "Axios",
+      "title": "AI is done waiting for your prompts, heralding a new era",
+      "link": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
+      "published": "2026-12-27T13:55:38Z",
+      "found": "2026-12-27T19:51:17Z"
+    },
+    {
       "id": "cc97379850",
       "source": "Fox News: Politics",
       "title": "Russian soldier who defected to Ukraine reveals why Putin's troops keep fighting despite heavy casualties",
