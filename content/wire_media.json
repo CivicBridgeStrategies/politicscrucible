@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "66fe80f0d8",
+      "source": "Axios",
+      "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+      "link": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill",
+      "published": "2026-12-27T21:49:17Z",
+      "found": "2026-12-28T01:17:29Z"
+    },
+    {
+      "id": "bf5766ebfc",
+      "source": "Fox News: Politics",
+      "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+      "link": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+      "published": "2026-12-27T21:37:04Z",
+      "found": "2026-12-28T01:17:29Z"
+    },
+    {
+      "id": "7c3e076058",
+      "source": "Axios",
+      "title": "Trump wants to stop Americans from sending money to Somalia",
+      "link": "https://www.axios.com/2026/12/27/trump-somalia-remittances-ban-terrorism",
+      "published": "2026-12-27T20:35:09Z",
+      "found": "2026-12-28T01:17:29Z"
+    },
+    {
       "id": "1eaa2e156a",
       "source": "Axios",
       "title": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
