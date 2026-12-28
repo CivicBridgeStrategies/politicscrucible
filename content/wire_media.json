@@ -1,6 +1,70 @@
 {
   "items": [
     {
+      "id": "2618c693af",
+      "source": "Axios",
+      "title": "Trump's Cuba strikes draw Republican cheers and rebukes",
+      "link": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions",
+      "published": "2026-12-28T11:27:30Z",
+      "found": "2026-12-28T11:45:18Z"
+    },
+    {
+      "id": "7feea3e36a",
+      "source": "Fox News: Politics",
+      "title": "Wigs and dresses, 'phantom' day cares and bogus placental bandages: 2026's wildest fraud schemes",
+      "link": "https://www.foxnews.com/politics/wigs-dresses-phantom-day-cares-bogus-placental-bandages-2026s-wildest-fraud-schemes",
+      "published": "2026-12-28T11:00:26Z",
+      "found": "2026-12-28T11:45:18Z"
+    },
+    {
+      "id": "cf8345fed8",
+      "source": "Fox News: Politics",
+      "title": "Trump’s Cuba strike draws battle lines between anti-regime lawmakers and growing number of Democrats",
+      "link": "https://www.foxnews.com/politics/trumps-cuba-strike-draws-battle-lines-between-anti-regime-lawmakers-growing-number-democrats",
+      "published": "2026-12-28T11:00:12Z",
+      "found": "2026-12-28T11:45:18Z"
+    },
+    {
+      "id": "192a986fe6",
+      "source": "Axios",
+      "title": "Democrats wield new power over public school classrooms",
+      "link": "https://www.axios.com/2026/12/28/religion-schools-classroom-midterms-evangelicals",
+      "published": "2026-12-28T10:30:06Z",
+      "found": "2026-12-28T11:45:18Z"
+    },
+    {
+      "id": "57e765c25d",
+      "source": "Axios",
+      "title": "How to master AI's five parallel universes",
+      "link": "https://www.axios.com/2026/12/28/ai-labs-politics-public-china",
+      "published": "2026-12-28T10:30:06Z",
+      "found": "2026-12-28T11:45:18Z"
+    },
+    {
+      "id": "9ce7e637e7",
+      "source": "Axios",
+      "title": "The electricity trends driving America's energy future",
+      "link": "https://www.axios.com/2026/12/28/electricity-trends-energy-permitting",
+      "published": "2026-12-28T10:20:04Z",
+      "found": "2026-12-28T11:45:18Z"
+    },
+    {
+      "id": "b7f62a7794",
+      "source": "Axios",
+      "title": "Trump orders \"precision strikes\" on attack drone sites in Cuba",
+      "link": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones",
+      "published": "2026-12-28T09:03:20Z",
+      "found": "2026-12-28T11:45:18Z"
+    },
+    {
+      "id": "ccdb093577",
+      "source": "Fox News: Politics",
+      "title": "After-Christmas wish list: Democrats weigh their most consequential Senate move",
+      "link": "https://www.foxnews.com/politics/after-christmas-wish-list-democrats-weigh-most-consequential-senate-move",
+      "published": "2026-12-28T01:45:05Z",
+      "found": "2026-12-28T11:45:18Z"
+    },
+    {
       "id": "66fe80f0d8",
       "source": "Axios",
       "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
