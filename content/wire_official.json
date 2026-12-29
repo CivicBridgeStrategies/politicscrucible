@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "id": "a8574371dd",
+      "source": "Congress.gov: Bills presented to the President",
+      "title": "S.3923",
+      "link": "https://www.congress.gov/bill/119th-congress/senate-bill/3923",
+      "published": "2026-12-29T17:22:26Z",
+      "found": "2026-12-29T17:22:26Z",
+      "show": false,
+      "plain": "",
+      "detail": "Weather Research and Forecasting Innovation Reauthorization Act of 2026"
+    },
+    {
+      "id": "493f028703",
+      "source": "White House",
+      "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland",
+      "link": "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-orders-precision-strikes-neutralizing-direct-threat-to-the-american-homeland/",
+      "published": "2026-12-29T16:33:44Z",
+      "found": "2026-12-29T17:22:26Z",
+      "show": false,
+      "plain": "",
+      "detail": "On December 28, at President Donald J. Trump’s direction, the U.S. military and U.S. Southern Command carried out precision strikes that destroyed the communist Cuban regime’s offensive drone and missile program — a direct threat just 90 miles from America’s shores. President Trump declared the stri"
+    },
+    {
       "id": "8cd950cf4a",
       "source": "White House",
       "title": "Presidential Message on National Pledge of Allegiance Day",

@@ -1,6 +1,110 @@
 {
   "items": [
     {
+      "id": "362a8c6a60",
+      "source": "Axios",
+      "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+      "link": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
+      "published": "2026-12-29T15:57:08Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
+      "id": "330039a71e",
+      "source": "Axios",
+      "title": "Scoop: Vance meets Israeli security chief as Trump weighs next move in Iran",
+      "link": "https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel",
+      "published": "2026-12-29T15:49:20Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
+      "id": "792eb526b1",
+      "source": "Fox News: Politics",
+      "title": "ASRA NOMANI: Protest Inc. changes flags as influence network for Cuba mobilizes nationwide",
+      "link": "https://www.foxnews.com/politics/asra-nomani-protest-inc-changes-flags-influence-network-cuba-mobilizes-nationwide",
+      "published": "2026-12-29T15:45:54Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
+      "id": "bffb1567f9",
+      "source": "Fox News: Politics",
+      "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
+      "link": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power",
+      "published": "2026-12-29T13:45:04Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
+      "id": "b63b6d7c51",
+      "source": "Axios",
+      "title": "Democrats' Supreme Court reform push gains midterm momentum",
+      "link": "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress",
+      "published": "2026-12-29T10:40:06Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
+      "id": "07ca12320b",
+      "source": "Axios",
+      "title": "\"He got a taste for blood\": Inside Trump's Cuba attack plans",
+      "link": "https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change",
+      "published": "2026-12-29T10:30:07Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
+      "id": "92ebed9a44",
+      "source": "Axios",
+      "title": "Shapiro faces the left in first big 2028 test",
+      "link": "https://www.axios.com/2026/12/29/josh-shapiro-minimum-wage-2028-pennsylvania",
+      "published": "2026-12-29T10:20:08Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
+      "id": "369f0c3011",
+      "source": "Axios",
+      "title": "Five key questions the market faces in 2027",
+      "link": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027",
+      "published": "2026-12-29T10:10:08Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
+      "id": "977fa12918",
+      "source": "Axios",
+      "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+      "link": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "published": "2026-12-29T10:10:07Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
+      "id": "32236179b0",
+      "source": "Fox News: Politics",
+      "title": "Whistleblower lawsuit rocks Minnesota as insider exposes disturbing retaliation over fraud warnings: 'Gagged'",
+      "link": "https://www.foxnews.com/politics/whistleblower-lawsuit-rocks-minnesota-insider-exposes-disturbing-retaliation-fraud-warnings-gagged",
+      "published": "2026-12-29T10:00:44Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
+      "id": "70668b845f",
+      "source": "Fox News: Politics",
+      "title": "Trump's Havana strike lights fuse on war powers showdown",
+      "link": "https://www.foxnews.com/politics/trumps-havana-strike-lights-fuse-war-powers-showdown",
+      "published": "2026-12-29T10:00:38Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
+      "id": "ad3f204656",
+      "source": "Fox News: Politics",
+      "title": "Leftist Latin American leaders have ‘vested interest’ in Cuba regime’s survival, expert warns",
+      "link": "https://www.foxnews.com/politics/leftist-latin-american-leaders-vested-interest-cuba-regimes-survival-expert-warns",
+      "published": "2026-12-29T10:00:34Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
+      "id": "0f0a466625",
+      "source": "Fox News: Politics",
+      "title": "WATCH: Thousands of communist exiles chant ‘we want to be free from communists,' slander DSA Democrats",
+      "link": "https://www.foxnews.com/politics/watch-thousands-communist-exiles-chant-we-want-be-free-communists-slander-dsa-democrats",
+      "published": "2026-12-29T09:02:47Z",
+      "found": "2026-12-29T17:22:26Z"
+    },
+    {
       "id": "fecf2ce04f",
       "source": "Axios",
       "title": "Inside Democrats' game plan to fight Trump on Cuba",
