@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": "0ae490a7f6",
+      "source": "Axios",
+      "title": "White House: US prepared to \"destroy\" space threats",
+      "link": "https://www.axios.com/2026/12/29/white-house-space-national-security-strategy",
+      "published": "2026-12-29T22:45:45Z",
+      "found": "2026-12-29T23:45:25Z"
+    },
+    {
+      "id": "6cd8e0cc71",
+      "source": "Fox News: Politics",
+      "title": "Cuba strike was likely months or years in the making, not a last-minute move, former SOCOM advisor says",
+      "link": "https://www.foxnews.com/politics/cuba-strike-months-years-making-not-last-minute-move-former-socom-advisor-says",
+      "published": "2026-12-29T19:58:55Z",
+      "found": "2026-12-29T23:45:25Z"
+    },
+    {
+      "id": "5e57e2f341",
+      "source": "Axios",
+      "title": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
+      "link": "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz",
+      "published": "2026-12-29T19:30:26Z",
+      "found": "2026-12-29T23:45:25Z"
+    },
+    {
+      "id": "e526ab855f",
+      "source": "Fox News: Politics",
+      "title": "Cuba’s drones could threaten US forces even if they can’t reach Florida, experts warn",
+      "link": "https://www.foxnews.com/politics/cubas-drones-threaten-us-forces-even-if-they-cant-reach-florida-experts-warn",
+      "published": "2026-12-29T18:55:45Z",
+      "found": "2026-12-29T23:45:25Z"
+    },
+    {
+      "id": "5a0b6104d6",
+      "source": "Fox News: Politics",
+      "title": "DNC picks ex-director of Harris' dark money group for 2028 debates despite new restrictions",
+      "link": "https://www.foxnews.com/politics/dnc-picks-ex-director-harris-dark-money-group-2028-debates-despite-new-restrictions",
+      "published": "2026-12-29T18:45:32Z",
+      "found": "2026-12-29T23:45:25Z"
+    },
+    {
+      "id": "3c33c634e8",
+      "source": "Fox News: Politics",
+      "title": "US ‘can’t rule out’ Iran using Cuba as ‘another launchpad’ for terror plots after Maduro ouster, expert warns",
+      "link": "https://www.foxnews.com/politics/us-cant-rule-out-iran-using-cuba-another-launchpad-terror-plots-after-maduro-ouster-expert-warns",
+      "published": "2026-12-29T17:45:27Z",
+      "found": "2026-12-29T23:45:25Z"
+    },
+    {
+      "id": "16ec2cb950",
+      "source": "Fox News: Politics",
+      "title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
+      "link": "https://www.foxnews.com/politics/un-chief-condemns-us-strikes-against-cuba-waltz-responds-sharp-defense",
+      "published": "2026-12-29T17:24:38Z",
+      "found": "2026-12-29T23:45:25Z"
+    },
+    {
       "id": "362a8c6a60",
       "source": "Axios",
       "title": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
