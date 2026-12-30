@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ecdd761511",
+      "source": "Axios",
+      "title": "Trump convenes Iran meeting as he considers fresh strikes",
+      "link": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+      "published": "2026-12-30T21:13:14Z",
+      "found": "2026-12-30T23:42:54Z"
+    },
+    {
+      "id": "b568d39492",
+      "source": "Axios",
+      "title": "Trump signs ban on war and death bets on prediction markets",
+      "link": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
+      "published": "2026-12-30T20:34:38Z",
+      "found": "2026-12-30T23:42:54Z"
+    },
+    {
+      "id": "57a4a4cebc",
+      "source": "Fox News: Politics",
+      "title": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration",
+      "link": "https://www.foxnews.com/politics/nypd-chief-iran-war-keeps-threat-environment-high-ahead-times-square-new-years-eve-celebration",
+      "published": "2026-12-30T18:23:10Z",
+      "found": "2026-12-30T23:42:54Z"
+    },
+    {
+      "id": "8c66b48267",
+      "source": "Fox News: Politics",
+      "title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
+      "link": "https://www.foxnews.com/politics/trump-speaks-putin-russia-ukraine-massive-new-year-prisoner-swap",
+      "published": "2026-12-30T17:30:37Z",
+      "found": "2026-12-30T23:42:54Z"
+    },
+    {
       "id": "ae1b60ef5e",
       "source": "Fox News: Politics",
       "title": "FLASHBACK: Inside AOC's Soros-backed trip through Latin America — from luxury hotels to communist meetings",

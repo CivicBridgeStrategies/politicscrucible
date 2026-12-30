@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "5d5f142efd",
+      "source": "White House",
+      "title": "President Trump Signed 65 Congressional Bills Into Law",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+      "published": "2026-12-30T22:56:31Z",
+      "found": "2026-12-30T23:42:54Z",
+      "show": false,
+      "plain": "",
+      "detail": "The President signed into law: H.R. 197, the “Lake Winnibigoshish Land Exchange Act of 2025,” which directs the equal value exchange of specified Federal Land located in the Chippewa National Forest, in Minnesota; H.R. 255, which names the Department of Veterans Affairs community-based o"
+    },
+    {
+      "id": "3373b00265",
+      "source": "White House",
+      "title": "President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes",
+      "link": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+      "published": "2026-12-30T20:26:20Z",
+      "found": "2026-12-30T23:42:54Z",
+      "show": false,
+      "plain": "",
+      "detail": "The President signed into law: H.J.Res. 210, which disapproves the Environmental Protection Agency’s notice of decision that grants the California Air Resources Board’s request for authorization of amendments to its Ocean-Going Vessels At-Berth regulation; H.J.Res. 213, which disapproves"
+    },
+    {
+      "id": "8432c85055",
+      "source": "White House",
+      "title": "Joint Declaration by the Shield of the Americas on Cuba",
+      "link": "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/",
+      "published": "2026-12-30T18:18:17Z",
+      "found": "2026-12-30T23:42:54Z",
+      "show": false,
+      "plain": "",
+      "detail": "We, the Heads of State and Government of the countries participating in the Shield of the Americas, recognize the security concerns expressed by the United States regarding the reported development of drone and missile capabilities in Cuba. We reaffirm our shared commitment to addressing threats to"
+    },
+    {
       "id": "d09df6ec3e",
       "source": "White House",
       "title": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
