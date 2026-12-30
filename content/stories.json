@@ -1,11 +1,153 @@
 {
  "stories": [
   {
+   "headline": "U.S. strikes a Havana shipyard; Trump vows 'a free Cuba' as the UN condemns the attack",
+   "section": "White House",
+   "dek": "The president says the target was building attack drones. Cuba denies it. Washington says it is also talking with Havana.",
+   "date": "2026-12-28",
+   "lead": true,
+   "breaking": false,
+   "popular": true,
+   "analysis": false,
+   "body": "The United States struck a military facility and naval shipyard in the Port of Havana early Monday, December 28, in an operation President Donald Trump announced on Truth Social. He called it a \"precision strike\" by U.S. Southern Command meant to \"eliminate\" Cuba's offensive drone and missile program. Defense Secretary Pete Hegseth said F-35 fighter jets carried it out.\n\nMr. Trump claimed the site was building, assembling and testing attack drones, both aerial and amphibious, that could threaten the United States. Those are the administration's claims. Cuban President Miguel Diaz-Canel and Foreign Minister Bruno Rodriguez rejected them and said there was no offensive military equipment at the facility. Outside experts who reviewed photos the administration released said the drones shown appeared to pose no immediate threat to the United States. Mr. Trump later said U.S. intelligence did not point to an imminent attack.\n\nOn Tuesday, December 29, he hosted leaders of a group of Latin American and Caribbean allies, which he calls the Shield of the Americas, at Mar-a-Lago and said the United States would keep going until there is \"a free Cuba.\" He also said Secretary of State Marco Rubio, a Cuban American, has had \"extremely good talks\" with the Cuban government, and that the two sides are speaking daily. Colombia and Argentina backed the strike. Cuban Americans in Miami celebrated it.\n\nThe UN Security Council met in emergency session Tuesday at the request of Cuba, Russia and China. Members widely condemned the strike, and Secretary-General Antonio Guterres called it a violation of international law.\n\nThe administration has not publicly laid out a legal basis, and has argued that the 1973 War Powers Resolution is unconstitutional. Congress's reaction is covered in our separate report.",
+   "sources": [
+    {
+     "label": "Deseret News: The United States launches attack on military site in Cuba",
+     "url": "https://www.deseret.com/politics/2026/12/28/the-united-states-launches-attack-on-military-site-in-cuba/"
+    },
+    {
+     "label": "Spectrum News: Cuba, U.S. military strikes and reactions",
+     "url": "https://spectrumlocalnews.com/us/snplus/military/2026/12/28/cuba-u-s--military-strikes-reactions"
+    },
+    {
+     "label": "Latin Times: F-35 strike on Cuba and the war powers dispute",
+     "url": "https://www.latintimes.com/trump-f35-strike-cuba-war-powers-dispute-603550"
+    },
+    {
+     "label": "Around Prague: Trump vows a free Cuba",
+     "url": "https://aroundprague.cz/en/news/us/trump-news-today-december-30-2026-trump-vows-a-free-cuba-and-judge-faults-paid"
+    },
+    {
+     "label": "Havana Times: International news briefs, December 30, 2026",
+     "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-30-2026/"
+    },
+    {
+     "label": "WORLD Radio: Wednesday morning news, December 30, 2026",
+     "url": "https://wng.org/podcasts/wednesday-morning-news-december-30-2026-1798571029"
+    },
+    {
+     "label": "Yahoo News: Latest news bulletin, December 30",
+     "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-december-30th-110015236.html"
+    }
+   ],
+   "image": "commons:Cuba, Entrance Havana Harbor LCCN2014690419.jpg",
+   "imageAlt": "The entrance to Havana Harbor in an archival photograph",
+   "imageCredit": "Photo: Library of Congress / Wikimedia Commons",
+   "byline": "PoliticsCrucible Staff",
+   "time": ""
+  },
+  {
+   "headline": "Lawmakers from both parties demand answers on Cuba as Democrats prepare to take both chambers Sunday",
+   "section": "Congress",
+   "dek": "House Democrats say they will move a war powers resolution next week. Some Republicans also say the strike was not authorized.",
+   "date": "2026-12-30",
+   "lead": false,
+   "breaking": false,
+   "popular": true,
+   "analysis": false,
+   "body": "The strike on Cuba drew immediate fire on Capitol Hill, from Democrats and from some Republicans, and set up an early test for the new Democratic majorities that take office on Sunday.\n\nHouse Democratic Leader Hakeem Jeffries said House Democrats will advance a war powers resolution next week to prohibit military hostilities against Cuba, alongside their pledge to end the war in the Middle East. Rep. Pramila Jayapal urged Congress to pass the resolution and her bill to cut off funding for further strikes. Sen. Bernie Sanders called the strike \"illegal, premeditated and unconstitutional.\" Rep. Ro Khanna called on Congress to impeach the president over it.\n\nSome Republicans broke with the White House. Rep. Brian Fitzpatrick of Pennsylvania said the administration violated the War Powers Resolution because the required briefings and notifications did not happen, and he asked for a floor vote immediately. Rep. Thomas Massie said Congress did not authorize the strike and that no imminent threat existed. Sen. Mike Lee said he looked forward to a briefing on why the strikes were necessary, how long they would continue and why no authorization or declaration of war was sought. Florida Republicans, including Rep. Carlos Gimenez, cheered the operation.\n\nThe 1973 law requires a president to report to Congress within 48 hours of sending forces into hostilities. The administration treats that law as unconstitutional. Lawmakers have already held more than 20 votes this year on measures to reassert Congress's war powers, mostly over Iran.\n\nThe 120th Congress convenes Sunday, January 3, at noon Eastern. Democrats will hold a 56-44 edge in the Senate and a 260-175 margin in the House, where Jeffries is expected to be elected speaker. He has said House Democrats will also seek early votes on reversing the Medicaid cuts, ending the Iran war and repealing tariffs. President Trump keeps his veto.",
+   "sources": [
+    {
+     "label": "The Washington Times: Democrats vow to flex majority muscle in new Congress to stop Trump's military action",
+     "url": "https://www.washingtontimes.com/news/2026/dec/28/democrats-vow-flex-majority-muscle-new-congress-stop-trumps-military/"
+    },
+    {
+     "label": "The Washington Times: Cuba strikes evoke GOP dissent, demands for answers from Congress",
+     "url": "https://washingtontimes.com/news/2026/dec/28/cuba-strikes-evoke-gop-dissent-demands-answers-congress"
+    },
+    {
+     "label": "ABC News: Congress demands answers on Cuba strikes",
+     "url": "https://abcnews.com/Politics/reckless-warmongering-congress-demands-answers-cuba-strikes/story?id=139210370"
+    },
+    {
+     "label": "Al Jazeera: US Congress reacts to Trump's military attack on Cuba",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba"
+    },
+    {
+     "label": "Daily Caller: Congress gives mixed reactions to U.S. strikes on Cuba",
+     "url": "https://dailycaller.com/2026/12/28/congress-gives-mixed-reactions-to-us-strikes-on-cubac"
+    },
+    {
+     "label": "Deseret News: The United States launches attack on military site in Cuba",
+     "url": "https://www.deseret.com/politics/2026/12/28/the-united-states-launches-attack-on-military-site-in-cuba/"
+    },
+    {
+     "label": "Gray DC via KPTV: Week ahead in Washington, week of December 27",
+     "url": "https://www.kptv.com/2026/12/27/week-ahead-washington-week-december-27/?outputType=amp"
+    },
+    {
+     "label": "Latin Times: 10 issues facing the new Democratic-led Congress",
+     "url": "https://www.latintimes.com/10-issues-facing-new-democratic-led-congress-603181"
+    }
+   ],
+   "image": "commons:Dusk at U.S. Capitol, Washington, D.C..jpg",
+   "imageAlt": "The U.S. Capitol at dusk",
+   "imageCredit": "Photo: Carol M. Highsmith / Library of Congress",
+   "byline": "PoliticsCrucible Staff",
+   "time": ""
+  },
+  {
+   "headline": "What changes January 1: Medicaid work rules and six-month renewals begin, and the chip export bill becomes law",
+   "section": "Policy",
+   "dek": "Several parts of the 2025 budget law reach Medicaid enrollees at the new year, though about 30 states have delayed the work requirement.",
+   "date": "2026-12-30",
+   "lead": false,
+   "breaking": false,
+   "popular": false,
+   "analysis": false,
+   "body": "Several rules take effect on Friday, January 1, 2027.\n\nMedicaid work requirement. Many adults ages 19 to 64 covered through Medicaid expansion must show they work, volunteer or attend school at least 80 hours a month, or qualify for an exemption, to keep coverage. CMS allowed states to delay enforcement through June 30, 2027, and about 30 states and the District of Columbia took that option, so the requirement will start on January 1 only in the rest. A court fight over how \"medically frail\" people are exempted is still moving, and the administration has appealed the October ruling.\n\nSix-month renewals. States must check the eligibility of expansion adults every six months instead of once a year.\n\nRetroactive coverage shrinks. Medicaid will cover medical costs from up to one month before an expansion adult applies, and two months for most other enrollees, down from three.\n\nDeath-file checks. States must review the Social Security Master Death File at least quarterly to find enrollees who have died.\n\nAI chip exports. The Export Controls Modernization Act becomes law on January 1 without President Trump's signature. He said Sunday he would let it take effect.\n\nTwo other dates. The government is funded through March 19 under the stopgap bill that Congress passed in December. And Democrats, who take control of Congress on January 3, say they want an early House vote to reverse the Medicaid cuts.",
+   "sources": [
+    {
+     "label": "North Carolina Medicaid: Medicaid is changing in 2026-27",
+     "url": "https://medicaid.ncdhhs.gov/beneficiaries/impact-hr1-and-federal-changes-medicaid"
+    },
+    {
+     "label": "Maine DHHS: Federal budget reconciliation law now in effect",
+     "url": "https://www.maine.gov/dhhs/blog/federal-budget-reconciliation-law-now-effect-impacts-mainecare-snap-covermegov-2025-07-11"
+    },
+    {
+     "label": "KFF: Health provisions in the 2025 federal budget reconciliation law, Medicaid",
+     "url": "https://www.kff.org/report-section/health-provisions-in-the-2025-federal-budget-reconciliation-law-medicaid/"
+    },
+    {
+     "label": "AMA: Select provisions and implementation dates",
+     "url": "https://www.ama-assn.org/system/files/select-provisions-implementation-dates-obbba-summary.pdf"
+    },
+    {
+     "label": "Latin Times: 10 issues facing the new Democratic-led Congress",
+     "url": "https://www.latintimes.com/10-issues-facing-new-democratic-led-congress-603181"
+    },
+    {
+     "label": "Stateline: Trump admin appeals ruling on 'medically frail' Medicaid patients",
+     "url": "https://stateline.org/2026/12/23/trump-admin-appeals-ruling-that-nixed-work-requirements-for-medically-frail-medicaid-patients/"
+    },
+    {
+     "label": "Government Executive: Government shutdown averted after Senate passes stopgap",
+     "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
+    }
+   ],
+   "image": "commons:Sculpture \"Life in the Community\" in two separate installations of six, located at the exterior of the Health Care Financing Administration Building, Woodlawn, Maryland LCCN2010720322.jpg",
+   "imageAlt": "Sculpture outside the Centers for Medicare and Medicaid Services headquarters",
+   "imageCredit": "Photo: Carol M. Highsmith / Library of Congress",
+   "byline": "PoliticsCrucible Staff",
+   "time": ""
+  },
+  {
    "headline": "PCE inflation eases to 3.8% in November, but core climbs to 3.4%, its highest since November 2023",
    "section": "Policy",
    "dek": "Headline PCE inflation eased from 3.9% in October to 3.8% in November, after the October rate was revised up from 3.8%. Core PCE, the gauge the Fed watches closest, rose to 3.4%.",
    "date": "2026-12-26",
-   "lead": true,
+   "lead": false,
    "breaking": false,
    "popular": true,
    "analysis": false,
@@ -85,16 +227,36 @@
    "time": ""
   },
   {
-   "headline": "Trump says he will sign the AI chip export bill, while warning it 'can cause lots of problems'",
+   "headline": "Trump reverses on the AI chip export bill: he won't sign it, but won't veto it, so it becomes law January 1",
    "section": "White House",
-   "dek": "The Export Controls Modernization Act passed both chambers unanimously. China has warned of countermeasures.",
-   "date": "2026-12-24",
+   "dek": "Three days after saying \"I'm going to sign it,\" the president called the bill \"hostile and insulting\" to China.",
+   "date": "2026-12-27",
    "lead": false,
    "breaking": false,
    "popular": true,
    "analysis": false,
-   "body": "President Donald Trump said Thursday, December 24, that he will sign the bill tightening export controls on advanced artificial intelligence chips. \"I'm going to sign it,\" he told NBC News by phone, adding that he does not plan to veto it, even though he believes it could cause problems.\n\nThe Export Controls Modernization Act of 2026 (S. 6088) cleared the Senate by unanimous consent and the House 331-0. It bars exports of the most advanced AI chips, including Nvidia's Blackwell line, to China and other countries of concern, and requires Commerce Department licenses for covered chips. Companies would have to track their chips to prevent smuggling, and allies would face tighter limits on selling chipmaking equipment to China.\n\nMr. Trump had been less definite earlier in the week. On Tuesday, December 22, he said \"we'll see\" when asked whether he would sign it, and told the Wall Street Journal the bill could push chip stocks down sharply. He also said the country should shield only Blackwell and future top-end chips and keep selling other chips to China.\n\nThe White House has not said when he will sign. China has warned of countermeasures, and the European Union and Japan have also criticized the bill. A senior administration official said the legislation was not a factor in a recent extension of the U.S.-China trade truce.\n\nLawmakers from both parties pushed the bill after hearings on Nvidia chips reaching China despite restrictions, and after criticism of how the Commerce Department has policed chip exports.",
+   "body": "President Donald Trump said Sunday, December 27, that he will not sign the Export Controls Modernization Act of 2026, reversing what he told NBC News three days earlier: \"I'm going to sign it.\"\n\nIn a Truth Social post, he said the bill is \"not necessary\" and \"does serious damage to our relationship with China,\" and called it \"hostile and insulting.\" He also said he will not veto it. That means it becomes law on January 1 without his signature. A president has 10 days, not counting Sundays, to sign or veto a bill, and Congress sent this one on December 21. Laws that take effect without a signature are rare.\n\nMr. Trump blamed the measure for what he said was China ending its pledge to buy American farm exports, including wheat and soybeans. That is his claim. As he did the week before, he also suggested Taiwan is part of China, which drew an objection from Taiwan.\n\nThe bill passed both chambers unanimously, 331-0 in the House and by unanimous consent in the Senate. It bars exports of the most advanced AI chips, including Nvidia's Blackwell line, to China and other countries of concern, and requires Commerce Department licenses for covered chips. Companies would have to track their chips to prevent smuggling, and allies would face tighter limits on selling chipmaking equipment to China.\n\nHow the week went: on Tuesday, December 22, Mr. Trump said \"we'll see\" when asked whether he would sign it, and warned that it could push chip stocks down. On Thursday, December 24, he said he would sign it and rule out a veto, while saying it \"can cause lots of problems.\" China has warned of countermeasures, and the European Union and Japan also criticized the bill.",
    "sources": [
+    {
+     "label": "AP via CTV News: Trump says he won't sign chips export control bill but it can become law without him",
+     "url": "https://www.ctvnews.ca/business/article/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/"
+    },
+    {
+     "label": "StockAnalysis: Trump won't sign China chip export bill but will let it become law",
+     "url": "https://stockanalysis.com/news/trump-lets-chip-export-bill-become-law/"
+    },
+    {
+     "label": "The Express Tribune: Trump refuses to sign China AI chip bill but lets it become law",
+     "url": "https://tribune.com.pk/story/2647800/trump-refuses-to-sign-china-ai-chip-bill-but-lets-it-become-law"
+    },
+    {
+     "label": "The Next Web: Trump refuses to sign the AI chip bill but will let it become law",
+     "url": "https://thenextweb.com/news/trump-refuses-sign-ai-chip-bill-become-law-taiwan"
+    },
+    {
+     "label": "AI Weekly: Trump refuses to sign chip export bill, lets it become law",
+     "url": "https://aiweekly.co/alerts/trump-refuses-to-sign-chip-export-bill-lets-it-become-law"
+    },
     {
      "label": "CNN via KVIA: Trump says he'll sign bill restricting export of advanced chips",
      "url": "https://kvia.com/politics/cnn-us-politics/2026/12/24/trump-says-hell-sign-bill-restricting-export-of-advanced-chips/"
@@ -102,18 +264,6 @@
     {
      "label": "Axios: Trump chip export control veto, Nvidia",
      "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
-    },
-    {
-     "label": "Reuters via The Standard: Trump to sign China AI chip crackdown bill despite retaliation threat",
-     "url": "https://www.thestandard.com.hk/world/article/352286/Trump-to-sign-China-AI-chip-crackdown-bill-despite-retaliation-threat"
-    },
-    {
-     "label": "Reuters via Devdiscourse: Trump says 'We'll see' on AI chips export control bill",
-     "url": "https://www.devdiscourse.com/article/international/4025036-trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill"
-    },
-    {
-     "label": "ABC News via ABC7: Trump noncommittal on signing chip export control bill",
-     "url": "https://abc7.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/"
     }
    ],
    "image": "commons:Nvidia GM200 GeForce GTX 980 Ti die shot.jpg",
@@ -745,7 +895,7 @@
    "byline": "PoliticsCrucible Staff",
    "date": "2026-12-22",
    "time": "",
-   "body": "Congress has passed a package of export controls meant to keep the most advanced American artificial intelligence chips out of China. The House voted 331–0 on Monday, December 21 to approve the bill, one day after the Senate passed it by unanimous consent in the early hours of Sunday.\n\nThe measure, S. 6088, is called the Export Controls Modernization Act. A Senate aide said it includes versions of three earlier bills: the AI Overwatch Act, the Chip Security Act and the MATCH Act. The Overwatch language would bar exports of the most powerful AI chips to U.S. adversaries, including China, Iran, Cuba and North Korea, and give Congress more say over which chips can go to China. The Chip Security Act, written by Sen. Tom Cotton of Arkansas, is aimed at improving oversight of advanced chips and preventing them from being diverted.\n\nThe provisions had been attached to a defense policy bill that failed, so lawmakers moved them as a separate package. The push followed scrutiny of the Trump administration's handling of exports, after Nvidia's most advanced chips reached China despite U.S. restrictions.\n\nUpdate, December 23: Trump has left open whether he will sign the bill, and the U.S. and China extended their trade truce by six months while he weighs it.\n\nUpdate, December 24: President Trump told NBC News he will sign the bill. See our report.",
+   "body": "Congress has passed a package of export controls meant to keep the most advanced American artificial intelligence chips out of China. The House voted 331–0 on Monday, December 21 to approve the bill, one day after the Senate passed it by unanimous consent in the early hours of Sunday.\n\nThe measure, S. 6088, is called the Export Controls Modernization Act. A Senate aide said it includes versions of three earlier bills: the AI Overwatch Act, the Chip Security Act and the MATCH Act. The Overwatch language would bar exports of the most powerful AI chips to U.S. adversaries, including China, Iran, Cuba and North Korea, and give Congress more say over which chips can go to China. The Chip Security Act, written by Sen. Tom Cotton of Arkansas, is aimed at improving oversight of advanced chips and preventing them from being diverted.\n\nThe provisions had been attached to a defense policy bill that failed, so lawmakers moved them as a separate package. The push followed scrutiny of the Trump administration's handling of exports, after Nvidia's most advanced chips reached China despite U.S. restrictions.\n\nUpdate, December 23: Trump has left open whether he will sign the bill, and the U.S. and China extended their trade truce by six months while he weighs it.\n\nUpdate, December 27: President Trump said he will not sign the bill but will let it become law on January 1 without his signature. See our report.",
    "lead": false,
    "breaking": false,
    "popular": false,
