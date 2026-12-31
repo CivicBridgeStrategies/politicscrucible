@@ -1,6 +1,110 @@
 {
   "items": [
     {
+      "id": "44eb5066ba",
+      "source": "Fox News: Politics",
+      "title": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures",
+      "link": "https://www.foxnews.com/politics/trump-signs-sweeping-aviation-safety-reforms-dc-midair-crash-killed-67-exposed-failures",
+      "published": "2026-12-31T23:20:55Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
+      "id": "6905bca22f",
+      "source": "Axios",
+      "title": "Trump revives a Red Scare law that sought to outlaw an American political party",
+      "link": "https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare",
+      "published": "2026-12-31T23:14:38Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
+      "id": "eca819210a",
+      "source": "Axios",
+      "title": "Trump names Lee Zeldin as new UN ambassador",
+      "link": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
+      "published": "2026-12-31T22:25:50Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
+      "id": "b7c9abd7f0",
+      "source": "Fox News: Politics",
+      "title": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
+      "link": "https://www.foxnews.com/politics/trump-names-lee-zeldin-acting-un-ambassador-mike-waltz-moves-white-house-press-secretary",
+      "published": "2026-12-31T21:28:10Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
+      "id": "7b90551ba0",
+      "source": "Axios",
+      "title": "Virginia is the 5th state this month to declare a cyber emergency",
+      "link": "https://www.axios.com/2026/12/31/ai-hacking-cyber-emergency-states-virginia",
+      "published": "2026-12-31T20:41:50Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
+      "id": "1c5c00a878",
+      "source": "Fox News: Politics",
+      "title": "Virginia governor declares state of emergency as cyberattacks plague government agencies",
+      "link": "https://www.foxnews.com/politics/virginia-governor-declares-state-of-emergency-cyberattacks-plague-government-agencies",
+      "published": "2026-12-31T20:01:22Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
+      "id": "f5ccc70026",
+      "source": "Fox News: Politics",
+      "title": "Anti-Trump protesters blame US for Cuba’s lack of freedom, call criticism of communist rulers ‘absurd’",
+      "link": "https://www.foxnews.com/politics/anti-trump-protesters-blame-us-cuba-lack-freedom-call-criticism-communist-rulers-absurd",
+      "published": "2026-12-31T19:45:50Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
+      "id": "6aeebee767",
+      "source": "Fox News: Politics",
+      "title": "The politicians who lost their careers to scandal in 2026",
+      "link": "https://www.foxnews.com/politics/politicians-lost-careers-scandal-2026",
+      "published": "2026-12-31T19:00:17Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
+      "id": "1c98458174",
+      "source": "Axios",
+      "title": "Trump signs law extending search for answers in hundreds of civil rights cold cases",
+      "link": "https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump",
+      "published": "2026-12-31T18:31:44Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
+      "id": "5ac6dbbb66",
+      "source": "Fox News: Politics",
+      "title": "Treasury touts Trump Accounts’ ‘groundbreaking’ success with $15B contributed to US children",
+      "link": "https://www.foxnews.com/politics/treasury-touts-trump-accounts-groundbreaking-success-15b-contributed-us-children",
+      "published": "2026-12-31T18:11:01Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
+      "id": "140fc734df",
+      "source": "Axios",
+      "title": "Trump's money ban on Somalia, a U.S. partner, goes further than limits on North Korea",
+      "link": "https://www.axios.com/2026/12/31/trump-somalia-money-bans-executive-order",
+      "published": "2026-12-31T18:09:36Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
+      "id": "c3f706909d",
+      "source": "Axios",
+      "title": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+      "link": "https://www.axios.com/2026/12/31/trump-iran-war-major-combat-decision",
+      "published": "2026-12-31T17:55:07Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
+      "id": "973691563c",
+      "source": "Fox News: Politics",
+      "title": "Dr Oz takes to the streets to confront providers, deliver warnings over alleged healthcare fraud",
+      "link": "https://www.foxnews.com/politics/dr-oz-takes-streets-confront-providers-deliver-warnings-alleged-healthcare-fraud",
+      "published": "2026-12-31T17:26:05Z",
+      "found": "2026-12-31T23:41:56Z"
+    },
+    {
       "id": "b59d94ae4a",
       "source": "Fox News: Politics",
       "title": "Ilhan Omar shredded for essay vowing to ‘survive’ growing scandal, multiple investigations",
