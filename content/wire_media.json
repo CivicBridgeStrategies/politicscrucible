@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c4268c2344",
+      "source": "Fox News: Politics",
+      "title": "Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court",
+      "link": "https://www.foxnews.com/politics/hochul-mamdani-announce-1-9m-push-challenge-ice-detentions-federal-court",
+      "published": "2026-12-31T04:24:23Z",
+      "found": "2026-12-31T06:40:38Z"
+    },
+    {
+      "id": "c6dc63909f",
+      "source": "Fox News: Politics",
+      "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+      "link": "https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic",
+      "published": "2026-12-31T02:45:01Z",
+      "found": "2026-12-31T06:40:38Z"
+    },
+    {
+      "id": "4c44f8ff9f",
+      "source": "Fox News: Politics",
+      "title": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
+      "link": "https://www.foxnews.com/politics/biden-admin-let-deported-uber-driver-fly-back-us-teen-assault-charges-dhs",
+      "published": "2026-12-31T02:32:49Z",
+      "found": "2026-12-31T06:40:38Z"
+    },
+    {
+      "id": "e9cb790d88",
+      "source": "Fox News: Politics",
+      "title": "Trump's immigration crackdown goes beyond the border; legal victories could cement policy legacy",
+      "link": "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy",
+      "published": "2026-12-31T00:11:42Z",
+      "found": "2026-12-31T06:40:38Z"
+    },
+    {
       "id": "ecdd761511",
       "source": "Axios",
       "title": "Trump convenes Iran meeting as he considers fresh strikes",
