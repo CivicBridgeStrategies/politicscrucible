@@ -402,3 +402,33 @@ nav.main .sub a:hover{background:rgba(127,127,127,.1);color:var(--red)}
 }
 .kick.camp{color:#0b6b5c}
 html[data-theme=dark] .kick.camp{color:#5fd1bd}
+
+/* ===== Modern refresh (Jan 2027): sans headlines, rounded cards, pill buttons, 3-line mobile headlines ===== */
+:root{--head:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--radius:14px;--shadow:0 1px 2px rgba(16,24,40,.06),0 8px 24px rgba(16,24,40,.06)}
+body{background:#f6f7fb;letter-spacing:-.003em}
+.mast{border-bottom:0;box-shadow:0 1px 0 rgba(16,24,40,.06)}
+.brand .word{font-family:var(--head);font-weight:800;letter-spacing:-.04em}
+nav.main{background:rgba(255,255,255,.88);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+nav.main a.nl{text-transform:none;letter-spacing:-.01em;font-size:15px;font-weight:600;border-bottom-width:2px}
+.btn{border-radius:999px;padding:11px 22px;letter-spacing:-.01em;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.art{border-radius:var(--radius)}
+.art.has-photo img{border-radius:var(--radius)}
+.kick{display:inline-block;font-size:11px;letter-spacing:.08em;padding:3px 9px;border-radius:999px;background:rgba(200,16,46,.08)}
+.kick.wh{background:rgba(19,33,74,.08)}.kick.pol{background:rgba(180,84,26,.1)}
+.lead h1,.page-h h1,.story h1,.band h2,.ledger h2,.promo h2,.row .hl,.latest li a,.cols article a,.pop li a,.more article a,.art-body h2,.tier h2,.issue h3,.mini-sign h3{font-family:var(--head)!important;font-weight:800;letter-spacing:-.025em}
+.lead h1{font-size:44px;line-height:1.08}
+.story h1{font-size:42px;line-height:1.1}
+.latest li a,.cols article a,.pop li a,.more article a{font-weight:700;font-size:18px;line-height:1.28}
+.row .hl{font-size:24px;line-height:1.2}
+.cols article,.cardx,.tier,.issue{border-radius:var(--radius)}
+.cols article,.cardx,.tier,.issue{background:#fff;box-shadow:var(--shadow);border:0}
+.lead p,.story .dek{color:#475066}
+.art-body p,.art-body li{font-family:var(--head);font-size:18.5px;line-height:1.7}
+.art-body blockquote{border-left-color:var(--red);font-family:var(--head);font-style:normal;font-weight:600}
+footer{border-radius:24px 24px 0 0}
+/* headlines stay within 3 lines on phones */
+@media(max-width:640px){
+  .lead h1,.story h1{font-size:27px;line-height:1.14;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+  .latest li a,.cols article a,.pop li a,.more article a,.row .hl{font-size:17px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+}
