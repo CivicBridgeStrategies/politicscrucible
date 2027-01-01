@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "34ff9c0a51",
+      "source": "Fox News: Politics",
+      "title": "California Supreme Court blocks Newsom's death row clemency push",
+      "link": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
+      "published": "2027-01-01T03:54:38Z",
+      "found": "2027-01-01T07:07:56Z"
+    },
+    {
+      "id": "8849f60886",
+      "source": "Fox News: Politics",
+      "title": "California Gov Gavin Newsom opts state into Trump's federal scholarship tax credit program",
+      "link": "https://www.foxnews.com/politics/california-gov-gavin-newsom-opts-state-trump-federal-scholarship-tax-credit-program",
+      "published": "2027-01-01T01:50:40Z",
+      "found": "2027-01-01T07:07:56Z"
+    },
+    {
+      "id": "f5d81ca4ea",
+      "source": "Fox News: Politics",
+      "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
+      "link": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
+      "published": "2027-01-01T00:28:50Z",
+      "found": "2027-01-01T07:07:56Z"
+    },
+    {
+      "id": "0472303852",
+      "source": "Fox News: Politics",
+      "title": "White House axes State Department aide after AmericaFest stint with Iran critic McEntee",
+      "link": "https://www.foxnews.com/politics/state-department-fires-aide-ali-motamedi-turning-point-appearance-john-mcentee",
+      "published": "2027-01-01T00:22:20Z",
+      "found": "2027-01-01T07:07:56Z"
+    },
+    {
       "id": "44eb5066ba",
       "source": "Fox News: Politics",
       "title": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures",
