@@ -23,10 +23,11 @@ HOME_SECTIONS = SECTIONS[:3]
 POLICY_TOPICS = [
   ("Defense", "defense", "Defense", "policy", "The Pentagon, the military, war powers and national security."),
   ("Energy", "energy", "Energy", "policy", "Oil, gasoline, power and the rules that set what you pay."),
+  ("Economy", "economy", "Economy", "policy", "Economic policy, prices, jobs, taxes and trade, and how they reach your wallet."),
   ("Healthcare", "healthcare", "Healthcare", "policy", "Medicaid, Medicare, insurance, drug prices and public health."),
   ("Appropriations", "appropriations", "Appropriations", "policy", "Spending bills, shutdown deadlines and the fight over the federal budget."),
   ("Tech", "tech", "Tech", "policy", "Artificial intelligence, chips, privacy and the rules for technology."),
-  ("Crucible", "crucible", "Crucible", "policy", "Everything else from Washington: the economy, trade, immigration, courts and more."),
+  ("Crucible", "crucible", "Crucible", "policy", "Everything else from Washington: immigration, courts, agriculture and more."),
 ]
 WASH_TOPICS = [
   ("House", "house", "House", "congress", "The House of Representatives: votes, leadership and the fights on the floor."),
@@ -192,7 +193,7 @@ def foot(base):
   <div class="fc">
     <div><div class="fb">Politics<i>Crucible</i></div><p>The melting point of politics. What Washington passed, what it blocked, and what it costs you.</p></div>
     <div><h4>Coverage</h4>{''.join(f'<a href="{base}{s}.html">{n}</a>' for n, s, _ in [("Policy","policy",0),("Washington","washington",0)] + SECTIONS[:2] + SECTIONS[3:])}</div>
-    <div><h4>{esc(NAME)}</h4><a href="{base}newsletter.html">Newsletter</a><a href="{base}membership.html">Membership</a><a href="{base}about.html">About and standards</a><a href="{base}archive.html">Archive</a><a href="{base}wire.html">Official Wire</a><a href="{base}rss.xml">RSS</a></div>
+    <div><h4>{esc(NAME)}</h4><a href="{base}newsletter.html">Newsletter</a><a href="{base}membership.html">Membership</a><a href="{base}about.html">About and standards</a><a href="{base}archive.html">Archive</a><a href="{base}photo-credits.html">Photo credits</a><a href="{base}wire.html">Official Wire</a><a href="{base}rss.xml">RSS</a></div>
     <div><h4>Connect</h4><a href="{esc(CFG.get('xUrl', '#'))}">X: @{esc(CFG.get('handle', ''))}</a>{f'<a href="mailto:{esc(mail)}">{esc(mail)}</a>' if mail else ''}</div>
   </div>
   <div class="legal">&copy; {datetime.now().year} {esc(NAME)}. All rights reserved. {esc(NAME)} is independent.</div>
@@ -537,6 +538,21 @@ def archive_page():
     h += '</div></div>\n' + foot(base)
     write("archive.html", h)
 
+def credits_page():
+    base = ""
+    h = head(base, f"Photo credits | {NAME}", "Credits for the photographs used on this site.", "photo-credits.html") + top(base, "")
+    h += '<section class="page-h"><div class="wrap"><span class="kick">Photo credits</span><h1>Photo credits</h1><p>Where our photographs come from. Most are public domain images from the Library of Congress, the National Archives, NASA and other U.S. government collections, and from Wikimedia Commons.</p></div></section>\n<div class="wrap"><div class="list archive">'
+    h += '<h2 class="blk-h" style="margin-top:26px">Section and page headers</h2>'
+    for slug, (f, cr) in HERO.items():
+        h += f'<article class="row ar"><div class="tx"><span class="hl" style="font-size:17px">{esc(slug.replace("-", " ").title())} page</span><div class="meta">{esc(cr)}</div></div></article>'
+    h += '<h2 class="blk-h" style="margin-top:26px">Story photographs</h2>'
+    for s in STORIES:
+        if s.get("image") and s.get("imageCredit"):
+            h += (f'<article class="row ar"><div class="tx"><a class="hl" style="font-size:17px" href="{url(s, base)}">{esc(s["headline"])}</a>'
+                  f'<div class="meta">{esc(s["imageCredit"])}</div></div></article>')
+    h += '</div></div>\n' + foot(base)
+    write("photo-credits.html", h)
+
 def feeds():
     items = ""
     for s in STORIES[:30]:
@@ -546,7 +562,7 @@ def feeds():
                   f"<pubDate>{pub}</pubDate><description>{esc(s.get('dek'))}</description></item>\n")
     write("rss.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(NAME)}</title>'
           f'<link>{esc(SITE_URL or "/")}</link><description>{esc(CFG.get("tagline", ""))}</description>\n{items}</channel></rss>\n')
-    urls = [""] + [f"{s}.html" for _, s, _ in SECTIONS] + [f"{s}.html" for _, s, *_ in POLICY_TOPICS + WASH_TOPICS] + ["washington.html"] + ["newsletter.html", "membership.html", "about.html", "wire.html", "archive.html"] + [f"s/{s['_slug']}/" for s in STORIES]
+    urls = [""] + [f"{s}.html" for _, s, _ in SECTIONS] + [f"{s}.html" for _, s, *_ in POLICY_TOPICS + WASH_TOPICS] + ["washington.html"] + ["newsletter.html", "membership.html", "about.html", "wire.html", "archive.html", "photo-credits.html"] + [f"s/{s['_slug']}/" for s in STORIES]
     sm = "".join(f"<url><loc>{esc(SITE_URL)}/{u}</loc></url>\n" for u in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm}</urlset>\n')
     if CFG.get("showSampleNotice"):
@@ -555,5 +571,5 @@ def feeds():
         write("robots.txt", "User-agent: *\nAllow: /\n" + (f"Sitemap: {SITE_URL}/sitemap.xml\n" if SITE_URL else ""))
 
 if __name__ == "__main__":
-    homepage(); section_pages(); story_pages(); static_pages(); wire_page(); archive_page(); feeds()
+    homepage(); section_pages(); story_pages(); static_pages(); wire_page(); archive_page(); credits_page(); feeds()
     print(f"Built {len(STORIES)} stories.")

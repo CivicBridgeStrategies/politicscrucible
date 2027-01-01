@@ -26,10 +26,10 @@ content:
             type: select
             list: true
             options:
-              values: [Defense, Energy, Healthcare, Appropriations, Tech, Crucible, House, Senate, Campaigns]
+              values: [Defense, Energy, Economy, Healthcare, Appropriations, Tech, Crucible, House, Senate, Campaigns]
           - { name: dek, label: One-line summary, type: text }
           - { name: image, label: Photo (optional; leave empty to use the illustration), type: image }
-          - { name: imageCredit, label: Photo credit (optional, not shown on the site), type: string }
+          - { name: imageCredit, label: Photo credit (shown only on the Photo credits page), type: string }
           - { name: byline, label: Byline, type: string }
           - { name: date, label: Date (YYYY-MM-DD), type: string, required: true, pattern: "^\\d{4}-\\d{2}-\\d{2}$" }
           - { name: time, label: Time (optional, e.g. 7:40 AM ET), type: string }

@@ -38,7 +38,7 @@
    ],
    "image": "commons:Aerial view, United States Capitol building 04492v.jpg",
    "imageAlt": "Aerial view of the U.S. Capitol",
-   "imageCredit": "",
+   "imageCredit": "Photo: Carol M. Highsmith / Library of Congress",
    "byline": "PoliticsCrucible Staff",
    "time": "",
    "tags": [
@@ -89,7 +89,7 @@
    ],
    "image": "commons:Cass Butler campaign.jpg",
    "imageAlt": "A nineteenth-century presidential campaign banner",
-   "imageCredit": "",
+   "imageCredit": "Image: Currier & Ives / Library of Congress",
    "byline": "PoliticsCrucible Staff",
    "time": "",
    "tags": [
@@ -130,12 +130,12 @@
    ],
    "image": "commons:BIRD'S EYE VIEW OF AN AVERAGE GAS STATION IN PORTLAND DURING THE EARLY MORNING HOURS OF PUMPING WHEN GAS WAS LIMITED... - NARA - 555457.jpg",
    "imageAlt": "Cars lined up at a gas station during an earlier fuel shortage",
-   "imageCredit": "",
+   "imageCredit": "Photo: David Falconer / U.S. National Archives (DOCUMERICA)",
    "byline": "PoliticsCrucible Staff",
    "time": "",
    "tags": [
     "Energy",
-    "Crucible"
+    "Economy"
    ]
   },
   {
@@ -338,7 +338,7 @@
    "byline": "PoliticsCrucible Staff",
    "time": "",
    "tags": [
-    "Crucible"
+    "Economy"
    ]
   },
   {
@@ -549,7 +549,7 @@
    "byline": "PoliticsCrucible Staff",
    "time": "",
    "tags": [
-    "Crucible"
+    "Economy"
    ]
   },
   {
@@ -903,7 +903,8 @@
    "imageAlt": "Anthracite coal",
    "imageCredit": "Photo: Donna Pizzarelli / U.S. Geological Survey",
    "tags": [
-    "Energy"
+    "Energy",
+    "Economy"
    ]
   },
   {
@@ -990,7 +991,7 @@
    "imageAlt": "Entrance to the Treasury Department building",
    "imageCredit": "Photo: G. Edward Johnson / Wikimedia Commons (CC BY)",
    "tags": [
-    "Crucible"
+    "Economy"
    ]
   },
   {
@@ -1471,7 +1472,7 @@
    "imageAlt": "Wooden learning blocks",
    "imageCredit": "Photo: WOKANDAPIX / Pixabay via Wikimedia Commons (CC0)",
    "tags": [
-    "Crucible"
+    "Economy"
    ]
   }
  ]
