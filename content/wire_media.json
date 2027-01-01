@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "id": "2d8abfde94",
+      "source": "Axios",
+      "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+      "link": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
+      "published": "2027-01-01T17:28:22Z",
+      "found": "2027-01-01T17:33:32Z"
+    },
+    {
+      "id": "bcd05c6054",
+      "source": "Axios",
+      "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
+      "link": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
+      "published": "2027-01-01T16:33:54Z",
+      "found": "2027-01-01T17:33:32Z"
+    },
+    {
+      "id": "8400b204dc",
+      "source": "Fox News: Politics",
+      "title": "Top 5 Capitol Hill immigration blowups of 2026: From Republican infighting to sanctuary city clashes",
+      "link": "https://www.foxnews.com/politics/top-5-capitol-hill-immigration-blowups-2026-republican-infighting-sanctuary-city-clashes",
+      "published": "2027-01-01T16:00:23Z",
+      "found": "2027-01-01T17:33:32Z"
+    },
+    {
+      "id": "51458fdb87",
+      "source": "Fox News: Politics",
+      "title": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts",
+      "link": "https://www.foxnews.com/politics/asra-nomani-why-anti-american-network-bans-saying-cuba-fundraising-efforts",
+      "published": "2027-01-01T13:37:55Z",
+      "found": "2027-01-01T17:33:32Z"
+    },
+    {
+      "id": "cc581590a4",
+      "source": "Fox News: Politics",
+      "title": "Ilhan Omar probe: Everything you need to know about the case against the progressive lawmaker",
+      "link": "https://www.foxnews.com/politics/ilhan-omar-probe-everything-need-know-case-against-progressive-lawmaker",
+      "published": "2027-01-01T13:00:05Z",
+      "found": "2027-01-01T17:33:32Z"
+    },
+    {
+      "id": "18626c2d03",
+      "source": "Axios",
+      "title": "Sick people face stress test from Medicaid work rules",
+      "link": "https://www.axios.com/2027/01/01/medicaid-work-rules-illness-stress-test",
+      "published": "2027-01-01T12:20:07Z",
+      "found": "2027-01-01T17:33:32Z"
+    },
+    {
+      "id": "51dd3ca068",
+      "source": "Fox News: Politics",
+      "title": "Ohio clears way for Ten Commandments in classrooms as Charlie Kirk’s legacy enters a new chapter",
+      "link": "https://www.foxnews.com/politics/ohio-clears-way-ten-commandments-classrooms-charlie-kirk-legacy-enters-new-chapter",
+      "published": "2027-01-01T11:00:26Z",
+      "found": "2027-01-01T17:33:32Z"
+    },
+    {
+      "id": "148bbde569",
+      "source": "Fox News: Politics",
+      "title": "Firebrands, newcomers and dark horses: Political rising stars in both parties to watch heading into 2027",
+      "link": "https://www.foxnews.com/politics/firebrands-newcomers-dark-horses-political-rising-stars-both-parties-watch-heading-2027",
+      "published": "2027-01-01T10:00:44Z",
+      "found": "2027-01-01T17:33:32Z"
+    },
+    {
+      "id": "6947548c2b",
+      "source": "Fox News: Politics",
+      "title": "Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban",
+      "link": "https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban",
+      "published": "2027-01-01T07:00:15Z",
+      "found": "2027-01-01T17:33:32Z"
+    },
+    {
       "id": "34ff9c0a51",
       "source": "Fox News: Politics",
       "title": "California Supreme Court blocks Newsom's death row clemency push",
@@ -1926,78 +1998,6 @@
       "title": "Exclusive poll: El-Sayed, Vance top college students' '28 picks",
       "link": "https://www.axios.com/2026/12/21/students-2028-poll-el-sayed-vance",
       "published": "2026-12-21T10:00:04Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "87605a271c",
-      "source": "Fox News: Politics",
-      "title": "Senate blocks Trump EEOC pick Matt Zandi after pregnancy rights uproar",
-      "link": "https://www.foxnews.com/politics/senate-blocks-trump-eeoc-nominee-matt-zandi",
-      "published": "2026-12-21T08:46:22Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "f51ec5cfc8",
-      "source": "Axios",
-      "title": "OpenAI shut down an experimental AI after its chip-designing agents threw a virtual wedding",
-      "link": "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
-      "published": "2026-12-21T02:49:28Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "2cbda9817b",
-      "source": "Fox News: Politics",
-      "title": "Senate unanimously approves rule banning senator-staffer relationships",
-      "link": "https://www.foxnews.com/politics/senate-unanimously-approves-rule-banning-senator-staffer-relationships",
-      "published": "2026-12-21T02:30:57Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "4d29da4830",
-      "source": "Axios",
-      "title": "Vance allies think Murdoch outlets are trying to sabotage the VP",
-      "link": "https://www.axios.com/2026/12/20/vance-murdoch-sabotage-2028",
-      "published": "2026-12-20T22:50:08Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "adf1d159ed",
-      "source": "Axios",
-      "title": "Restless Dems see a \"swipe left\" presidential primary",
-      "link": "https://www.axios.com/2026/12/20/democrats-swipe-left-primary-2028",
-      "published": "2026-12-20T22:40:06Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "1d4bbb960a",
-      "source": "Axios",
-      "title": "Sarah Huckabee Sanders creates buzz about a 2028 run",
-      "link": "https://www.axios.com/2026/12/20/sarah-huckabee-sanders-2028-buzz",
-      "published": "2026-12-20T22:30:09Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "e97b4f0b0a",
-      "source": "Axios",
-      "title": "Eisenkot's message to Trump: I won't BS you",
-      "link": "https://www.axios.com/2026/12/20/eisenkots-message-to-trump-first-meeting",
-      "published": "2026-12-20T17:44:41Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "7b9533df2a",
-      "source": "Axios",
-      "title": "Axios interview: Sen. Elissa Slotkin warns of cyber 9/11, prods Congress to act",
-      "link": "https://www.axios.com/2026/12/20/elissa-slotkin-ai-911-congress-regulation",
-      "published": "2026-12-20T16:02:21Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "65da03408d",
-      "source": "Axios",
-      "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself",
-      "link": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
-      "published": "2026-12-20T15:39:05Z",
       "found": "2026-12-22T00:42:15Z"
     }
   ]
