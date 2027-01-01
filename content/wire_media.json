@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "5e14c0a948",
+      "source": "Axios",
+      "title": "Trump threatens Iran obliteration as war reignites",
+      "link": "https://www.axios.com/2027/01/01/trump-iran-war-new-strikes",
+      "published": "2027-01-01T23:47:16Z",
+      "found": "2027-01-01T23:49:13Z"
+    },
+    {
+      "id": "f17667f4ef",
+      "source": "Axios",
+      "title": "U.S. and Israel launch major strikes against Iran",
+      "link": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+      "published": "2027-01-01T23:44:52Z",
+      "found": "2027-01-01T23:49:13Z"
+    },
+    {
+      "id": "7a8570f629",
+      "source": "Axios",
+      "title": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
+      "link": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+      "published": "2027-01-01T23:06:22Z",
+      "found": "2027-01-01T23:49:13Z"
+    },
+    {
+      "id": "fbace11546",
+      "source": "Fox News: Politics",
+      "title": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
+      "link": "https://www.foxnews.com/politics/trump-boasts-us-won-war-venezuela-48-minutes-secured-65b-barrels-oil-new-years-message",
+      "published": "2027-01-01T21:56:37Z",
+      "found": "2027-01-01T23:49:13Z"
+    },
+    {
+      "id": "b6cfb18d71",
+      "source": "Fox News: Politics",
+      "title": "Will DC's crime turnaround hit a socialist wall when the new mayor takes office?",
+      "link": "https://www.foxnews.com/politics/dc-crime-turnaround-hit-socialist-wall-new-mayor-takes-office",
+      "published": "2027-01-01T21:00:25Z",
+      "found": "2027-01-01T23:49:13Z"
+    },
+    {
+      "id": "57e64c9be3",
+      "source": "Axios",
+      "title": "Exclusive: DOJ plans anti-communist Cuba 'hunt' centered in South Florida",
+      "link": "https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe",
+      "published": "2027-01-01T18:45:46Z",
+      "found": "2027-01-01T23:49:13Z"
+    },
+    {
       "id": "2d8abfde94",
       "source": "Axios",
       "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
@@ -1950,54 +1998,6 @@
       "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
       "link": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
       "published": "2026-12-21T13:45:22Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "02295022e2",
-      "source": "Fox News: Politics",
-      "title": "Senate balks at some Trump nominees, confirming dozens of others",
-      "link": "https://www.foxnews.com/politics/senate-balks-some-trump-nominees-confirming-dozens-others",
-      "published": "2026-12-21T13:36:34Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "ce439ee6f4",
-      "source": "Fox News: Politics",
-      "title": "Rep Thomas Massie says 2028 GOP nominee needs to oppose Iran war, 'proxy wars' to win",
-      "link": "https://www.foxnews.com/politics/rep-thomas-massie-2028-gop-nominee-needs-oppose-iran-war-proxy-wars-win",
-      "published": "2026-12-21T11:39:40Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "5f982496c5",
-      "source": "Axios",
-      "title": "Some adults may need more measles protection",
-      "link": "https://www.axios.com/2026/12/21/measles-vaccines-adults-protection",
-      "published": "2026-12-21T10:30:05Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "fda06ada3e",
-      "source": "Axios",
-      "title": "Behind the Curtain: How to spread American wealth",
-      "link": "https://www.axios.com/2026/12/21/spread-wealth-stocks-trump-accounts",
-      "published": "2026-12-21T10:29:14Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "f617433a90",
-      "source": "Fox News: Politics",
-      "title": "Insider diagnoses key culprits as iconic blue state restaurants shutter at alarming rate: 'Death by 1000 cuts'",
-      "link": "https://www.foxnews.com/politics/insider-diagnoses-key-culprits-iconic-blue-state-restaurants-shutter-alarming-rate-death-1000-cuts",
-      "published": "2026-12-21T10:00:08Z",
-      "found": "2026-12-22T00:42:15Z"
-    },
-    {
-      "id": "fa820cb1c2",
-      "source": "Axios",
-      "title": "Exclusive poll: El-Sayed, Vance top college students' '28 picks",
-      "link": "https://www.axios.com/2026/12/21/students-2028-poll-el-sayed-vance",
-      "published": "2026-12-21T10:00:04Z",
       "found": "2026-12-22T00:42:15Z"
     }
   ]
