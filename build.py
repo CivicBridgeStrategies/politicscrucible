@@ -17,7 +17,25 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(ROOT, "content/config.json"), encoding="utf-8"))
 STORIES = json.load(open(os.path.join(ROOT, "content/stories.json"), encoding="utf-8")).get("stories", [])
 
-SECTIONS = [("Congress", "congress", ""), ("White House", "white-house", "wh"), ("Policy", "policy", "pol")]
+SECTIONS = [("Congress", "congress", ""), ("White House", "white-house", "wh"), ("Policy", "policy", "pol"), ("Campaigns", "campaigns", "camp")]
+HOME_SECTIONS = SECTIONS[:3]
+# Topic pages: (label, slug, tag, parent hero slug, blurb)
+POLICY_TOPICS = [
+  ("Defense", "defense", "Defense", "policy", "The Pentagon, the military, war powers and national security."),
+  ("Energy", "energy", "Energy", "policy", "Oil, gasoline, power and the rules that set what you pay."),
+  ("Healthcare", "healthcare", "Healthcare", "policy", "Medicaid, Medicare, insurance, drug prices and public health."),
+  ("Appropriations", "appropriations", "Appropriations", "policy", "Spending bills, shutdown deadlines and the fight over the federal budget."),
+  ("Tech", "tech", "Tech", "policy", "Artificial intelligence, chips, privacy and the rules for technology."),
+  ("Crucible", "crucible", "Crucible", "policy", "Everything else from Washington: the economy, trade, immigration, courts and more."),
+]
+WASH_TOPICS = [
+  ("House", "house", "House", "congress", "The House of Representatives: votes, leadership and the fights on the floor."),
+  ("Senate", "senate", "Senate", "congress", "The Senate: votes, nominations and the rules that shape what passes."),
+]
+NAV = [
+  ("Policy", "policy", [(n, s) for n, s, *_ in POLICY_TOPICS]),
+  ("Washington", "washington", [("House", "house"), ("Senate", "senate"), ("White House", "white-house"), ("Campaigns", "campaigns")]),
+]
 SEC_SLUG = {n: s for n, s, _ in SECTIONS}
 SEC_CLASS = {n: c for n, _, c in SECTIONS}
 CSS_V = hashlib.md5(open(os.path.join(ROOT, "assets/site.css"), "rb").read()).hexdigest()[:8]  # cache-buster
@@ -148,7 +166,13 @@ def top(base, active=""):
               if CFG.get("showSampleNotice") else "")
     def nl(label, href, key):
         return f'<a class="nl{" on" if active == key else ""}" href="{href}">{label}</a>'
-    nav = "".join(nl(n, f"{base}{s}.html", s) for n, s, _ in SECTIONS)
+    nav = ""
+    for label, slug, kids in NAV:
+        on = active == slug or active in [k for _, k in kids]
+        links = "".join(f'<a href="{base}{k}.html">{kn}</a>' for kn, k in kids)
+        nav += (f'<div class="dd"><a class="nl{" on" if on else ""}" href="{base}{slug}.html">{label}</a>'
+                f'<button class="chev" type="button" aria-label="Show {label} topics" aria-expanded="false"><svg viewBox="0 0 12 8" width="12" height="8" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 1.5l5 5 5-5"/></svg></button>'
+                f'<div class="sub">{links}</div></div>')
     nav += nl("Newsletter", f"{base}newsletter.html", "newsletter") + nl("Membership", f"{base}membership.html", "membership") + nl("About", f"{base}about.html", "about")
     return f'''{notice}
 <div class="util"><div class="wrap"><span class="date" id="today"></span><span class="links"><button class="theme" type="button" aria-label="Switch between light and dark display"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><span>Dark mode</span></button><a href="{base}membership.html">Become a member</a><a href="{esc(CFG.get('xUrl', '#'))}">Follow on X</a></span></div></div>
@@ -167,7 +191,7 @@ def foot(base):
 <footer><div class="wrap">
   <div class="fc">
     <div><div class="fb">Politics<i>Crucible</i></div><p>The melting point of politics. What Washington passed, what it blocked, and what it costs you.</p></div>
-    <div><h4>Coverage</h4>{''.join(f'<a href="{base}{s}.html">{n}</a>' for n, s, _ in SECTIONS)}</div>
+    <div><h4>Coverage</h4>{''.join(f'<a href="{base}{s}.html">{n}</a>' for n, s, _ in [("Policy","policy",0),("Washington","washington",0)] + SECTIONS[:2] + SECTIONS[3:])}</div>
     <div><h4>{esc(NAME)}</h4><a href="{base}newsletter.html">Newsletter</a><a href="{base}membership.html">Membership</a><a href="{base}about.html">About and standards</a><a href="{base}archive.html">Archive</a><a href="{base}wire.html">Official Wire</a><a href="{base}rss.xml">RSS</a></div>
     <div><h4>Connect</h4><a href="{esc(CFG.get('xUrl', '#'))}">X: @{esc(CFG.get('handle', ''))}</a>{f'<a href="mailto:{esc(mail)}">{esc(mail)}</a>' if mail else ''}</div>
   </div>
@@ -276,7 +300,7 @@ def art_html(s, size="lead"):
     sec = s.get("section") or "Congress"
     hsh = sum(ord(c) for c in s.get("headline", ""))
     gx, gy = 30 + (hsh * 7) % 50, 40 + (hsh * 13) % 40
-    cls = {"Congress": "sec-c", "White House": "sec-w", "Policy": "sec-p"}.get(sec, "sec-c")
+    cls = {"Congress": "sec-c", "White House": "sec-w", "Policy": "sec-p", "Campaigns": "sec-c"}.get(sec, "sec-c")
     if img:
         if img.startswith("http"): src = img
         elif img.startswith("commons:"):
@@ -284,7 +308,7 @@ def art_html(s, size="lead"):
         else: src = BASE_FOR_IMG + img.lstrip("/")
         full = s.get("imageCredit") or ""
         short = full.replace("Photo: ", "").split(" / ")[0] if size == "thumb" else full
-        cr = f'<span class="credit">{esc(("© " if size == "thumb" else "") + short)}</span>' if full else ""
+        cr = ""
         return (f'<div class="art scene has-photo {cls} {size}" style="--gx:{gx}%;--gy:{gy}%">{SCENES.get(sec, SCENES["Congress"])}'
                 f'<img src="{esc(src)}" alt="{esc(s.get("imageAlt",""))}" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add(\'nophoto\');this.remove()">{cr}</div>')
     return f'<div class="art scene {cls} {size}" style="--gx:{gx}%;--gy:{gy}%" role="img" aria-label="Illustration">{SCENES.get(sec, SCENES["Congress"])}</div>'
@@ -315,7 +339,7 @@ def homepage():
 </div></section>
 <div class="wrap"><div class="cols">
 '''
-    for n, slug, _ in SECTIONS:
+    for n, slug, _ in HOME_SECTIONS:
         items = [s for s in rest if s.get("section") == n][:3]
         h += f'<section id="{slug}"><h2 class="blk-h"><a href="{base}{slug}.html">{n}</a></h2><div>' + "".join(
             f'<article>{(chr(60)+"a href=" + chr(34) + url(s, base) + chr(34) + " tabindex=" + chr(34) + "-1" + chr(34) + " aria-hidden=" + chr(34) + "true" + chr(34) + chr(62) + art_html(s, "card") + chr(60) + "/a" + chr(62)) if i == 0 else ""}<a href="{url(s, base)}">{esc(s["headline"])}</a><p>{esc(s.get("dek"))}</p><div class="meta">{esc(when(s))}</div></article>' for i, s in enumerate(items)
@@ -349,25 +373,45 @@ HERO = {
   "congress": ("United States Capitol - west front.jpg", "Photo: Architect of the Capitol / Wikimedia Commons"),
   "white-house": ("White House.jpg", "Photo: Ed Brown / Wikimedia Commons"),
   "policy": ("Government-Vedder-Highsmith.jpeg", "Photo: Carol M. Highsmith / Library of Congress"),
+  "campaigns": ("HICKORY TOWN HALL AND POLLING PLACE - NARA - 552509.jpg", "Photo: National Archives"),
 }
 def hero_url(slug):
     f = HERO[slug][0]
     return "https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(f.replace(" ", "_")) + "?width=1600"
 
-def section_pages():
+def _listing(base, h, items):
+    h += '<div class="list">'
+    if not items: h += "<p>No stories yet.</p>"
+    for s in items:
+        h += (f'<article class="row"><div class="tx">{kick(s)}<a class="hl" href="{url(s, base)}">{esc(s["headline"])}</a>'
+              f'<p>{esc(s.get("dek"))}</p><div class="meta">{esc(s.get("byline"))} · {esc(when(s))}</div></div>'
+              f'<a class="th" href="{url(s, base)}" tabindex="-1" aria-hidden="true">{art_html(s,"thumb")}</a></article>')
+    return h + '</div>'
+
+def _page(slug, title, blurb, items, hero, active, wire_items=None):
     base = ""
+    h = head(base, f"{title} | {NAME}", f"Latest {title} coverage from {NAME}.", f"{slug}.html")
+    h += top(base, active)
+    h += f'<section class="page-h hero" style="--hero:url(\'{hero_url(hero)}\')"><div class="wrap"><span class="kick">Coverage</span><h1>{title}</h1><p>{esc(blurb)}</p></div></section>\n<div class="wrap">{wire_box(base, 5, wire_items or [])}'
+    h = _listing(base, h, items) + '</div>\n' + foot(base)
+    write(f"{slug}.html", h)
+
+def has_tag(s, t): return t in (s.get("tags") or [])
+
+def section_pages():
     for n, slug, cls in SECTIONS:
-        items = [s for s in STORIES if s.get("section") == n]
-        h = head(base, f"{n} | {NAME}", f"Latest {n} coverage from {NAME}.", f"{slug}.html")
-        h += top(base, slug)
-        h += f'<section class="page-h hero" style="--hero:url(\'{hero_url(slug)}\')"><div class="wrap"><span class="kick">Coverage</span><h1>{n}</h1><p>The latest from {n}, newest first.</p></div><span class="hero-credit">{esc(HERO[slug][1])}</span></section>\n<div class="wrap">{wire_box(base, 5, [w for w in WIRE if wire_section(w) == n])}<div class="list">'
-        if not items: h += "<p>No stories yet.</p>"
-        for s in items:
-            h += (f'<article class="row"><div class="tx">{kick(s)}<a class="hl" href="{url(s, base)}">{esc(s["headline"])}</a>'
-                  f'<p>{esc(s.get("dek"))}</p><div class="meta">{esc(s.get("byline"))} · {esc(when(s))}</div></div>'
-                  f'<a class="th" href="{url(s, base)}" tabindex="-1" aria-hidden="true">{art_html(s,"thumb")}</a></article>')
-        h += '</div></div>\n' + foot(base)
-        write(f"{slug}.html", h)
+        items = [s for s in STORIES if s.get("section") == n or (n == "Campaigns" and has_tag(s, "Campaigns"))]
+        blurb = {"Campaigns": "Elections, the 2028 race and the polls, runoffs and fights shaping who holds power.",
+                 "Congress": "The House and the Senate: what passed, what stalled and what comes next.",
+                 "White House": "The president's orders, announcements and decisions, and what they mean for you.",
+                 "Policy": "The rules, programs and spending decisions that reach your life."}.get(n, f"The latest from {n}, newest first.")
+        _page(slug, n, blurb, items, slug, slug if slug in ("policy", "white-house", "campaigns", "congress") else slug,
+              [w for w in WIRE if wire_section(w) == n])
+    # Washington: everything from Congress, the White House and the campaigns
+    items = [s for s in STORIES if s.get("section") in ("Congress", "White House", "Campaigns")]
+    _page("washington", "Washington", "Congress, the White House and the campaigns, in one stream, newest first.", items, "congress", "washington")
+    for n, slug, tag, hero, blurb in POLICY_TOPICS + WASH_TOPICS:
+        _page(slug, n, blurb, [s for s in STORIES if has_tag(s, tag)], hero, slug)
 
 # ---------------- story pages
 def story_pages():
@@ -502,7 +546,7 @@ def feeds():
                   f"<pubDate>{pub}</pubDate><description>{esc(s.get('dek'))}</description></item>\n")
     write("rss.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{esc(NAME)}</title>'
           f'<link>{esc(SITE_URL or "/")}</link><description>{esc(CFG.get("tagline", ""))}</description>\n{items}</channel></rss>\n')
-    urls = [""] + [f"{s}.html" for _, s, _ in SECTIONS] + ["newsletter.html", "membership.html", "about.html", "wire.html", "archive.html"] + [f"s/{s['_slug']}/" for s in STORIES]
+    urls = [""] + [f"{s}.html" for _, s, _ in SECTIONS] + [f"{s}.html" for _, s, *_ in POLICY_TOPICS + WASH_TOPICS] + ["washington.html"] + ["newsletter.html", "membership.html", "about.html", "wire.html", "archive.html"] + [f"s/{s['_slug']}/" for s in STORIES]
     sm = "".join(f"<url><loc>{esc(SITE_URL)}/{u}</loc></url>\n" for u in urls)
     write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{sm}</urlset>\n')
     if CFG.get("showSampleNotice"):

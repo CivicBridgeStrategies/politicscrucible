@@ -20,10 +20,16 @@ content:
             type: select
             required: true
             options:
-              values: [Congress, White House, Policy]
+              values: [Congress, White House, Policy, Campaigns]
+          - name: tags
+            label: Topics (pick every page this story belongs on)
+            type: select
+            list: true
+            options:
+              values: [Defense, Energy, Healthcare, Appropriations, Tech, Crucible, House, Senate, Campaigns]
           - { name: dek, label: One-line summary, type: text }
           - { name: image, label: Photo (optional; leave empty to use the illustration), type: image }
-          - { name: imageCredit, label: Photo credit (required for a photo, e.g. Photo: AP), type: string }
+          - { name: imageCredit, label: Photo credit (optional, not shown on the site), type: string }
           - { name: byline, label: Byline, type: string }
           - { name: date, label: Date (YYYY-MM-DD), type: string, required: true, pattern: "^\\d{4}-\\d{2}-\\d{2}$" }
           - { name: time, label: Time (optional, e.g. 7:40 AM ET), type: string }

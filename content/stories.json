@@ -1,6 +1,144 @@
 {
  "stories": [
   {
+   "headline": "Democrats take over Sunday with a 260-175 House and a 56-44 Senate, and January has no federal elections on the calendar",
+   "section": "Congress",
+   "dek": "Jeffries wants early House votes on Medicaid, the Iran war and tariffs. The next elections are state-level specials.",
+   "date": "2027-01-01",
+   "lead": false,
+   "breaking": false,
+   "popular": false,
+   "analysis": false,
+   "body": "The 120th Congress convenes Sunday, January 3, at noon Eastern. Democrats will hold a 260-175 margin in the House and a 56-44 edge in the Senate, and Rep. Hakeem Jeffries of New York is expected to be elected speaker, the first Black speaker in history.\n\nJeffries has told House Democrats he wants votes in the first 100 hours on reversing President Trump's Medicaid cuts, ending the war in Iran and repealing the tariffs. His broader first-100-days list also includes restoring SNAP food assistance funding and extending the Affordable Care Act tax credits. The Committee for a Responsible Federal Budget estimated that the five-point plan would add about $4.1 trillion to primary deficits through fiscal 2037. Trump keeps his veto, and Senate rules let the minority slow most bills, so much of the agenda is more likely to become votes and messaging than law.\n\nDemocrats also gain subpoena power and committee chairs in both chambers. Jeffries has said impeachment is not a priority, although some Democrats, including Rep. Ro Khanna, have called for it over the Cuba strike.\n\nOn the election calendar, January is quiet. Ballotpedia is tracking 20 elections across 13 states this month, made up of 19 special elections to fill vacancies in eight states and one recall. None are statewide, and none are federal. The next dated contests include Florida House primaries for districts 111 and 112 and a state Senate primary on January 26, and a South Carolina state Senate Republican primary the same day.",
+   "sources": [
+    {
+     "label": "Gray DC via KPTV: Week ahead in Washington, week of December 27",
+     "url": "https://www.kptv.com/2026/12/27/week-ahead-washington-week-december-27/?outputType=amp"
+    },
+    {
+     "label": "Latin Times: Democrats' historic majority and $4.1 trillion agenda",
+     "url": "https://www.latintimes.com/democrats-historic-majority-4-1-trillion-agenda-601783"
+    },
+    {
+     "label": "Latin Times: 10 issues facing the new Democratic-led Congress",
+     "url": "https://www.latintimes.com/10-issues-facing-new-democratic-led-congress-603181"
+    },
+    {
+     "label": "The National Desk: What a Democratic Congress means for Trump's final two years",
+     "url": "https://thenationaldesk.com/news/fact-check-team/fact-check-team-what-a-democratic-congress-means-for-trumps-final-two-years-lawmakers-republicans"
+    },
+    {
+     "label": "Ballotpedia News: Elections Ballotpedia is covering in January 2027",
+     "url": "https://news.ballotpedia.org/2026/12/22/elections-ballotpedia-is-covering-in-january-2027/"
+    },
+    {
+     "label": "Washington Times: Democrats vow to flex majority muscle in new Congress",
+     "url": "https://www.washingtontimes.com/news/2026/dec/28/democrats-vow-flex-majority-muscle-new-congress-stop-trumps-military/"
+    }
+   ],
+   "image": "commons:Aerial view, United States Capitol building 04492v.jpg",
+   "imageAlt": "Aerial view of the U.S. Capitol",
+   "imageCredit": "",
+   "byline": "PoliticsCrucible Staff",
+   "time": "",
+   "tags": [
+    "Campaigns",
+    "House",
+    "Senate"
+   ]
+  },
+  {
+   "headline": "The 2028 race has no declared candidates yet. Here is where early polls put the field",
+   "section": "Campaigns",
+   "dek": "Vice President Vance leads the Republican side. The Democratic side is split, and the answer depends on which poll you read.",
+   "date": "2026-12-31",
+   "lead": false,
+   "breaking": false,
+   "popular": false,
+   "analysis": false,
+   "body": "Nobody has formally entered the 2028 presidential race, but the polling has started, and it shows a Republican field with a clear early leader and a Democratic field with none.\n\nOn the Republican side, Vice President JD Vance is the early front-runner. In a YouGov survey, 65% of Republicans and Republican-leaning independents said they would consider voting for him in a primary. A New Hampshire poll had him at 56% in a hypothetical GOP field. Secretary of State Marco Rubio and Donald Trump Jr. are the names most often listed behind him. Newsweek reported that Trump has privately told donors he wants Vance to succeed him; the White House has not publicly confirmed that.\n\nThe Democratic side is more scattered. Kamala Harris leads in many national primary polls, with Gavin Newsom, Pete Buttigieg and Alexandria Ocasio-Cortez behind her, while other surveys, including an Emerson poll of California voters and a CNN poll, put Newsom on top. Sen. Jon Ossoff of Georgia has also started to appear in surveys.\n\nMatchups against Vance are close. In one polling average tracked by Race to the WH, Buttigieg and Ossoff lead Vance in hypothetical general-election matchups, while Ocasio-Cortez trails him, 42% to 44.9%. A Marquette Law School poll in late July found 38% of voters viewed Vance favorably and 54% unfavorably.\n\nHow much to read into it: these polls are more than two years before the election, most voters are undecided and name recognition drives the results. What they show is who starts with the most visibility, not who will win. Democrats' sweep in the November 3 midterms and the Iran war's effect on Republican candidates will shape the field more than any poll taken today.",
+   "sources": [
+    {
+     "label": "Newsweek: Vance, AOC and Newsom in a new 2028 poll",
+     "url": "https://www.newsweek.com/jd-vance-aoc-gavin-newsom-2028-poll-12194158"
+    },
+    {
+     "label": "Newsweek: Vance's 2028 chances as Trump reportedly backs him",
+     "url": "https://www.newsweek.com/jd-vances-2028-chances-against-top-democrats-as-trump-reportedly-backs-him-12292208"
+    },
+    {
+     "label": "Newsweek: Vance's chances against Ossoff, Buttigieg and AOC",
+     "url": "https://www.newsweek.com/jd-vance-chances-against-ossoff-buttigieg-and-aoc-latest-2028-polls-12468482"
+    },
+    {
+     "label": "Newsweek: Kamala Harris ahead of Newsom in a 2028 poll",
+     "url": "https://www.newsweek.com/kamala-harris-beat-gavin-newsom-2028-poll-12176989"
+    },
+    {
+     "label": "YouGov: Who do Democrats and Republicans want as their 2028 nominees?",
+     "url": "https://yougov.com/en-us/articles/52959-who-do-democrats-and-republicans-want-as-their-2028-presidential-nominees"
+    },
+    {
+     "label": "Yahoo News: Buttigieg, Newsom and Vance top a 2028 New Hampshire poll",
+     "url": "https://www.yahoo.com/news/articles/buttigieg-newsom-vance-top-way-225123117.html"
+    },
+    {
+     "label": "AOL: Newsom, Vance lead wide-open 2028 field, CNN poll",
+     "url": "https://www.aol.com/articles/newsom-vance-lead-wide-open-175612234.html"
+    }
+   ],
+   "image": "commons:Cass Butler campaign.jpg",
+   "imageAlt": "A nineteenth-century presidential campaign banner",
+   "imageCredit": "",
+   "byline": "PoliticsCrucible Staff",
+   "time": "",
+   "tags": [
+    "Campaigns"
+   ]
+  },
+  {
+   "headline": "Gasoline and oil whipsawed all year. Here is where fuel prices stand going into 2027",
+   "section": "Policy",
+   "dek": "The Iran war and the Strait of Hormuz drove the swings. Supply routes have shifted, but refined fuel is still tight.",
+   "date": "2026-12-31",
+   "lead": false,
+   "breaking": false,
+   "popular": false,
+   "analysis": false,
+   "body": "Oil and fuel prices were one of the biggest stories of 2026, and the year-end picture is calmer than the spring but not back to normal.\n\nThe swings began after the United States and Israel attacked Iran and Iran closed off the Strait of Hormuz, the waterway that carried about a fifth of the world's oil before the war. Crude prices passed $100 a barrel in March for the first time since 2022. Energy Secretary Chris Wright said at the time there were \"no guarantees\" on when gasoline would fall.\n\nThe flow has partly recovered. Since March, Iran has slowed ships moving through the strait without closing it entirely. In May the U.S. Navy set up a security corridor for commercial vessels and began a blockade that stops Iran from exporting its crude. By September, the amount of crude passing through the strait was back to prewar levels, according to the Center for Strategic and International Studies. More oil is also moving out of the Middle East by pipeline instead of through the strait.\n\nFuel is a different story. The same analysis says refined products such as gasoline and diesel have stayed expensive for several reasons, including damage to refineries and the fact that the strait is still not open to all petroleum products. Winter helps a little: people drive less, and a mostly mild winter has cut demand for heating oil, a close relative of diesel.\n\nThe risk has not gone away. On Tuesday, December 29, Iran's Revolutionary Guards said three oil tankers struck naval mines in the strait on what it called unauthorized routes, and the next day Iran's navy reported more tankers on fire. Those are Iranian military claims, and the accounts differ on how many ships were hit. The U.S. Energy Information Administration warned earlier in the year that fuel prices could keep rising for months even after the strait reopens, and a March forecast from the same agency did not see gasoline returning to prewar levels before the end of 2027.\n\nWhat to watch: talks with Iran, which Tehran says require an end to sanctions and the U.S. blockade, and the first votes Democrats take in the new Congress, where they have promised action on living costs.",
+   "sources": [
+    {
+     "label": "OPB and NPR: 2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+     "url": "https://www.opb.org/article/2026/12/30/2026-was-a-roller-coaster-year-for-fuel-prices-whats-next-for-2027/"
+    },
+    {
+     "label": "CSIS: Evolution of energy markets in 2026",
+     "url": "https://www.csis.org/analysis/evolution-energy-markets-2026-supply-bottlenecks-and-search-problem-free-barrels"
+    },
+    {
+     "label": "Axios: Trump's energy chief says no guarantees gas prices will fall in weeks",
+     "url": "https://www.axios.com/2026/03/15/trump-gas-prices-iran-chris-wright"
+    },
+    {
+     "label": "Khaleej Times: Fuel prices could keep rising for months even if Hormuz reopens, EIA says",
+     "url": "https://www.khaleejtimes.com/energy/fuel-prices-could-keep-rising-for-months-even-if-hormuz-reopens-us-eia-says"
+    },
+    {
+     "label": "Around Prague: Iran news today, December 30, 2026",
+     "url": "https://aroundprague.cz/en/news/world/iran-news-today-december-30-2026-trump-blames-u-s-divisions-for-no-deal-irgc"
+    }
+   ],
+   "image": "commons:BIRD'S EYE VIEW OF AN AVERAGE GAS STATION IN PORTLAND DURING THE EARLY MORNING HOURS OF PUMPING WHEN GAS WAS LIMITED... - NARA - 555457.jpg",
+   "imageAlt": "Cars lined up at a gas station during an earlier fuel shortage",
+   "imageCredit": "",
+   "byline": "PoliticsCrucible Staff",
+   "time": "",
+   "tags": [
+    "Energy",
+    "Crucible"
+   ]
+  },
+  {
    "headline": "U.S. strikes a Havana shipyard; Trump vows 'a free Cuba' as the UN condemns the attack",
    "section": "White House",
    "dek": "The president says the target was building attack drones. Cuba denies it. Washington says it is also talking with Havana.",
@@ -44,7 +182,10 @@
    "imageAlt": "The entrance to Havana Harbor in an archival photograph",
    "imageCredit": "Photo: Library of Congress / Wikimedia Commons",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "Defense"
+   ]
   },
   {
    "headline": "Lawmakers from both parties demand answers on Cuba as Democrats prepare to take both chambers Sunday",
@@ -94,7 +235,12 @@
    "imageAlt": "The U.S. Capitol at dusk",
    "imageCredit": "Photo: Carol M. Highsmith / Library of Congress",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "House",
+    "Senate",
+    "Defense"
+   ]
   },
   {
    "headline": "What changes January 1: Medicaid work rules and six-month renewals begin, and the chip export bill becomes law",
@@ -140,7 +286,11 @@
    "imageAlt": "Sculpture outside the Centers for Medicare and Medicaid Services headquarters",
    "imageCredit": "Photo: Carol M. Highsmith / Library of Congress",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "Healthcare",
+    "Tech"
+   ]
   },
   {
    "headline": "PCE inflation eases to 3.8% in November, but core climbs to 3.4%, its highest since November 2023",
@@ -186,7 +336,10 @@
    "imageAlt": "The Marriner S. Eccles Federal Reserve Board Building in Washington",
    "imageCredit": "Photo: Federal Reserve Board / Wikimedia Commons",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "Crucible"
+   ]
   },
   {
    "headline": "Administration appeals ruling that shields 'medically frail' Medicaid enrollees from a stricter test",
@@ -224,7 +377,10 @@
    "imageAlt": "Sculpture outside the Centers for Medicare and Medicaid Services headquarters in Woodlawn, Maryland",
    "imageCredit": "Photo: Carol M. Highsmith / Library of Congress",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "Healthcare"
+   ]
   },
   {
    "headline": "Trump reverses on the AI chip export bill: he won't sign it, but won't veto it, so it becomes law January 1",
@@ -270,7 +426,10 @@
    "imageAlt": "Die shot of an Nvidia graphics processor",
    "imageCredit": "Photo: Fritzchens Fritz / Wikimedia Commons (CC0)",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "Tech"
+   ]
   },
   {
    "headline": "On Christmas Eve, Trump warns Iran it 'won't be around very long' and claims the U.S. controls its oil",
@@ -308,7 +467,11 @@
    "imageAlt": "The Strait of Hormuz seen from space",
    "imageCredit": "Photo: NASA / Wikimedia Commons",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "Defense",
+    "Energy"
+   ]
   },
   {
    "headline": "Boebert resigns from the House two weeks early; the chamber now has 431 members",
@@ -342,7 +505,11 @@
    "imageAlt": "The interior of the U.S. House chamber",
    "imageCredit": "Photo: Library of Congress / Wikimedia Commons",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "House",
+    "Campaigns"
+   ]
   },
   {
    "headline": "Proposed 'excess capacity' tariffs on 14 trading partners: what is on the table and the dates to watch",
@@ -380,7 +547,10 @@
    "imageAlt": "Shipping containers on a dock awaiting transport",
    "imageCredit": "Photo: Documerica / National Archives",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "Crucible"
+   ]
   },
   {
    "headline": "Trump signs the first five-year farm bill since 2018, and a SNAP order the same day",
@@ -418,7 +588,10 @@
    "imageAlt": "A combine harvester cutting wheat",
    "imageCredit": "Photo: Adrian Diack / Wikimedia Commons (CC BY-SA 2.0)",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "Crucible"
+   ]
   },
   {
    "headline": "Trump's library foundation signs a $25 million deal for the Red Cross headquarters next to the White House",
@@ -456,7 +629,10 @@
    "imageAlt": "The American Red Cross national headquarters building in Washington",
    "imageCredit": "Photo: Carol M. Highsmith / Library of Congress",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "Crucible"
+   ]
   },
   {
    "headline": "Russia's Christmas ceasefire in Ukraine begins, adding to two more holiday pauses",
@@ -494,7 +670,10 @@
    "imageAlt": "The north facade of the White House",
    "imageCredit": "Photo: Nishkid64 / Wikimedia Commons",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "Defense"
+   ]
   },
   {
    "headline": "HHS lets compounding pharmacies sell six unapproved peptides without federal enforcement",
@@ -520,7 +699,10 @@
    "imageAlt": "A compounding pharmacy storefront",
    "imageCredit": "Photo: Joe Mabel / Wikimedia Commons (CC BY-SA 3.0)",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "Healthcare"
+   ]
   },
   {
    "headline": "The 119th Congress is over. Here is what Democrats are signaling for the 120th.",
@@ -554,7 +736,12 @@
    "imageAlt": "The Capitol Christmas Tree on the West Lawn",
    "imageCredit": "Photo: USDA Forest Service / Wikimedia Commons",
    "byline": "PoliticsCrucible Staff",
-   "time": ""
+   "time": "",
+   "tags": [
+    "House",
+    "Senate",
+    "Campaigns"
+   ]
   },
   {
    "headline": "Congress overrides Trump's veto of the Epstein files bill, a first for his second term",
@@ -588,7 +775,11 @@
    ],
    "image": "commons:U.S. Capitol Statue of Freedom.jpg",
    "imageAlt": "The Statue of Freedom atop the U.S. Capitol dome",
-   "imageCredit": "Photo: Architect of the Capitol / Wikimedia Commons"
+   "imageCredit": "Photo: Architect of the Capitol / Wikimedia Commons",
+   "tags": [
+    "House",
+    "Senate"
+   ]
   },
   {
    "headline": "Congress sends the first full farm bill since 2018 to the President",
@@ -622,7 +813,11 @@
    ],
    "image": "commons:20250812-USDA-RD-VA-JGP-0008 (54721439444).jpg",
    "imageAlt": "A combine harvester cutting corn on a Virginia farm",
-   "imageCredit": "Photo: USDA / Wikimedia Commons"
+   "imageCredit": "Photo: USDA / Wikimedia Commons",
+   "tags": [
+    "House",
+    "Senate"
+   ]
   },
   {
    "headline": "Government funded through March 19, setting up the first spending fight with Democrats in charge",
@@ -652,7 +847,12 @@
    ],
    "image": "commons:Rayburn House Office Building (RHOB) (55255174942).jpg",
    "imageAlt": "The Rayburn House Office Building",
-   "imageCredit": "Photo: ajay_suresh / Wikimedia Commons (CC BY 4.0)"
+   "imageCredit": "Photo: ajay_suresh / Wikimedia Commons (CC BY 4.0)",
+   "tags": [
+    "Appropriations",
+    "House",
+    "Senate"
+   ]
   },
   {
    "headline": "Bill making certain threats to share child abuse images a federal crime goes to the President",
@@ -674,7 +874,12 @@
    ],
    "image": "commons:Dirksen Senate Office Building (53831703501).jpg",
    "imageAlt": "The Dirksen Senate Office Building",
-   "imageCredit": "Photo: ajay_suresh / Wikimedia Commons (CC BY 2.0)"
+   "imageCredit": "Photo: ajay_suresh / Wikimedia Commons (CC BY 2.0)",
+   "tags": [
+    "House",
+    "Senate",
+    "Tech"
+   ]
   },
   {
    "headline": "Trump orders a 100% tariff on imported anthracite coal, starting January 11",
@@ -696,7 +901,10 @@
    ],
    "image": "commons:Peacock coal 6.jpg",
    "imageAlt": "Anthracite coal",
-   "imageCredit": "Photo: Donna Pizzarelli / U.S. Geological Survey"
+   "imageCredit": "Photo: Donna Pizzarelli / U.S. Geological Survey",
+   "tags": [
+    "Energy"
+   ]
   },
   {
    "headline": "Rubio clears the way to deport thousands of Somali refugees without green cards",
@@ -726,7 +934,10 @@
    ],
    "image": "commons:Exterior of the United States Department of State Harry S. Truman Building, Washington, D.C., spring 2024 - 11.jpg",
    "imageAlt": "The State Department's Harry S. Truman Building",
-   "imageCredit": "Photo: U.S. Department of State / Wikimedia Commons"
+   "imageCredit": "Photo: U.S. Department of State / Wikimedia Commons",
+   "tags": [
+    "Crucible"
+   ]
   },
   {
    "headline": "Federal offices will be closed on Christmas Eve under a Trump order",
@@ -752,7 +963,10 @@
    ],
    "image": "commons:White House construction aerial view 2025-12-03 14-15-53.jpg",
    "imageAlt": "Aerial view of the White House, December 2025",
-   "imageCredit": "Photo: G. Edward Johnson / Wikimedia Commons (CC BY)"
+   "imageCredit": "Photo: G. Edward Johnson / Wikimedia Commons (CC BY)",
+   "tags": [
+    "Crucible"
+   ]
   },
   {
    "headline": "White House says Trump Accounts have topped $13 billion and urges parents to claim them",
@@ -774,7 +988,10 @@
    ],
    "image": "commons:Department of the Treasury sign Washington DC 2025-12-17 10-40-05.jpg",
    "imageAlt": "Entrance to the Treasury Department building",
-   "imageCredit": "Photo: G. Edward Johnson / Wikimedia Commons (CC BY)"
+   "imageCredit": "Photo: G. Edward Johnson / Wikimedia Commons (CC BY)",
+   "tags": [
+    "Crucible"
+   ]
   },
   {
    "headline": "ACA enrollment closes today: December 22 is the HealthCare.gov deadline",
@@ -800,7 +1017,10 @@
    ],
    "image": "commons:Mount Sinai West Hospital November 2024 002.jpg",
    "imageAlt": "A hospital in Manhattan",
-   "imageCredit": "Photo: Kidfly182 / Wikimedia Commons (CC BY 4.0)"
+   "imageCredit": "Photo: Kidfly182 / Wikimedia Commons (CC BY 4.0)",
+   "tags": [
+    "Healthcare"
+   ]
   },
   {
    "headline": "Year-end health package heads to the President, extending Medicare and Medicaid programs through 2027",
@@ -826,7 +1046,11 @@
    ],
    "image": "commons:Guggenheim Building, Mayo Clinic, 3rd Avenue SW and 3rd Street SW, Rochester, MN.jpg",
    "imageAlt": "The Mayo Clinic's Guggenheim Building",
-   "imageCredit": "Photo: w_lemay / Wikimedia Commons (CC BY-SA 2.0)"
+   "imageCredit": "Photo: w_lemay / Wikimedia Commons (CC BY-SA 2.0)",
+   "tags": [
+    "Healthcare",
+    "Appropriations"
+   ]
   },
   {
    "headline": "What is in the farm bill Congress just passed",
@@ -856,7 +1080,10 @@
    ],
    "image": "commons:20181115-USDA-OC-PSD-0133 Agriculture in the United States.jpg",
    "imageAlt": "Agriculture in the United States",
-   "imageCredit": "Photo: USDA / Wikimedia Commons"
+   "imageCredit": "Photo: USDA / Wikimedia Commons",
+   "tags": [
+    "Crucible"
+   ]
   },
   {
    "headline": "How the new Epstein law works: redactions, lawsuits and what the Justice Department must do",
@@ -886,7 +1113,10 @@
    ],
    "image": "commons:Robert F. Kennedy Department of Justice Building.jpg",
    "imageAlt": "The Robert F. Kennedy Department of Justice Building",
-   "imageCredit": "Photo: APK / Wikimedia Commons (CC BY 4.0)"
+   "imageCredit": "Photo: APK / Wikimedia Commons (CC BY 4.0)",
+   "tags": [
+    "Crucible"
+   ]
   },
   {
    "headline": "Congress passes sweeping limits on AI chip exports to China",
@@ -924,7 +1154,13 @@
    ],
    "image": "commons:TSMC Fab 18 May 2025.jpg",
    "imageAlt": "A TSMC chip fabrication plant in Taiwan",
-   "imageCredit": "Photo: 4300streetcar / Wikimedia Commons (CC BY 4.0)"
+   "imageCredit": "Photo: 4300streetcar / Wikimedia Commons (CC BY 4.0)",
+   "tags": [
+    "Tech",
+    "Defense",
+    "House",
+    "Senate"
+   ]
   },
   {
    "headline": "Senate passes the biggest overhaul of college sports in decades and sends it to Trump",
@@ -954,7 +1190,12 @@
    ],
    "image": "commons:Sanford Stadium, August 2025.jpg",
    "imageAlt": "Sanford Stadium in Athens, Georgia",
-   "imageCredit": "Photo: BullDawg2021 / Wikimedia Commons (CC BY 4.0)"
+   "imageCredit": "Photo: BullDawg2021 / Wikimedia Commons (CC BY 4.0)",
+   "tags": [
+    "House",
+    "Senate",
+    "Crucible"
+   ]
   },
   {
    "headline": "Congress sends a sweeping veterans benefits package to the President",
@@ -988,7 +1229,12 @@
    ],
    "image": "commons:Fall Foliage at Arlington National Cemetery, Arlington, Virginia, October 21, 2024 24.jpg",
    "imageAlt": "Arlington National Cemetery in autumn",
-   "imageCredit": "Photo: Arlington National Cemetery / U.S. Army"
+   "imageCredit": "Photo: Arlington National Cemetery / U.S. Army",
+   "tags": [
+    "Defense",
+    "House",
+    "Senate"
+   ]
   },
   {
    "headline": "Congress heads home for the holidays with defense bill unfinished",
@@ -1022,7 +1268,13 @@
    ],
    "image": "commons:Russell Senate Office Building Entrance.jpg",
    "imageAlt": "The Russell Senate Office Building entrance",
-   "imageCredit": "Photo: Wikimedia Commons (CC0)"
+   "imageCredit": "Photo: Wikimedia Commons (CC0)",
+   "tags": [
+    "Defense",
+    "Appropriations",
+    "House",
+    "Senate"
+   ]
   },
   {
    "headline": "Trump to meet Israel's prime minister in Palm Beach after Trump Accounts event",
@@ -1048,7 +1300,10 @@
    ],
    "image": "commons:2025-12-17 White House east construction Washington DC 11-24-27 (cropped).jpg",
    "imageAlt": "The White House seen from the Washington Monument, December 2025",
-   "imageCredit": "Photo: G. Edward Johnson / Wikimedia Commons (CC BY)"
+   "imageCredit": "Photo: G. Edward Johnson / Wikimedia Commons (CC BY)",
+   "tags": [
+    "Defense"
+   ]
   },
   {
    "headline": "What Trump's violent crime order asks states to do",
@@ -1086,7 +1341,10 @@
    ],
    "image": "commons:DOJ building corner Washington DC 2025-02-07 13-25-05 1.jpg",
    "imageAlt": "Corner of the Department of Justice building",
-   "imageCredit": "Photo: G. Edward Johnson / Wikimedia Commons (CC BY)"
+   "imageCredit": "Photo: G. Edward Johnson / Wikimedia Commons (CC BY)",
+   "tags": [
+    "Crucible"
+   ]
   },
   {
    "headline": "Trump praises the farm bill and says it will be signed soon, as some conservatives push back",
@@ -1112,7 +1370,10 @@
    ],
    "image": "commons:20250808-USDA-OSEC-CDP-1011 (54708831240).jpg",
    "imageAlt": "The Great American Farmers Market, August 2025",
-   "imageCredit": "Photo: USDA / Wikimedia Commons"
+   "imageCredit": "Photo: USDA / Wikimedia Commons",
+   "tags": [
+    "Crucible"
+   ]
   },
   {
    "headline": "FDA proposes the first major rewrite of its clinical trial rules in nearly 40 years",
@@ -1146,7 +1407,10 @@
    ],
    "image": "commons:Working in the Process Chemistry Lab (46209557644).jpg",
    "imageAlt": "Researchers in a chemistry lab",
-   "imageCredit": "Photo: NIH NCATS / Wikimedia Commons"
+   "imageCredit": "Photo: NIH NCATS / Wikimedia Commons",
+   "tags": [
+    "Healthcare"
+   ]
   },
   {
    "headline": "Medicare sets the rules for delivering negotiated drug prices in 2028",
@@ -1172,7 +1436,10 @@
    ],
    "image": "commons:Hubert H. Humphrey Building, located at the foot of Capitol Hill, Washington, D.C LCCN2013634632.jpg",
    "imageAlt": "The Hubert H. Humphrey Building, HHS headquarters",
-   "imageCredit": "Photo: Carol M. Highsmith / Library of Congress"
+   "imageCredit": "Photo: Carol M. Highsmith / Library of Congress",
+   "tags": [
+    "Healthcare"
+   ]
   },
   {
    "headline": "Administration moves to let stay-at-home parents qualify for federal child care aid",
@@ -1202,7 +1469,10 @@
    ],
    "image": "commons:Learning Blocks.jpg",
    "imageAlt": "Wooden learning blocks",
-   "imageCredit": "Photo: WOKANDAPIX / Pixabay via Wikimedia Commons (CC0)"
+   "imageCredit": "Photo: WOKANDAPIX / Pixabay via Wikimedia Commons (CC0)",
+   "tags": [
+    "Crucible"
+   ]
   }
  ]
 }

@@ -21,6 +21,19 @@
     b.setAttribute("aria-expanded", o ? "true" : "false");
   });
 
+  // dropdown menus: chevron toggles on touch screens and keyboards
+  Array.prototype.forEach.call(document.querySelectorAll("nav.main .dd"), function (dd) {
+    var cv = dd.querySelector(".chev");
+    cv.addEventListener("click", function (e) {
+      e.stopPropagation();
+      var o = dd.classList.toggle("open");
+      cv.setAttribute("aria-expanded", o ? "true" : "false");
+    });
+  });
+  document.addEventListener("click", function () {
+    Array.prototype.forEach.call(document.querySelectorAll("nav.main .dd.open"), function (d) { d.classList.remove("open"); });
+  });
+
   // Until a newsletter service is connected (Site settings > newsletter form address), show a clear message.
   Array.prototype.forEach.call(document.querySelectorAll("form.sign[data-soon]"), function (f) {
     var msg = f.parentNode.querySelector(".msg");
