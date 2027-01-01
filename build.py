@@ -153,7 +153,7 @@ def head(base, title, desc, path, og_type="website", extra="", noindex=False):
 <link rel="alternate" type="application/rss+xml" title="{esc(NAME)}" href="{base}rss.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700;800&family=Libre+Franklin:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{base}assets/site.css?v={CSS_V}">
 {extra}
 </head>
@@ -315,6 +315,12 @@ def art_html(s, size="lead"):
     return f'<div class="art scene {cls} {size}" style="--gx:{gx}%;--gy:{gy}%" role="img" aria-label="Illustration">{SCENES.get(sec, SCENES["Congress"])}</div>'
 BASE_FOR_IMG = ""
 
+def credit_cap(s):
+    c = (s.get("imageCredit") or "").strip()
+    if not (s.get("image") and c): return ""
+    c = re.sub(r"^(Photo|Image):\s*", "", c)
+    return f'<p class="cap"><span class="cap-l">Credit</span>{esc(c)}</p>'
+
 def homepage():
     base = ""
     lead = next((s for s in STORIES if s.get("lead")), STORIES[0] if STORIES else None)
@@ -451,7 +457,7 @@ def story_pages():
   <div>{kick(s)}</div>
   <h1>{esc(s["headline"])}</h1>
   <p class="dek">{esc(s.get("dek"))}</p>
-  <div class="story-art">{art_html(s, "hero")}</div>
+  <div class="story-art">{art_html(s, "hero")}</div>{credit_cap(s)}
   <div class="by"><b>By {esc(s.get("byline"))}</b> · <time datetime="{iso}">{esc(when(s, short=False))}</time></div>
   {note}
   <div class="art-body">{md(s.get("body"))}</div>

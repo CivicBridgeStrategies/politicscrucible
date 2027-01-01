@@ -432,3 +432,16 @@ footer{border-radius:24px 24px 0 0}
   .lead h1,.story h1{font-size:27px;line-height:1.14;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
   .latest li a,.cols article a,.pop li a,.more article a,.row .hl{font-size:17px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 }
+
+/* ===== Newspaper typography (Cheltenham/Imperial/Franklin-style, using open fonts) ===== */
+:root{--head:'Source Serif 4',Georgia,'Times New Roman',serif;--meta:'Libre Franklin',Inter,system-ui,sans-serif}
+.lead h1,.page-h h1,.story h1,.band h2,.ledger h2,.promo h2,.row .hl,.latest li a,.cols article a,.pop li a,.more article a,.art-body h2,.tier h2,.issue h3,.mini-sign h3,.brand .word{font-family:'Source Serif 4',Georgia,serif!important;font-weight:700;letter-spacing:-.012em}
+.lead h1,.story h1{font-weight:800;letter-spacing:-.02em}
+.lead p,.cols article p,.pop li p,.row p,.story .dek{font-family:'Source Serif 4',Georgia,serif;font-weight:400;color:#545454;letter-spacing:0}
+.story .dek{font-size:21px;line-height:1.4}
+.art-body p,.art-body li{font-family:'Source Serif 4',Georgia,serif;font-size:19.5px;line-height:1.65;color:#121212}
+.art-body blockquote{font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-weight:400}
+.kick,.meta,.story .by,nav.main a.nl,.util,.btn,.latest h2,.blk-h{font-family:var(--meta)}
+.cap{font:400 13px/1.4 var(--meta);color:#727272;margin:8px 0 22px}
+.cap .cap-l{font-weight:700;color:#121212;margin-right:8px;text-transform:uppercase;font-size:10.5px;letter-spacing:.08em}
+@media(max-width:640px){.story h1{display:block;-webkit-line-clamp:unset;overflow:visible}}
